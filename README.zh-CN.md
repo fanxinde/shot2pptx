@@ -50,7 +50,7 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 
 ## 案例
 
-七份 deck，每份都包含：原图、plan、`.pptx`、`.svg`、预览图，以及记录每一步取舍的中英文说明。
+八份 deck，每份都包含：原图、plan、`.pptx`、`.svg`、预览图，以及记录每一步取舍的中英文说明。
 
 | 案例 | 证明了什么 | 文件 |
 |---|---|---|
@@ -61,6 +61,7 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 | **05 — 高密度概览页** | 157 个可编辑元素、虚线卡片、连接线、84 个中文文本框 | [说明](cases/05-agent-overview/notes.zh-CN.md) · [对比图](cases/05-agent-overview/compare.png) |
 | **06 — 两张双轴组合图** | 一个 `combo` 元素 = 一个图表部件，内含柱状区、折线区与右轴 | [说明](cases/06-combo-dual-axis/notes.zh-CN.md) · [对比图](cases/06-combo-dual-axis/compare.png) |
 | **07 — 竖版页上的三维饼图** | 真正的 `<c:pie3DChart>`（带 `view3D` 旋转、逐扇区填充），70 个元素 | [说明](cases/07-pie3d-dashboard/notes.zh-CN.md) · [对比图](cases/07-pie3d-dashboard/compare.png) |
+| **08 — 玻璃基板产业链** | 15 条环节色块、66 行供应商、16 条连接线全是文字与线条，只有 logo 是裁图 | [说明](cases/08-glass-substrate-chain/notes.zh-CN.md) · [对比图](cases/08-glass-substrate-chain/compare.png) |
 
 <table>
 <tr>
@@ -80,6 +81,10 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 <sub><b>06</b> —— 组合图：柱 + 增速折线（次轴），各一个图表部件</sub></td>
 <td><img src="cases/07-pie3d-dashboard/outputs/preview.png" width="100%"><br>
 <sub><b>07</b> —— 竖版报告页，含原生三维饼图</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="cases/08-glass-substrate-chain/outputs/preview.png" width="100%"><br>
+<sub><b>08</b> —— 玻璃基板产业链：15 条色块、66 行供应商、16 条连接线、30 条 logo 条</sub></td>
 </tr>
 </table>
 

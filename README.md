@@ -61,7 +61,7 @@ shapes. Tracing is the last resort, kept for free curves and merged artwork.
 
 ## Cases
 
-Seven decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview and notes on every decision.
+Eight decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview and notes on every decision.
 
 | Case | What it proves | Files |
 |---|---|---|
@@ -72,6 +72,7 @@ Seven decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview a
 | **05 — Dense overview page** | 157 editable elements, dashed cards, connectors, 84 Chinese text frames | [notes](cases/05-agent-overview/notes.md) · [compare](cases/05-agent-overview/compare.png) |
 | **06 — Two dual-axis combo charts** | one `combo` element = one chart part with a bar plot, a line plot and a right-hand axis | [notes](cases/06-combo-dual-axis/notes.md) · [compare](cases/06-combo-dual-axis/compare.png) |
 | **07 — 3-D pie on a portrait page** | a real `<c:pie3DChart>` with `view3D` rotation, per-slice fills, 70 elements | [notes](cases/07-pie3d-dashboard/notes.md) · [compare](cases/07-pie3d-dashboard/compare.png) |
+| **08 — Glass-substrate value chain** | 15 stage bars, 66 supplier lines and 16 connectors as text and lines; only the logos are cropped | [notes](cases/08-glass-substrate-chain/notes.md) · [compare](cases/08-glass-substrate-chain/compare.png) |
 
 <table>
 <tr>
@@ -91,6 +92,10 @@ Seven decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview a
 <sub><b>06</b> — combo charts: bars + growth line on a second axis, one part each</sub></td>
 <td><img src="cases/07-pie3d-dashboard/outputs/preview.png" width="100%"><br>
 <sub><b>07</b> — portrait report page with a native 3-D pie chart</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="cases/08-glass-substrate-chain/outputs/preview.png" width="100%"><br>
+<sub><b>08</b> — glass-substrate value chain: 15 bars, 66 supplier lines, 16 connectors, 30 logo strips</sub></td>
 </tr>
 </table>
 
