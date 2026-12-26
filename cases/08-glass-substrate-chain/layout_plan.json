@@ -1,1658 +1,2747 @@
 {
+  "version": "1.0",
   "canvas": {
     "width": 952,
-    "height": 694
+    "height": 694,
+    "aspect": "1.37",
+    "background": "#FFFFFF"
   },
-  "source": {
-    "image": "source.png",
-    "note": "screenshot of a CICC industry-chain slide"
-  },
+  "quality_mode": "high",
   "assets": [
     {
-      "id": "a_logos_01",
+      "id": "a_l_agc",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 12,
-        "y": 153,
-        "w": 140,
-        "h": 27
-      },
-      "file": "a_logos_01.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_02",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 12,
-        "y": 183,
-        "w": 140,
-        "h": 28
-      },
-      "file": "a_logos_02.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_03",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 12,
-        "y": 223,
-        "w": 140,
-        "h": 18
-      },
-      "file": "a_logos_03.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_04",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 178,
-        "y": 138,
-        "w": 138,
-        "h": 22
-      },
-      "file": "a_logos_04.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_05",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 178,
-        "y": 166,
-        "w": 138,
-        "h": 24
-      },
-      "file": "a_logos_05.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_06",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 178,
-        "y": 197,
-        "w": 138,
-        "h": 50
-      },
-      "file": "a_logos_06.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_07",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 320,
-        "y": 155,
-        "w": 142,
-        "h": 23
-      },
-      "file": "a_logos_07.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_08",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 320,
-        "y": 185,
-        "w": 142,
-        "h": 24
-      },
-      "file": "a_logos_08.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_09",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 320,
-        "y": 215,
-        "w": 142,
-        "h": 27
-      },
-      "file": "a_logos_09.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_10",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 464,
-        "y": 174,
-        "w": 188,
-        "h": 35
-      },
-      "file": "a_logos_10.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_11",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 464,
-        "y": 210,
-        "w": 188,
-        "h": 35
-      },
-      "file": "a_logos_11.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_12",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 654,
-        "y": 162,
-        "w": 182,
-        "h": 18
-      },
-      "file": "a_logos_12.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_13",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 654,
-        "y": 190,
-        "w": 182,
-        "h": 22
-      },
-      "file": "a_logos_13.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_14",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 654,
-        "y": 215,
-        "w": 182,
-        "h": 27
-      },
-      "file": "a_logos_14.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_15",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 10,
-        "y": 403,
-        "w": 144,
-        "h": 23
-      },
-      "file": "a_logos_15.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_16",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 10,
-        "y": 439,
-        "w": 144,
-        "h": 18
-      },
-      "file": "a_logos_16.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_17",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 10,
-        "y": 474,
-        "w": 144,
-        "h": 25
-      },
-      "file": "a_logos_17.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_18",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 176,
-        "y": 405,
-        "w": 182,
-        "h": 21
-      },
-      "file": "a_logos_18.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_19",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 176,
-        "y": 444,
-        "w": 182,
+        "x": 21,
+        "y": 154,
+        "w": 47,
         "h": 26
       },
-      "file": "a_logos_19.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_agc.png",
+      "reason": "logo fidelity",
+      "name": "AGC / ASAHI GLASS"
     },
     {
-      "id": "a_logos_20",
+      "id": "a_l_samtec1",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 176,
-        "y": 482,
-        "w": 182,
-        "h": 27
-      },
-      "file": "a_logos_20.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_21",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 364,
-        "y": 400,
-        "w": 146,
-        "h": 17
-      },
-      "file": "a_logos_21.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_22",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 364,
-        "y": 423,
-        "w": 146,
-        "h": 25
-      },
-      "file": "a_logos_22.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_23",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 364,
-        "y": 454,
-        "w": 146,
-        "h": 57
-      },
-      "file": "a_logos_23.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_24",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 512,
-        "y": 399,
-        "w": 142,
+        "x": 78,
+        "y": 154,
+        "w": 70,
         "h": 22
       },
-      "file": "a_logos_24.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_samtec1.png",
+      "reason": "logo fidelity",
+      "name": "samtec"
     },
     {
-      "id": "a_logos_25",
+      "id": "a_l_3dgs",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 512,
-        "y": 433,
-        "w": 142,
-        "h": 21
+        "x": 61,
+        "y": 183,
+        "w": 49,
+        "h": 28
       },
-      "file": "a_logos_25.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_3dgs.png",
+      "reason": "logo fidelity",
+      "name": "3DGS"
     },
     {
-      "id": "a_logos_26",
+      "id": "a_l_corning1",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 512,
-        "y": 461,
-        "w": 142,
-        "h": 22
-      },
-      "file": "a_logos_26.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_27",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 656,
-        "y": 398,
-        "w": 180,
+        "x": 38,
+        "y": 224,
+        "w": 98,
         "h": 16
       },
-      "file": "a_logos_27.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_corning1.png",
+      "reason": "logo fidelity",
+      "name": "CORNING"
     },
     {
-      "id": "a_logos_28",
+      "id": "a_l_samtec2",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 656,
-        "y": 419,
-        "w": 180,
+        "x": 191,
+        "y": 139,
+        "w": 65,
+        "h": 20
+      },
+      "file": "a_l_samtec2.png",
+      "reason": "logo fidelity",
+      "name": "samtec"
+    },
+    {
+      "id": "a_l_orbotech1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 187,
+        "y": 173,
+        "w": 68,
+        "h": 18
+      },
+      "file": "a_l_orbotech1.png",
+      "reason": "logo fidelity",
+      "name": "orbotech"
+    },
+    {
+      "id": "a_l_melco",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 265,
+        "y": 167,
+        "w": 48,
+        "h": 20
+      },
+      "file": "a_l_melco.png",
+      "reason": "logo fidelity",
+      "name": "MITSUBISHI ELECTRIC"
+    },
+    {
+      "id": "a_l_corning2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 185,
+        "y": 201,
+        "w": 74,
+        "h": 13
+      },
+      "file": "a_l_corning2.png",
+      "reason": "logo fidelity",
+      "name": "CORNING"
+    },
+    {
+      "id": "a_l_nsg1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 267,
+        "y": 198,
+        "w": 43,
+        "h": 25
+      },
+      "file": "a_l_nsg1.png",
+      "reason": "logo fidelity",
+      "name": "NSG"
+    },
+    {
+      "id": "a_l_mkslaser",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 185,
+        "y": 226,
+        "w": 64,
         "h": 15
       },
-      "file": "a_logos_28.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_mkslaser.png",
+      "reason": "logo fidelity",
+      "name": "MKS | Laser"
     },
     {
-      "id": "a_logos_29",
+      "id": "a_l_lpkf",
       "type": "crop",
-      "source": "source.png",
+      "source": "normalized.png",
       "crop": {
-        "x": 656,
-        "y": 437,
-        "w": 180,
-        "h": 46
-      },
-      "file": "a_logos_29.png",
-      "reason": "supplier logos keep their own artwork"
-    },
-    {
-      "id": "a_logos_30",
-      "type": "crop",
-      "source": "source.png",
-      "crop": {
-        "x": 656,
-        "y": 485,
-        "w": 180,
+        "x": 248,
+        "y": 225,
+        "w": 65,
         "h": 21
       },
-      "file": "a_logos_30.png",
-      "reason": "supplier logos keep their own artwork"
+      "file": "a_l_lpkf.png",
+      "reason": "logo fidelity",
+      "name": "LPKF"
+    },
+    {
+      "id": "a_l_ushio",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 329,
+        "y": 156,
+        "w": 60,
+        "h": 19
+      },
+      "file": "a_l_ushio.png",
+      "reason": "logo fidelity",
+      "name": "USHIO"
+    },
+    {
+      "id": "a_l_screen",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 398,
+        "y": 161,
+        "w": 64,
+        "h": 16
+      },
+      "file": "a_l_screen.png",
+      "reason": "logo fidelity",
+      "name": "SCREEN"
+    },
+    {
+      "id": "a_l_onto",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 328,
+        "y": 186,
+        "w": 57,
+        "h": 19
+      },
+      "file": "a_l_onto.png",
+      "reason": "logo fidelity",
+      "name": "Onto Innovation"
+    },
+    {
+      "id": "a_l_adtec",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 397,
+        "y": 190,
+        "w": 58,
+        "h": 18
+      },
+      "file": "a_l_adtec.png",
+      "reason": "logo fidelity",
+      "name": "ADTEC"
+    },
+    {
+      "id": "a_l_orc",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 328,
+        "y": 216,
+        "w": 53,
+        "h": 26
+      },
+      "file": "a_l_orc.png",
+      "reason": "logo fidelity",
+      "name": "ORC"
+    },
+    {
+      "id": "a_l_orbotech2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 392,
+        "y": 221,
+        "w": 72,
+        "h": 21
+      },
+      "file": "a_l_orbotech2.png",
+      "reason": "logo fidelity",
+      "name": "orbotech"
+    },
+    {
+      "id": "a_l_evatec",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 477,
+        "y": 211,
+        "w": 79,
+        "h": 30
+      },
+      "file": "a_l_evatec.png",
+      "reason": "logo fidelity",
+      "name": "evatec"
+    },
+    {
+      "id": "a_l_samtec3",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 556,
+        "y": 217,
+        "w": 84,
+        "h": 27
+      },
+      "file": "a_l_samtec3.png",
+      "reason": "logo fidelity",
+      "name": "samtec"
+    },
+    {
+      "id": "a_l_cyberoptics",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 662,
+        "y": 163,
+        "w": 87,
+        "h": 15
+      },
+      "file": "a_l_cyberoptics.png",
+      "reason": "logo fidelity",
+      "name": "CYBEROPTICS"
+    },
+    {
+      "id": "a_l_mycronic",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 760,
+        "y": 164,
+        "w": 63,
+        "h": 11
+      },
+      "file": "a_l_mycronic.png",
+      "reason": "logo fidelity",
+      "name": "MYCRONIC"
+    },
+    {
+      "id": "a_l_omron",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 662,
+        "y": 192,
+        "w": 51,
+        "h": 13
+      },
+      "file": "a_l_omron.png",
+      "reason": "logo fidelity",
+      "name": "OMRON"
+    },
+    {
+      "id": "a_l_orbotech3",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 714,
+        "y": 192,
+        "w": 82,
+        "h": 20
+      },
+      "file": "a_l_orbotech3.png",
+      "reason": "logo fidelity",
+      "name": "orbotech"
+    },
+    {
+      "id": "a_l_tri",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 804,
+        "y": 191,
+        "w": 26,
+        "h": 20
+      },
+      "file": "a_l_tri.png",
+      "reason": "logo fidelity",
+      "name": "TRI"
+    },
+    {
+      "id": "a_l_asmpt",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 668,
+        "y": 226,
+        "w": 47,
+        "h": 12
+      },
+      "file": "a_l_asmpt.png",
+      "reason": "logo fidelity",
+      "name": "ASMPT"
+    },
+    {
+      "id": "a_l_nagase",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 719,
+        "y": 221,
+        "w": 52,
+        "h": 20
+      },
+      "file": "a_l_nagase.png",
+      "reason": "logo fidelity",
+      "name": "Nagase"
+    },
+    {
+      "id": "a_l_camtek",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 775,
+        "y": 216,
+        "w": 49,
+        "h": 25
+      },
+      "file": "a_l_camtek.png",
+      "reason": "logo fidelity",
+      "name": "Camtek"
+    },
+    {
+      "id": "a_b_corning",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 17,
+        "y": 404,
+        "w": 72,
+        "h": 21
+      },
+      "file": "a_b_corning.png",
+      "reason": "logo fidelity",
+      "name": "CORNING"
+    },
+    {
+      "id": "a_b_agc",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 97,
+        "y": 404,
+        "w": 49,
+        "h": 19
+      },
+      "file": "a_b_agc.png",
+      "reason": "logo fidelity",
+      "name": "AGC"
+    },
+    {
+      "id": "a_b_absolics",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 20,
+        "y": 440,
+        "w": 84,
+        "h": 16
+      },
+      "file": "a_b_absolics.png",
+      "reason": "logo fidelity",
+      "name": "absolics"
+    },
+    {
+      "id": "a_b_nsg",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 111,
+        "y": 440,
+        "w": 37,
+        "h": 22
+      },
+      "file": "a_b_nsg.png",
+      "reason": "logo fidelity",
+      "name": "NSG"
+    },
+    {
+      "id": "a_b_schott",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 17,
+        "y": 475,
+        "w": 67,
+        "h": 23
+      },
+      "file": "a_b_schott.png",
+      "reason": "logo fidelity",
+      "name": "SCHOTT"
+    },
+    {
+      "id": "a_b_dnp",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 90,
+        "y": 478,
+        "w": 55,
+        "h": 18
+      },
+      "file": "a_b_dnp.png",
+      "reason": "logo fidelity",
+      "name": "DNP"
+    },
+    {
+      "id": "a_b_macdermid",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 188,
+        "y": 406,
+        "w": 94,
+        "h": 15
+      },
+      "file": "a_b_macdermid.png",
+      "reason": "logo fidelity",
+      "name": "MacDermid Alpha"
+    },
+    {
+      "id": "a_b_dupont1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 286,
+        "y": 406,
+        "w": 67,
+        "h": 19
+      },
+      "file": "a_b_dupont1.png",
+      "reason": "logo fidelity",
+      "name": "DUPONT"
+    },
+    {
+      "id": "a_b_mksatotech1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 183,
+        "y": 445,
+        "w": 73,
+        "h": 15
+      },
+      "file": "a_b_mksatotech1.png",
+      "reason": "logo fidelity",
+      "name": "MKS | Atotech"
+    },
+    {
+      "id": "a_b_isk",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 293,
+        "y": 445,
+        "w": 32,
+        "h": 24
+      },
+      "file": "a_b_isk.png",
+      "reason": "logo fidelity",
+      "name": "ISK"
+    },
+    {
+      "id": "a_b_technic1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 185,
+        "y": 487,
+        "w": 64,
+        "h": 21
+      },
+      "file": "a_b_technic1.png",
+      "reason": "logo fidelity",
+      "name": "TECHNIC"
+    },
+    {
+      "id": "a_b_jcu",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 264,
+        "y": 483,
+        "w": 22,
+        "h": 24
+      },
+      "file": "a_b_jcu.png",
+      "reason": "logo fidelity",
+      "name": "JCU"
+    },
+    {
+      "id": "a_b_mitsubishi",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 293,
+        "y": 487,
+        "w": 64,
+        "h": 19
+      },
+      "file": "a_b_mitsubishi.png",
+      "reason": "logo fidelity",
+      "name": "MITSUBISHI CHEMICAL"
+    },
+    {
+      "id": "a_b_technic2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 374,
+        "y": 401,
+        "w": 43,
+        "h": 15
+      },
+      "file": "a_b_technic2.png",
+      "reason": "logo fidelity",
+      "name": "TECHNIC"
+    },
+    {
+      "id": "a_b_taiyoink",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 421,
+        "y": 402,
+        "w": 79,
+        "h": 12
+      },
+      "file": "a_b_taiyoink.png",
+      "reason": "logo fidelity",
+      "name": "TAIYO INK KOREA"
+    },
+    {
+      "id": "a_b_showa1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 373,
+        "y": 425,
+        "w": 49,
+        "h": 19
+      },
+      "file": "a_b_showa1.png",
+      "reason": "logo fidelity",
+      "name": "SHOWA DENKO"
+    },
+    {
+      "id": "a_b_huntsman_blue",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 435,
+        "y": 424,
+        "w": 68,
+        "h": 23
+      },
+      "file": "a_b_huntsman_blue.png",
+      "reason": "logo fidelity",
+      "name": "Huntsman (ELECTRONICS SOLUTIONS)"
+    },
+    {
+      "id": "a_b_huntsman",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 373,
+        "y": 455,
+        "w": 72,
+        "h": 22
+      },
+      "file": "a_b_huntsman.png",
+      "reason": "logo fidelity",
+      "name": "HUNTSMAN"
+    },
+    {
+      "id": "a_b_sekisui1",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 456,
+        "y": 454,
+        "w": 35,
+        "h": 31
+      },
+      "file": "a_b_sekisui1.png",
+      "reason": "logo fidelity",
+      "name": "SEKISUI"
+    },
+    {
+      "id": "a_b_mksaltech2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 375,
+        "y": 483,
+        "w": 34,
+        "h": 22
+      },
+      "file": "a_b_mksaltech2.png",
+      "reason": "logo fidelity",
+      "name": "MKS | Altech"
+    },
+    {
+      "id": "a_b_hexagon",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 415,
+        "y": 482,
+        "w": 26,
+        "h": 28
+      },
+      "file": "a_b_hexagon.png",
+      "reason": "logo fidelity",
+      "name": "hexagon mark"
+    },
+    {
+      "id": "a_b_tamura",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 442,
+        "y": 477,
+        "w": 66,
+        "h": 29
+      },
+      "file": "a_b_tamura.png",
+      "reason": "logo fidelity",
+      "name": "TAMURA"
+    },
+    {
+      "id": "a_b_doosan",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 516,
+        "y": 401,
+        "w": 39,
+        "h": 19
+      },
+      "file": "a_b_doosan.png",
+      "reason": "logo fidelity",
+      "name": "DOOSAN"
+    },
+    {
+      "id": "a_b_unimicron",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 557,
+        "y": 399,
+        "w": 41,
+        "h": 21
+      },
+      "file": "a_b_unimicron.png",
+      "reason": "logo fidelity",
+      "name": "Unimicron 欣興電子"
+    },
+    {
+      "id": "a_b_lgchem",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 598,
+        "y": 399,
+        "w": 50,
+        "h": 22
+      },
+      "file": "a_b_lgchem.png",
+      "reason": "logo fidelity",
+      "name": "LG Chem"
+    },
+    {
+      "id": "a_b_showa2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 518,
+        "y": 436,
+        "w": 31,
+        "h": 20
+      },
+      "file": "a_b_showa2.png",
+      "reason": "logo fidelity",
+      "name": "SHOWA DENKO"
+    },
+    {
+      "id": "a_b_mgc",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 553,
+        "y": 436,
+        "w": 51,
+        "h": 17
+      },
+      "file": "a_b_mgc.png",
+      "reason": "logo fidelity",
+      "name": "三菱瓦斯化学"
+    },
+    {
+      "id": "a_b_sekisui2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 605,
+        "y": 434,
+        "w": 47,
+        "h": 17
+      },
+      "file": "a_b_sekisui2.png",
+      "reason": "logo fidelity",
+      "name": "SEKISUI"
+    },
+    {
+      "id": "a_b_panasonic",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 518,
+        "y": 466,
+        "w": 51,
+        "h": 24
+      },
+      "file": "a_b_panasonic.png",
+      "reason": "logo fidelity",
+      "name": "Panasonic INDUSTRY"
+    },
+    {
+      "id": "a_b_ajinomoto",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 570,
+        "y": 462,
+        "w": 26,
+        "h": 28
+      },
+      "file": "a_b_ajinomoto.png",
+      "reason": "logo fidelity",
+      "name": "Ajinomoto"
+    },
+    {
+      "id": "a_b_rogers",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 598,
+        "y": 467,
+        "w": 55,
+        "h": 14
+      },
+      "file": "a_b_rogers.png",
+      "reason": "logo fidelity",
+      "name": "ROGERS"
+    },
+    {
+      "id": "a_b_asahikasei",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 670,
+        "y": 400,
+        "w": 81,
+        "h": 12
+      },
+      "file": "a_b_asahikasei.png",
+      "reason": "logo fidelity",
+      "name": "AsahiKASEI"
+    },
+    {
+      "id": "a_b_shinetsu",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 756,
+        "y": 399,
+        "w": 66,
+        "h": 14
+      },
+      "file": "a_b_shinetsu.png",
+      "reason": "logo fidelity",
+      "name": "Shin-Etsu"
+    },
+    {
+      "id": "a_b_kolon",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 672,
+        "y": 422,
+        "w": 109,
+        "h": 11
+      },
+      "file": "a_b_kolon.png",
+      "reason": "logo fidelity",
+      "name": "KOLON INDUSTRIES"
+    },
+    {
+      "id": "a_b_tok",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 789,
+        "y": 420,
+        "w": 30,
+        "h": 12
+      },
+      "file": "a_b_tok.png",
+      "reason": "logo fidelity",
+      "name": "tok"
+    },
+    {
+      "id": "a_b_cseries",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 681,
+        "y": 435,
+        "w": 45,
+        "h": 26
+      },
+      "file": "a_b_cseries.png",
+      "reason": "logo fidelity",
+      "name": "C-Series badge"
+    },
+    {
+      "id": "a_b_az",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 740,
+        "y": 438,
+        "w": 69,
+        "h": 19
+      },
+      "file": "a_b_az.png",
+      "reason": "logo fidelity",
+      "name": "AZ ELECTRONIC MATERIALS"
+    },
+    {
+      "id": "a_b_sumitomo",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 682,
+        "y": 460,
+        "w": 55,
+        "h": 24
+      },
+      "file": "a_b_sumitomo.png",
+      "reason": "logo fidelity",
+      "name": "住友化学 SUMITOMO CHEMICAL"
+    },
+    {
+      "id": "a_b_fujifilm",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 739,
+        "y": 468,
+        "w": 75,
+        "h": 12
+      },
+      "file": "a_b_fujifilm.png",
+      "reason": "logo fidelity",
+      "name": "FUJIFILM"
+    },
+    {
+      "id": "a_b_dupont2",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 686,
+        "y": 484,
+        "w": 71,
+        "h": 22
+      },
+      "file": "a_b_dupont2.png",
+      "reason": "logo fidelity",
+      "name": "DUPONT"
+    },
+    {
+      "id": "a_b_changchun",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 775,
+        "y": 486,
+        "w": 29,
+        "h": 18
+      },
+      "file": "a_b_changchun.png",
+      "reason": "logo fidelity",
+      "name": "unreadable small logo"
     }
   ],
   "elements": [
     {
-      "type": "text",
-      "x": 16,
-      "y": 0,
-      "w": 720,
-      "h": 44,
-      "text": "图表 4： 玻璃基板产业链各环节公司拆解",
-      "font_size": 21,
-      "color": "#141414",
-      "font_weight": 700,
-      "align": "left",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e001"
-    },
-    {
-      "type": "text",
-      "x": 19,
-      "y": 651,
-      "w": 460,
-      "h": 18,
-      "text": "注：主要统计海外供应商",
-      "font_size": 12,
-      "color": "#4A4A4A",
-      "font_weight": 400,
-      "align": "left",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e002"
-    },
-    {
-      "type": "rect",
-      "x": 18,
-      "y": 255,
-      "w": 126,
-      "h": 23,
-      "fill": "#BF6C1A",
-      "z": 1,
-      "id": "e003"
-    },
-    {
-      "type": "text",
-      "x": 18,
-      "y": 255,
-      "w": 126,
-      "h": 23,
-      "text": "TGV",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e004"
-    },
-    {
-      "type": "rect",
-      "x": 186,
-      "y": 255,
-      "w": 126,
-      "h": 23,
-      "fill": "#BF6C1A",
-      "z": 1,
-      "id": "e005"
-    },
-    {
-      "type": "text",
-      "x": 186,
-      "y": 255,
-      "w": 126,
-      "h": 23,
-      "text": "激光钻孔",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e006"
-    },
-    {
-      "type": "rect",
-      "x": 328,
-      "y": 255,
-      "w": 125,
-      "h": 23,
-      "fill": "#BF6C1A",
-      "z": 1,
-      "id": "e007"
-    },
-    {
-      "type": "text",
-      "x": 328,
-      "y": 255,
-      "w": 125,
-      "h": 23,
-      "text": "激光图形化",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e008"
-    },
-    {
-      "type": "rect",
-      "x": 469,
-      "y": 255,
-      "w": 175,
-      "h": 23,
-      "fill": "#BF6C1A",
-      "z": 1,
-      "id": "e009"
-    },
-    {
-      "type": "text",
-      "x": 469,
-      "y": 255,
-      "w": 175,
-      "h": 23,
-      "text": "孔金属化和电镀（ECD）",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e010"
-    },
-    {
-      "type": "rect",
-      "x": 665,
-      "y": 255,
-      "w": 160,
-      "h": 23,
-      "fill": "#BF6C1A",
-      "z": 1,
-      "id": "e011"
-    },
-    {
-      "type": "text",
-      "x": 665,
-      "y": 255,
-      "w": 160,
-      "h": 23,
-      "text": "监测与检测（AOI/AXI）",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e012"
-    },
-    {
-      "type": "rect",
-      "x": 215,
-      "y": 311,
-      "w": 125,
-      "h": 23,
-      "fill": "#61667C",
-      "z": 1,
-      "id": "e013"
-    },
-    {
-      "type": "text",
-      "x": 215,
-      "y": 311,
-      "w": 125,
-      "h": 23,
-      "text": "成孔",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e014"
-    },
-    {
-      "type": "rect",
-      "x": 431,
-      "y": 311,
-      "w": 125,
-      "h": 23,
-      "fill": "#61667C",
-      "z": 1,
-      "id": "e015"
-    },
-    {
-      "type": "text",
-      "x": 431,
-      "y": 311,
-      "w": 125,
-      "h": 23,
-      "text": "填孔布线",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e016"
-    },
-    {
-      "type": "rect",
-      "x": 658,
-      "y": 311,
-      "w": 126,
-      "h": 23,
-      "fill": "#61667C",
-      "z": 1,
-      "id": "e017"
-    },
-    {
-      "type": "text",
-      "x": 658,
-      "y": 311,
-      "w": 126,
-      "h": 23,
-      "text": "外层制造",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e018"
-    },
-    {
-      "type": "rect",
-      "x": 372,
-      "y": 296,
-      "w": 452,
-      "h": 54,
-      "fill": "none",
-      "stroke": "#7A1F00",
-      "stroke_width": 1.4,
-      "stroke_dash": "dash",
-      "rx": 10,
-      "z": 2,
-      "id": "e019"
-    },
-    {
+      "id": "p1",
       "type": "rect",
       "x": 20,
-      "y": 370,
+      "y": 75,
       "w": 126,
-      "h": 23,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e020"
-    },
-    {
-      "type": "text",
-      "x": 20,
-      "y": 370,
-      "w": 126,
-      "h": 23,
-      "text": "玻璃芯板",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e021"
-    },
-    {
-      "type": "rect",
-      "x": 184,
-      "y": 370,
-      "w": 166,
-      "h": 23,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e022"
-    },
-    {
-      "type": "text",
-      "x": 184,
-      "y": 370,
-      "w": 166,
-      "h": 23,
-      "text": "电镀化学材料",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e023"
-    },
-    {
-      "type": "rect",
-      "x": 375,
-      "y": 370,
-      "w": 126,
-      "h": 23,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e024"
-    },
-    {
-      "type": "text",
-      "x": 375,
-      "y": 370,
-      "w": 126,
-      "h": 23,
-      "text": "阻焊油墨",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e025"
-    },
-    {
-      "type": "rect",
-      "x": 516,
-      "y": 370,
-      "w": 129,
-      "h": 23,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e026"
-    },
-    {
-      "type": "text",
-      "x": 516,
-      "y": 370,
-      "w": 129,
-      "h": 23,
-      "text": "环氧树脂、BT、ABF",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e027"
-    },
-    {
-      "type": "rect",
-      "x": 664,
-      "y": 370,
-      "w": 161,
-      "h": 23,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e028"
-    },
-    {
-      "type": "text",
-      "x": 664,
-      "y": 370,
-      "w": 161,
-      "h": 23,
-      "text": "干膜光刻胶",
-      "font_size": 13,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e029"
-    },
-    {
-      "type": "rect",
-      "x": 862,
-      "y": 278,
-      "w": 90,
-      "h": 22,
-      "fill": "#61667C",
-      "z": 1,
-      "id": "e030"
-    },
-    {
-      "type": "text",
-      "x": 862,
-      "y": 278,
-      "w": 90,
-      "h": 22,
-      "text": "流程",
-      "font_size": 13.5,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e031"
-    },
-    {
-      "type": "rect",
-      "x": 862,
-      "y": 317,
-      "w": 90,
-      "h": 22,
-      "fill": "#D77D28",
-      "z": 1,
-      "id": "e032"
-    },
-    {
-      "type": "text",
-      "x": 862,
-      "y": 317,
-      "w": 90,
-      "h": 22,
-      "text": "设备",
-      "font_size": 13.5,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e033"
-    },
-    {
-      "type": "rect",
-      "x": 862,
-      "y": 357,
-      "w": 90,
-      "h": 22,
-      "fill": "#721C00",
-      "z": 1,
-      "id": "e034"
-    },
-    {
-      "type": "text",
-      "x": 862,
-      "y": 357,
-      "w": 90,
-      "h": 22,
-      "text": "材料",
-      "font_size": 13.5,
-      "color": "#FFFFFF",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e035"
-    },
-    {
-      "type": "line",
-      "x1": 81,
-      "y1": 294,
-      "x2": 750,
-      "y2": 294,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e036"
-    },
-    {
-      "type": "line",
-      "x1": 81,
-      "y1": 294,
-      "x2": 81,
-      "y2": 278,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e037"
-    },
-    {
-      "type": "line",
-      "x1": 250,
-      "y1": 294,
-      "x2": 250,
-      "y2": 278,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e038"
-    },
-    {
-      "type": "line",
-      "x1": 415,
-      "y1": 294,
-      "x2": 415,
-      "y2": 278,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e039"
-    },
-    {
-      "type": "line",
-      "x1": 572,
-      "y1": 294,
-      "x2": 572,
-      "y2": 278,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e040"
-    },
-    {
-      "type": "line",
-      "x1": 750,
-      "y1": 294,
-      "x2": 750,
-      "y2": 278,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e041"
-    },
-    {
-      "type": "line",
-      "x1": 277,
-      "y1": 294,
-      "x2": 277,
-      "y2": 309,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e042"
-    },
-    {
-      "type": "line",
-      "x1": 2,
-      "y1": 322,
-      "x2": 212,
-      "y2": 322,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e043"
-    },
-    {
-      "type": "line",
-      "x1": 2,
-      "y1": 322,
-      "x2": 2,
-      "y2": 455,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e044"
-    },
-    {
-      "type": "line",
-      "x1": 340,
-      "y1": 322,
-      "x2": 429,
-      "y2": 322,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e045"
-    },
-    {
-      "type": "line",
-      "x1": 558,
-      "y1": 322,
-      "x2": 656,
-      "y2": 322,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": true,
-      "z": 3,
-      "id": "e046"
-    },
-    {
-      "type": "line",
-      "x1": 84,
-      "y1": 294,
-      "x2": 84,
-      "y2": 368,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e047"
-    },
-    {
-      "type": "line",
-      "x1": 266,
-      "y1": 350,
-      "x2": 266,
-      "y2": 368,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e048"
-    },
-    {
-      "type": "line",
-      "x1": 415,
-      "y1": 350,
-      "x2": 415,
-      "y2": 368,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e049"
-    },
-    {
-      "type": "line",
-      "x1": 572,
-      "y1": 350,
-      "x2": 572,
-      "y2": 368,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e050"
-    },
-    {
-      "type": "line",
-      "x1": 740,
-      "y1": 294,
-      "x2": 740,
-      "y2": 368,
-      "stroke": "#7A1F00",
-      "stroke_width": 1.2,
-      "arrow_end": false,
-      "z": 3,
-      "id": "e051"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_01",
-      "x": 12,
-      "y": 153,
-      "w": 140,
-      "h": 27,
-      "editability": "asset",
-      "z": 2,
-      "id": "e052"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_02",
-      "x": 12,
-      "y": 183,
-      "w": 140,
-      "h": 28,
-      "editability": "asset",
-      "z": 2,
-      "id": "e053"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_03",
-      "x": 12,
-      "y": 223,
-      "w": 140,
-      "h": 18,
-      "editability": "asset",
-      "z": 2,
-      "id": "e054"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_04",
-      "x": 178,
-      "y": 138,
-      "w": 138,
-      "h": 22,
-      "editability": "asset",
-      "z": 2,
-      "id": "e055"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_05",
-      "x": 178,
-      "y": 166,
-      "w": 138,
-      "h": 24,
-      "editability": "asset",
-      "z": 2,
-      "id": "e056"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_06",
-      "x": 178,
-      "y": 197,
-      "w": 138,
-      "h": 50,
-      "editability": "asset",
-      "z": 2,
-      "id": "e057"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_07",
-      "x": 320,
-      "y": 155,
-      "w": 142,
-      "h": 23,
-      "editability": "asset",
-      "z": 2,
-      "id": "e058"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_08",
-      "x": 320,
-      "y": 185,
-      "w": 142,
-      "h": 24,
-      "editability": "asset",
-      "z": 2,
-      "id": "e059"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_09",
-      "x": 320,
-      "y": 215,
-      "w": 142,
-      "h": 27,
-      "editability": "asset",
-      "z": 2,
-      "id": "e060"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_10",
-      "x": 464,
-      "y": 174,
-      "w": 188,
-      "h": 35,
-      "editability": "asset",
-      "z": 2,
-      "id": "e061"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_11",
-      "x": 464,
-      "y": 210,
-      "w": 188,
-      "h": 35,
-      "editability": "asset",
-      "z": 2,
-      "id": "e062"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_12",
-      "x": 654,
-      "y": 162,
-      "w": 182,
-      "h": 18,
-      "editability": "asset",
-      "z": 2,
-      "id": "e063"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_13",
-      "x": 654,
-      "y": 190,
-      "w": 182,
-      "h": 22,
-      "editability": "asset",
-      "z": 2,
-      "id": "e064"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_14",
-      "x": 654,
-      "y": 215,
-      "w": 182,
-      "h": 27,
-      "editability": "asset",
-      "z": 2,
-      "id": "e065"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_15",
-      "x": 10,
-      "y": 403,
-      "w": 144,
-      "h": 23,
-      "editability": "asset",
-      "z": 2,
-      "id": "e066"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_16",
-      "x": 10,
-      "y": 439,
-      "w": 144,
-      "h": 18,
-      "editability": "asset",
-      "z": 2,
-      "id": "e067"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_17",
-      "x": 10,
-      "y": 474,
-      "w": 144,
-      "h": 25,
-      "editability": "asset",
-      "z": 2,
-      "id": "e068"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_18",
-      "x": 176,
-      "y": 405,
-      "w": 182,
-      "h": 21,
-      "editability": "asset",
-      "z": 2,
-      "id": "e069"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_19",
-      "x": 176,
-      "y": 444,
-      "w": 182,
-      "h": 26,
-      "editability": "asset",
-      "z": 2,
-      "id": "e070"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_20",
-      "x": 176,
-      "y": 482,
-      "w": 182,
-      "h": 27,
-      "editability": "asset",
-      "z": 2,
-      "id": "e071"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_21",
-      "x": 364,
-      "y": 400,
-      "w": 146,
-      "h": 17,
-      "editability": "asset",
-      "z": 2,
-      "id": "e072"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_22",
-      "x": 364,
-      "y": 423,
-      "w": 146,
-      "h": 25,
-      "editability": "asset",
-      "z": 2,
-      "id": "e073"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_23",
-      "x": 364,
-      "y": 454,
-      "w": 146,
-      "h": 57,
-      "editability": "asset",
-      "z": 2,
-      "id": "e074"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_24",
-      "x": 512,
-      "y": 399,
-      "w": 142,
-      "h": 22,
-      "editability": "asset",
-      "z": 2,
-      "id": "e075"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_25",
-      "x": 512,
-      "y": 433,
-      "w": 142,
-      "h": 21,
-      "editability": "asset",
-      "z": 2,
-      "id": "e076"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_26",
-      "x": 512,
-      "y": 461,
-      "w": 142,
-      "h": 22,
-      "editability": "asset",
-      "z": 2,
-      "id": "e077"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_27",
-      "x": 656,
-      "y": 398,
-      "w": 180,
-      "h": 16,
-      "editability": "asset",
-      "z": 2,
-      "id": "e078"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_28",
-      "x": 656,
-      "y": 419,
-      "w": 180,
-      "h": 15,
-      "editability": "asset",
-      "z": 2,
-      "id": "e079"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_29",
-      "x": 656,
-      "y": 437,
-      "w": 180,
-      "h": 46,
-      "editability": "asset",
-      "z": 2,
-      "id": "e080"
-    },
-    {
-      "type": "image",
-      "asset_id": "a_logos_30",
-      "x": 656,
-      "y": 485,
-      "w": 180,
-      "h": 21,
-      "editability": "asset",
-      "z": 2,
-      "id": "e081"
-    },
-    {
-      "type": "rect",
-      "x": 20,
-      "y": 76,
-      "w": 125,
-      "h": 65,
+      "h": 67,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e082"
+      "editability": "editable"
     },
     {
+      "id": "p1_t",
       "type": "text",
-      "x": 22,
-      "y": 79,
-      "w": 121,
-      "h": 59,
       "text": "AGC (5201.T)\nSamtec Inc.\n3D Glass Solutions\n康宁 (GLW.N)",
-      "font_size": 8.5,
-      "color": "#262626",
-      "font_weight": 400,
+      "x": 20,
+      "y": 75,
+      "w": 126,
+      "h": 67,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e083",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "p2",
       "type": "rect",
-      "x": 184,
+      "x": 183,
       "y": 28,
-      "w": 126,
-      "h": 100,
+      "w": 128,
+      "h": 101,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e084"
+      "editability": "editable"
     },
     {
+      "id": "p2_t",
       "type": "text",
-      "x": 186,
-      "y": 31,
-      "w": 122,
-      "h": 94,
-      "text": "Samtec Inc.\n三菱电机 (6503.T)\nOrbotech Ltd.(KLA子公司)\n康宁 (GLW.N)\nNSG (5202.T)\nMKS (MKSI.O)\nPlan Optik AG (P4O.F)\nLPKF激光电子 (LPKF.F)",
-      "font_size": 8.5,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "Samtec Inc.\n三菱电机 (6503.T)\nOrbotech Ltd.(KLA子公司)\n康宁 (GLW.N)\nNSG(5202.T)\nMKS (MKSI.O)\nPlan Optik AG (P4O.F)\nLPKF激光电子 (LPKF.F)",
+      "x": 183,
+      "y": 28,
+      "w": 128,
+      "h": 101,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e085",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "p3",
       "type": "rect",
       "x": 333,
       "y": 56,
-      "w": 125,
-      "h": 85,
+      "w": 126,
+      "h": 86,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e086"
+      "editability": "editable"
     },
     {
+      "id": "p3_t",
       "type": "text",
-      "x": 335,
-      "y": 59,
-      "w": 121,
-      "h": 79,
-      "text": "Ushio (6925.T)\nScreen Holdings (7735.T)\nOnto Innovation (ONTO)\nAdtec Engineering (6260.T)\nORC Manufacturing (6272.T)\nOrbotech Ltd.(KLA子公司)",
-      "font_size": 8.5,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "Ushio (6925.T)\nScreen Holdings(7735.T)\nOnto Innovation(ONTO)\nAdtec Engineering(6260.T)\nORC Manufacturing (6272.T)\nOrbotech Ltd.(KLA子公司)",
+      "x": 333,
+      "y": 56,
+      "w": 126,
+      "h": 86,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e087",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "p4",
       "type": "rect",
-      "x": 472,
-      "y": 177,
-      "w": 175,
-      "h": 29,
-      "fill": "#D8D9DA",
-      "z": 1,
-      "id": "e088"
-    },
-    {
-      "type": "text",
-      "x": 474,
-      "y": 180,
-      "w": 171,
-      "h": 23,
-      "text": "Evatec AG\nSamtec Inc.",
-      "font_size": 8.4,
-      "color": "#262626",
-      "font_weight": 400,
-      "align": "center",
-      "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e089",
-      "line_spacing": 1.25
-    },
-    {
-      "type": "rect",
-      "x": 662,
+      "x": 661,
       "y": 58,
-      "w": 165,
+      "w": 167,
       "h": 89,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e090"
+      "editability": "editable"
     },
     {
+      "id": "p4_t",
       "type": "text",
-      "x": 664,
-      "y": 61,
-      "w": 161,
-      "h": 83,
-      "text": "Orbotech Ltd. (KLA子公司)\nASM Pacific Technology (522.HK)\nMycronic AB (MYCR.ST)\nCyberOptics (Nordson子公司)\nCamtek Ltd. (CAMT.O)\nOmron Corporation (6645.T)\nTest Research, Inc. (3030.TW)\nNagoya Electric Works (6797.T)",
-      "font_size": 8.1,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "Orbotech Ltd. (KLA子公司)\nASM Pacific Technology Ltd. (522.HK)\nMycronic AB (MYCR.ST)\nCyberOptics (Nordson子公司)\nCamtek Ltd. (CAMT.O)\nOmron Corporation (6645.T)\nTest Research, Inc. (3030.TW)\nNagoya Electric Works Co., Ltd. (6797.T)",
+      "x": 661,
+      "y": 58,
+      "w": 167,
+      "h": 89,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e091",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "p5",
       "type": "rect",
-      "x": 21,
-      "y": 517,
-      "w": 126,
-      "h": 66,
+      "x": 471,
+      "y": 176,
+      "w": 177,
+      "h": 31,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e092"
+      "editability": "editable"
     },
     {
+      "id": "p5_t",
       "type": "text",
-      "x": 23,
-      "y": 520,
-      "w": 122,
-      "h": 60,
-      "text": "康宁 (GLW.N)\nAGC (5201.T)\nNSG (5202.T)\n大日本印刷 (7912.T)\nAbsolics (SKC子公司)\nSCHOTT (1SXP.F)",
-      "font_size": 7.7,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "Evatec AG\nSamtec Inc.",
+      "x": 471,
+      "y": 176,
+      "w": 177,
+      "h": 31,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e093",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "b1",
       "type": "rect",
-      "x": 186,
-      "y": 517,
-      "w": 164,
-      "h": 84,
+      "x": 20,
+      "y": 516,
+      "w": 127,
+      "h": 69,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e094"
+      "editability": "editable"
     },
     {
+      "id": "b1_t",
       "type": "text",
-      "x": 188,
-      "y": 520,
-      "w": 160,
-      "h": 78,
-      "text": "JCU (4975.T)\n石原产业 (4028.T)\n三菱化学 (4188.T)\n杜邦 (DD.N)\nMKS (MKSI.O)\n麦德美爱法 (ESLN)\n上村工业 (4966.T)\nTechnic Inc.",
-      "font_size": 7.6,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "康宁(GLW.N)\nAGC(5201.T)\nNSG(5202.T)\n大日本印刷(7912.T)\nAbsolics(SKC子公司)\nSCHOTT(1SXP.F)",
+      "x": 20,
+      "y": 516,
+      "w": 127,
+      "h": 69,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e095",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "b2",
       "type": "rect",
-      "x": 375,
-      "y": 517,
-      "w": 126,
-      "h": 98,
+      "x": 185,
+      "y": 516,
+      "w": 165,
+      "h": 86,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e096"
+      "editability": "editable"
     },
     {
+      "id": "b2_t",
       "type": "text",
-      "x": 377,
-      "y": 520,
-      "w": 122,
-      "h": 92,
-      "text": "Technic Inc.\n太阳油墨 (4626.T)\n昭和电工 (4004.T)\nNordson (NDSN.O)\n亨斯迈 (HUN.N)\nSCC\nMKS (MKSI.O)\n罗门哈斯 (陶氏子公司)\n田村制作所 (6768.T)",
-      "font_size": 8.0,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "JCU (4975.T)\n石原产业 (4028.T)\n三菱化学(4188.T)\n杜邦(DD.N)\nMKS (MKSI.O)\n上村工业(ESL.N)\nTechnic Inc.",
+      "x": 185,
+      "y": 516,
+      "w": 165,
+      "h": 86,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e097",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "b3",
       "type": "rect",
-      "x": 518,
-      "y": 517,
-      "w": 129,
-      "h": 111,
+      "x": 374,
+      "y": 516,
+      "w": 128,
+      "h": 99,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e098"
+      "editability": "editable"
     },
     {
+      "id": "b3_t",
       "type": "text",
-      "x": 520,
-      "y": 520,
-      "w": 125,
-      "h": 105,
-      "text": "Rogers Corporation (ROG.N)\n味之素 (2802.T)\n昭和电工 (4004.T)\nPanasonic (6752.T)\n三菱瓦斯化学 (4182.T)\nLG化学 (051910.KS)\n积水化学工业 (4204.T)\n欣兴电子 (3037.TW)\n斗山 (000150.KS)",
-      "font_size": 8.5,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "Technic Inc.\n太阳油墨(4626.T)\n昭和电工 (4004.T)\nNordson (NDSN.O)\n亨斯迈 (HUN.N)\nSGC\nMKS (MKSI.O)\n罗门哈斯(陶氏子公司)\n田村制作所 (6768.T)",
+      "x": 374,
+      "y": 516,
+      "w": 128,
+      "h": 99,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e099",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
     },
     {
+      "id": "b4",
       "type": "rect",
-      "x": 664,
-      "y": 517,
-      "w": 161,
+      "x": 517,
+      "y": 516,
+      "w": 131,
+      "h": 114,
+      "fill": "#D8D9DA",
+      "z": 1,
+      "editability": "editable"
+    },
+    {
+      "id": "b4_t",
+      "type": "text",
+      "text": "Rogers Corporation (ROG.N)\n味之素 (2802.T)\n昭和电工 (4004.T)\nPanasonic (6752.T)\n三菱瓦斯化学(4182.T)\nLG化学 (051910.KS)\n积水化学工业(4204.T)\n欣兴电子 (3037.TW)\n斗山 (000150.KS)",
+      "x": 517,
+      "y": 516,
+      "w": 131,
+      "h": 114,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "b5",
+      "type": "rect",
+      "x": 663,
+      "y": 516,
+      "w": 163,
       "h": 133,
       "fill": "#D8D9DA",
       "z": 1,
-      "id": "e100"
+      "editability": "editable"
     },
     {
+      "id": "b5_t",
       "type": "text",
-      "x": 666,
-      "y": 520,
-      "w": 157,
-      "h": 127,
-      "text": "旭化成 (3407.T)\n信越化学工业 (4063.T)\n科隆工业 (120110.KS)\n东京应化工业 (4186.T)\n长兴材料工业 (1717.TW)\n昭和电工 (4004.T)\n住友化学 (4005.T)\n杜邦 (DD.N)\n富士胶片 (4901.T)\nAZ材料 (默克子公司)",
-      "font_size": 8.5,
-      "color": "#262626",
-      "font_weight": 400,
+      "text": "旭化成(3407.T)\n信越化学工业 (4063.T)\n科隆工业 (120110.KS)\n东京应化工业(4186.T)\n长兴材料工业 (1717.TW)\n昭和电工 (4004.T)\n住友化学(4005.T)\n杜邦(DD.N)\n富士胶片(4901.T)\nAZ材料（默克子公司）",
+      "x": 663,
+      "y": 516,
+      "w": 163,
+      "h": 133,
+      "font_family": "黑体",
+      "font_size": 7.8,
+      "color": "#000000",
       "align": "center",
       "valign": "middle",
-      "z": 6,
-      "font_family": "Microsoft YaHei",
-      "id": "e101",
-      "line_spacing": 1.25
+      "line_spacing": 1.12,
+      "z": 11,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_tgv",
+      "type": "rect",
+      "x": 18,
+      "y": 254,
+      "w": 127,
+      "h": 23,
+      "fill": "#BF6C1A",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_tgv_t",
+      "type": "text",
+      "text": "TGV",
+      "x": 18,
+      "y": 254,
+      "w": 127,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_laser",
+      "type": "rect",
+      "x": 185,
+      "y": 254,
+      "w": 128,
+      "h": 23,
+      "fill": "#BF6C1A",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_laser_t",
+      "type": "text",
+      "text": "激光钻孔",
+      "x": 185,
+      "y": 254,
+      "w": 128,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_litho",
+      "type": "rect",
+      "x": 327,
+      "y": 254,
+      "w": 127,
+      "h": 23,
+      "fill": "#BF6C1A",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_litho_t",
+      "type": "text",
+      "text": "激光图形化",
+      "x": 327,
+      "y": 254,
+      "w": 127,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_ecd",
+      "type": "rect",
+      "x": 468,
+      "y": 254,
+      "w": 176,
+      "h": 23,
+      "fill": "#BF6C1A",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_ecd_t",
+      "type": "text",
+      "text": "孔金属化和电镀（ECD）",
+      "x": 468,
+      "y": 254,
+      "w": 176,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_aoi",
+      "type": "rect",
+      "x": 664,
+      "y": 254,
+      "w": 162,
+      "h": 23,
+      "fill": "#BF6C1A",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_aoi_t",
+      "type": "text",
+      "text": "量测与检测（AOI/AXI）",
+      "x": 664,
+      "y": 254,
+      "w": 162,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_ck",
+      "type": "rect",
+      "x": 214,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "fill": "#61667C",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_ck_t",
+      "type": "text",
+      "text": "成孔",
+      "x": 214,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_tk",
+      "type": "rect",
+      "x": 430,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "fill": "#61667C",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_tk_t",
+      "type": "text",
+      "text": "填孔布线",
+      "x": 430,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "bar_outer",
+      "type": "rect",
+      "x": 658,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "fill": "#61667C",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_outer_t",
+      "type": "text",
+      "text": "外层制造",
+      "x": 658,
+      "y": 310,
+      "w": 127,
+      "h": 25,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "mat_glass",
+      "type": "rect",
+      "x": 20,
+      "y": 370,
+      "w": 127,
+      "h": 23,
+      "fill": "#721C00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "mat_glass_t",
+      "type": "text",
+      "text": "玻璃基板",
+      "x": 20,
+      "y": 370,
+      "w": 127,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "mat_plating",
+      "type": "rect",
+      "x": 184,
+      "y": 370,
+      "w": 166,
+      "h": 23,
+      "fill": "#721C00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "mat_plating_t",
+      "type": "text",
+      "text": "电镀化学材料",
+      "x": 184,
+      "y": 370,
+      "w": 166,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "mat_solder",
+      "type": "rect",
+      "x": 376,
+      "y": 370,
+      "w": 124,
+      "h": 23,
+      "fill": "#721C00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "mat_solder_t",
+      "type": "text",
+      "text": "阻焊油墨",
+      "x": 376,
+      "y": 370,
+      "w": 124,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "mat_epoxy",
+      "type": "rect",
+      "x": 515,
+      "y": 370,
+      "w": 130,
+      "h": 23,
+      "fill": "#721C00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "mat_epoxy_t",
+      "type": "text",
+      "text": "环氧树脂、BT、ABF",
+      "x": 515,
+      "y": 370,
+      "w": 130,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "mat_dry",
+      "type": "rect",
+      "x": 665,
+      "y": 370,
+      "w": 160,
+      "h": 23,
+      "fill": "#721C00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "mat_dry_t",
+      "type": "text",
+      "text": "干膜光刻胶",
+      "x": 665,
+      "y": 370,
+      "w": 160,
+      "h": 23,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "lg_flow",
+      "type": "rect",
+      "x": 861,
+      "y": 277,
+      "w": 91,
+      "h": 24,
+      "fill": "#61667C",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "lg_flow_t",
+      "type": "text",
+      "text": "流程",
+      "x": 861,
+      "y": 277,
+      "w": 91,
+      "h": 24,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "lg_equip",
+      "type": "rect",
+      "x": 861,
+      "y": 316,
+      "w": 91,
+      "h": 24,
+      "fill": "#D77D28",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "lg_equip_t",
+      "type": "text",
+      "text": "设备",
+      "x": 861,
+      "y": 316,
+      "w": 91,
+      "h": 24,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "lg_mat",
+      "type": "rect",
+      "x": 861,
+      "y": 358,
+      "w": 91,
+      "h": 22,
+      "fill": "#731E00",
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "lg_mat_t",
+      "type": "text",
+      "text": "材料",
+      "x": 861,
+      "y": 358,
+      "w": 91,
+      "h": 22,
+      "font_family": "黑体",
+      "font_size": 11.5,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 10,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "dash_group",
+      "type": "rect",
+      "x": 370,
+      "y": 294,
+      "w": 455,
+      "h": 56,
+      "rx": 7,
+      "fill": "none",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "stroke_dash": "dot",
+      "z": 3,
+      "editability": "editable"
+    },
+    {
+      "id": "ln_laser_litho",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 313,
+      "y1": 266,
+      "x2": 327,
+      "y2": 266,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_litho_ecd",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 454,
+      "y1": 266,
+      "x2": 468,
+      "y2": 266,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_aoi_ecd",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 664,
+      "y1": 266,
+      "x2": 645,
+      "y2": 266,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_ecd_tgv",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.6,
+      "z": 4,
+      "editability": "editable",
+      "points": [
+        [
+          557,
+          277
+        ],
+        [
+          557,
+          285
+        ],
+        [
+          249,
+          285
+        ],
+        [
+          249,
+          277
+        ]
+      ],
+      "arrow_end": true
+    },
+    {
+      "id": "ln_ck_tgv",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "points": [
+        [
+          277,
+          310
+        ],
+        [
+          277,
+          294
+        ],
+        [
+          81,
+          294
+        ],
+        [
+          81,
+          277
+        ]
+      ],
+      "arrow_end": true
+    },
+    {
+      "id": "ln_glass_ck",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "points": [
+        [
+          84,
+          370
+        ],
+        [
+          84,
+          322
+        ],
+        [
+          214,
+          322
+        ]
+      ],
+      "arrow_end": true
+    },
+    {
+      "id": "ln_ck_tk",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.8,
+      "z": 4,
+      "editability": "editable",
+      "x1": 341,
+      "y1": 322,
+      "x2": 430,
+      "y2": 322,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_tk_outer",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.8,
+      "z": 4,
+      "editability": "editable",
+      "x1": 557,
+      "y1": 322,
+      "x2": 658,
+      "y2": 322,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_plating_group",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "points": [
+        [
+          266,
+          370
+        ],
+        [
+          266,
+          348
+        ],
+        [
+          369,
+          348
+        ]
+      ],
+      "arrow_end": true
+    },
+    {
+      "id": "ln_solder_group",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 438,
+      "y1": 370,
+      "x2": 438,
+      "y2": 350,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_epoxy_group",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 571,
+      "y1": 370,
+      "x2": 571,
+      "y2": 350,
+      "arrow_end": true
+    },
+    {
+      "id": "ln_dry_group",
+      "type": "line",
+      "stroke": "#200500",
+      "stroke_width": 1.2,
+      "z": 4,
+      "editability": "editable",
+      "x1": 736,
+      "y1": 370,
+      "x2": 736,
+      "y2": 350,
+      "arrow_end": true
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "text": "图表 4：玻璃基板产业链各环节公司拆解",
+      "x": 17.5,
+      "y": -6,
+      "w": 440,
+      "h": 28,
+      "font_family": "微软雅黑",
+      "font_size": 22.0,
+      "color": "#000000",
+      "align": "left",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 20,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "note1",
+      "type": "text",
+      "text": "注：主要统计海外供应商",
+      "x": 18,
+      "y": 650,
+      "w": 260,
+      "h": 20,
+      "font_family": "黑体",
+      "font_size": 16.0,
+      "color": "#0020A7",
+      "align": "left",
+      "valign": "middle",
+      "line_spacing": 1.0,
+      "z": 20,
+      "editability": "editable",
+      "font_weight": 700
+    },
+    {
+      "id": "ul1",
+      "type": "line",
+      "stroke": "#0020A7",
+      "stroke_width": 1.2,
+      "z": 20,
+      "editability": "editable",
+      "x1": 18,
+      "y1": 669,
+      "x2": 193,
+      "y2": 669
+    },
+    {
+      "id": "ul2",
+      "type": "line",
+      "stroke": "#0020A7",
+      "stroke_width": 1.2,
+      "z": 20,
+      "editability": "editable",
+      "x1": 18,
+      "y1": 690,
+      "x2": 352,
+      "y2": 690
+    },
+    {
+      "id": "l_agc",
+      "type": "image",
+      "asset_id": "a_l_agc",
+      "x": 21,
+      "y": 154,
+      "w": 47,
+      "h": 26,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_samtec1",
+      "type": "image",
+      "asset_id": "a_l_samtec1",
+      "x": 78,
+      "y": 154,
+      "w": 70,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_3dgs",
+      "type": "image",
+      "asset_id": "a_l_3dgs",
+      "x": 61,
+      "y": 183,
+      "w": 49,
+      "h": 28,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_corning1",
+      "type": "image",
+      "asset_id": "a_l_corning1",
+      "x": 38,
+      "y": 224,
+      "w": 98,
+      "h": 16,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_samtec2",
+      "type": "image",
+      "asset_id": "a_l_samtec2",
+      "x": 191,
+      "y": 139,
+      "w": 65,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_orbotech1",
+      "type": "image",
+      "asset_id": "a_l_orbotech1",
+      "x": 187,
+      "y": 173,
+      "w": 68,
+      "h": 18,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_melco",
+      "type": "image",
+      "asset_id": "a_l_melco",
+      "x": 265,
+      "y": 167,
+      "w": 48,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_corning2",
+      "type": "image",
+      "asset_id": "a_l_corning2",
+      "x": 185,
+      "y": 201,
+      "w": 74,
+      "h": 13,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_nsg1",
+      "type": "image",
+      "asset_id": "a_l_nsg1",
+      "x": 267,
+      "y": 198,
+      "w": 43,
+      "h": 25,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_mkslaser",
+      "type": "image",
+      "asset_id": "a_l_mkslaser",
+      "x": 185,
+      "y": 226,
+      "w": 64,
+      "h": 15,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_lpkf",
+      "type": "image",
+      "asset_id": "a_l_lpkf",
+      "x": 248,
+      "y": 225,
+      "w": 65,
+      "h": 21,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_ushio",
+      "type": "image",
+      "asset_id": "a_l_ushio",
+      "x": 329,
+      "y": 156,
+      "w": 60,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_screen",
+      "type": "image",
+      "asset_id": "a_l_screen",
+      "x": 398,
+      "y": 161,
+      "w": 64,
+      "h": 16,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_onto",
+      "type": "image",
+      "asset_id": "a_l_onto",
+      "x": 328,
+      "y": 186,
+      "w": 57,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_adtec",
+      "type": "image",
+      "asset_id": "a_l_adtec",
+      "x": 397,
+      "y": 190,
+      "w": 58,
+      "h": 18,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_orc",
+      "type": "image",
+      "asset_id": "a_l_orc",
+      "x": 328,
+      "y": 216,
+      "w": 53,
+      "h": 26,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_orbotech2",
+      "type": "image",
+      "asset_id": "a_l_orbotech2",
+      "x": 392,
+      "y": 221,
+      "w": 72,
+      "h": 21,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_evatec",
+      "type": "image",
+      "asset_id": "a_l_evatec",
+      "x": 477,
+      "y": 211,
+      "w": 79,
+      "h": 30,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_samtec3",
+      "type": "image",
+      "asset_id": "a_l_samtec3",
+      "x": 556,
+      "y": 217,
+      "w": 84,
+      "h": 27,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_cyberoptics",
+      "type": "image",
+      "asset_id": "a_l_cyberoptics",
+      "x": 662,
+      "y": 163,
+      "w": 87,
+      "h": 15,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_mycronic",
+      "type": "image",
+      "asset_id": "a_l_mycronic",
+      "x": 760,
+      "y": 164,
+      "w": 63,
+      "h": 11,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_omron",
+      "type": "image",
+      "asset_id": "a_l_omron",
+      "x": 662,
+      "y": 192,
+      "w": 51,
+      "h": 13,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_orbotech3",
+      "type": "image",
+      "asset_id": "a_l_orbotech3",
+      "x": 714,
+      "y": 192,
+      "w": 82,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_tri",
+      "type": "image",
+      "asset_id": "a_l_tri",
+      "x": 804,
+      "y": 191,
+      "w": 26,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_asmpt",
+      "type": "image",
+      "asset_id": "a_l_asmpt",
+      "x": 668,
+      "y": 226,
+      "w": 47,
+      "h": 12,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_nagase",
+      "type": "image",
+      "asset_id": "a_l_nagase",
+      "x": 719,
+      "y": 221,
+      "w": 52,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "l_camtek",
+      "type": "image",
+      "asset_id": "a_l_camtek",
+      "x": 775,
+      "y": 216,
+      "w": 49,
+      "h": 25,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_corning",
+      "type": "image",
+      "asset_id": "a_b_corning",
+      "x": 17,
+      "y": 404,
+      "w": 72,
+      "h": 21,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_agc",
+      "type": "image",
+      "asset_id": "a_b_agc",
+      "x": 97,
+      "y": 404,
+      "w": 49,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_absolics",
+      "type": "image",
+      "asset_id": "a_b_absolics",
+      "x": 20,
+      "y": 440,
+      "w": 84,
+      "h": 16,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_nsg",
+      "type": "image",
+      "asset_id": "a_b_nsg",
+      "x": 111,
+      "y": 440,
+      "w": 37,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_schott",
+      "type": "image",
+      "asset_id": "a_b_schott",
+      "x": 17,
+      "y": 475,
+      "w": 67,
+      "h": 23,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_dnp",
+      "type": "image",
+      "asset_id": "a_b_dnp",
+      "x": 90,
+      "y": 478,
+      "w": 55,
+      "h": 18,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_macdermid",
+      "type": "image",
+      "asset_id": "a_b_macdermid",
+      "x": 188,
+      "y": 406,
+      "w": 94,
+      "h": 15,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_dupont1",
+      "type": "image",
+      "asset_id": "a_b_dupont1",
+      "x": 286,
+      "y": 406,
+      "w": 67,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_mksatotech1",
+      "type": "image",
+      "asset_id": "a_b_mksatotech1",
+      "x": 183,
+      "y": 445,
+      "w": 73,
+      "h": 15,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_isk",
+      "type": "image",
+      "asset_id": "a_b_isk",
+      "x": 293,
+      "y": 445,
+      "w": 32,
+      "h": 24,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_technic1",
+      "type": "image",
+      "asset_id": "a_b_technic1",
+      "x": 185,
+      "y": 487,
+      "w": 64,
+      "h": 21,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_jcu",
+      "type": "image",
+      "asset_id": "a_b_jcu",
+      "x": 264,
+      "y": 483,
+      "w": 22,
+      "h": 24,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_mitsubishi",
+      "type": "image",
+      "asset_id": "a_b_mitsubishi",
+      "x": 293,
+      "y": 487,
+      "w": 64,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_technic2",
+      "type": "image",
+      "asset_id": "a_b_technic2",
+      "x": 374,
+      "y": 401,
+      "w": 43,
+      "h": 15,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_taiyoink",
+      "type": "image",
+      "asset_id": "a_b_taiyoink",
+      "x": 421,
+      "y": 402,
+      "w": 79,
+      "h": 12,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_showa1",
+      "type": "image",
+      "asset_id": "a_b_showa1",
+      "x": 373,
+      "y": 425,
+      "w": 49,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_huntsman_blue",
+      "type": "image",
+      "asset_id": "a_b_huntsman_blue",
+      "x": 435,
+      "y": 424,
+      "w": 68,
+      "h": 23,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_huntsman",
+      "type": "image",
+      "asset_id": "a_b_huntsman",
+      "x": 373,
+      "y": 455,
+      "w": 72,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_sekisui1",
+      "type": "image",
+      "asset_id": "a_b_sekisui1",
+      "x": 456,
+      "y": 454,
+      "w": 35,
+      "h": 31,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_mksaltech2",
+      "type": "image",
+      "asset_id": "a_b_mksaltech2",
+      "x": 375,
+      "y": 483,
+      "w": 34,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_hexagon",
+      "type": "image",
+      "asset_id": "a_b_hexagon",
+      "x": 415,
+      "y": 482,
+      "w": 26,
+      "h": 28,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_tamura",
+      "type": "image",
+      "asset_id": "a_b_tamura",
+      "x": 442,
+      "y": 477,
+      "w": 66,
+      "h": 29,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_doosan",
+      "type": "image",
+      "asset_id": "a_b_doosan",
+      "x": 516,
+      "y": 401,
+      "w": 39,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_unimicron",
+      "type": "image",
+      "asset_id": "a_b_unimicron",
+      "x": 557,
+      "y": 399,
+      "w": 41,
+      "h": 21,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_lgchem",
+      "type": "image",
+      "asset_id": "a_b_lgchem",
+      "x": 598,
+      "y": 399,
+      "w": 50,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_showa2",
+      "type": "image",
+      "asset_id": "a_b_showa2",
+      "x": 518,
+      "y": 436,
+      "w": 31,
+      "h": 20,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_mgc",
+      "type": "image",
+      "asset_id": "a_b_mgc",
+      "x": 553,
+      "y": 436,
+      "w": 51,
+      "h": 17,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_sekisui2",
+      "type": "image",
+      "asset_id": "a_b_sekisui2",
+      "x": 605,
+      "y": 434,
+      "w": 47,
+      "h": 17,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_panasonic",
+      "type": "image",
+      "asset_id": "a_b_panasonic",
+      "x": 518,
+      "y": 466,
+      "w": 51,
+      "h": 24,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_ajinomoto",
+      "type": "image",
+      "asset_id": "a_b_ajinomoto",
+      "x": 570,
+      "y": 462,
+      "w": 26,
+      "h": 28,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_rogers",
+      "type": "image",
+      "asset_id": "a_b_rogers",
+      "x": 598,
+      "y": 467,
+      "w": 55,
+      "h": 14,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_asahikasei",
+      "type": "image",
+      "asset_id": "a_b_asahikasei",
+      "x": 670,
+      "y": 400,
+      "w": 81,
+      "h": 12,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_shinetsu",
+      "type": "image",
+      "asset_id": "a_b_shinetsu",
+      "x": 756,
+      "y": 399,
+      "w": 66,
+      "h": 14,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_kolon",
+      "type": "image",
+      "asset_id": "a_b_kolon",
+      "x": 672,
+      "y": 422,
+      "w": 109,
+      "h": 11,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_tok",
+      "type": "image",
+      "asset_id": "a_b_tok",
+      "x": 789,
+      "y": 420,
+      "w": 30,
+      "h": 12,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_cseries",
+      "type": "image",
+      "asset_id": "a_b_cseries",
+      "x": 681,
+      "y": 435,
+      "w": 45,
+      "h": 26,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_az",
+      "type": "image",
+      "asset_id": "a_b_az",
+      "x": 740,
+      "y": 438,
+      "w": 69,
+      "h": 19,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_sumitomo",
+      "type": "image",
+      "asset_id": "a_b_sumitomo",
+      "x": 682,
+      "y": 460,
+      "w": 55,
+      "h": 24,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_fujifilm",
+      "type": "image",
+      "asset_id": "a_b_fujifilm",
+      "x": 739,
+      "y": 468,
+      "w": 75,
+      "h": 12,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_dupont2",
+      "type": "image",
+      "asset_id": "a_b_dupont2",
+      "x": 686,
+      "y": 484,
+      "w": 71,
+      "h": 22,
+      "z": 12,
+      "editability": "asset"
+    },
+    {
+      "id": "b_changchun",
+      "type": "image",
+      "asset_id": "a_b_changchun",
+      "x": 775,
+      "y": 486,
+      "w": 29,
+      "h": 18,
+      "z": 12,
+      "editability": "asset"
     }
   ]
 }
