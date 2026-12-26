@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="981" height="826" viewBox="0 0 981 826">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrow_rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="context-stroke"/></marker></defs>
+<rect id="_background" x="0" y="0" width="981" height="826" fill="#FFFFFF"/>
+<rect id="band1" data-editability="editable" x="7" y="3" width="970" height="31" rx="0" ry="0" fill="#863814"/>
+<rect id="band2" data-editability="editable" x="7" y="261" width="970" height="30" rx="0" ry="0" fill="#863814"/>
+<rect id="band3" data-editability="editable" x="7" y="456" width="970" height="30" rx="0" ry="0" fill="#863814"/>
+<rect id="band4" data-editability="editable" x="7" y="646" width="970" height="30" rx="0" ry="0" fill="#863814"/>
+<rect id="hdr1" data-editability="editable" x="7" y="47" width="310" height="31" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr2" data-editability="editable" x="336" y="47" width="311" height="31" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr3" data-editability="editable" x="665" y="47" width="311" height="31" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr4" data-editability="editable" x="7" y="302" width="466" height="30" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr5" data-editability="editable" x="510" y="302" width="466" height="30" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr6" data-editability="editable" x="7" y="496" width="310" height="32" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr7" data-editability="editable" x="335" y="496" width="311" height="32" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr8" data-editability="editable" x="665" y="496" width="147" height="32" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr9" data-editability="editable" x="829" y="496" width="146" height="32" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr10" data-editability="editable" x="7" y="688" width="465" height="29" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="hdr11" data-editability="editable" x="510" y="687" width="465" height="30" rx="0" ry="0" fill="#DDC8AB" stroke="#D0B289" stroke-width="1"/>
+<rect id="p_tech_l" data-editability="editable" x="5" y="332" width="469" height="112" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_tech_r" data-editability="editable" x="508" y="332" width="469" height="112" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_app_a" data-editability="editable" x="5" y="532" width="314" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_app_b" data-editability="editable" x="335" y="532" width="312" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_app_c" data-editability="editable" x="664" y="532" width="148" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_app_d" data-editability="editable" x="829" y="532" width="147" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_look_l" data-editability="editable" x="6" y="716" width="467" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="p_look_r" data-editability="editable" x="508" y="716" width="468" height="104" rx="0" ry="0" fill="none" stroke="#C49E69" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_brain" data-editability="editable" x="11" y="340" width="149" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_perc" data-editability="editable" x="166" y="340" width="148" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_act" data-editability="editable" x="320" y="340" width="148" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_llm" data-editability="editable" x="514" y="340" width="148" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_mem" data-editability="editable" x="668" y="340" width="148" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_tool" data-editability="editable" x="822" y="340" width="149" height="96" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_hier" data-editability="editable" x="13" y="532" width="142" height="99" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_case1" data-editability="editable" x="168" y="532" width="142" height="99" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_type" data-editability="editable" x="343" y="532" width="141" height="99" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_case2" data-editability="editable" x="497" y="532" width="141" height="99" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_diff" data-editability="editable" x="514" y="727" width="219" height="92" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="c_risk" data-editability="editable" x="753" y="727" width="218" height="92" rx="0" ry="0" fill="none" stroke="#D5D3D3" stroke-width="1" stroke-dasharray="8,4"/>
+<rect id="s1_1" data-editability="editable" x="5" y="89" width="313" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_2" data-editability="editable" x="5" y="181" width="313" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_3" data-editability="editable" x="336" y="90" width="312" height="43" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_4" data-editability="editable" x="336" y="145" width="312" height="24" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_5" data-editability="editable" x="336" y="181" width="312" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_6" data-editability="editable" x="666" y="90" width="148" height="24" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_7" data-editability="editable" x="828" y="90" width="148" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_8" data-editability="editable" x="665" y="127" width="149" height="43" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_9" data-editability="editable" x="828" y="126" width="148" height="43" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1_10" data-editability="editable" x="666" y="181" width="148" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="s1d_1" data-editability="editable" x="7" y="219" width="310" height="28" rx="0" ry="0" fill="#767171"/>
+<rect id="s1d_2" data-editability="editable" x="337" y="219" width="310" height="29" rx="0" ry="0" fill="#767171"/>
+<rect id="s1d_3" data-editability="editable" x="666" y="219" width="309" height="29" rx="0" ry="0" fill="#767171"/>
+<rect id="g_1" data-editability="editable" x="13" y="341" width="147" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_2" data-editability="editable" x="167" y="341" width="148" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_3" data-editability="editable" x="321" y="341" width="148" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_4" data-editability="editable" x="515" y="341" width="148" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_5" data-editability="editable" x="670" y="341" width="147" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_6" data-editability="editable" x="824" y="341" width="147" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_7" data-editability="editable" x="515" y="368" width="148" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_8" data-editability="editable" x="15" y="534" width="140" height="23" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_9" data-editability="editable" x="170" y="534" width="140" height="23" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_10" data-editability="editable" x="344" y="534" width="141" height="23" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_11" data-editability="editable" x="499" y="534" width="140" height="23" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_12" data-editability="editable" x="833" y="534" width="140" height="23" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_13" data-editability="editable" x="833" y="588" width="140" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_14" data-editability="editable" x="4" y="727" width="227" height="26" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_15" data-editability="editable" x="247" y="726" width="227" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_16" data-editability="editable" x="4" y="761" width="471" height="26" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_17" data-editability="editable" x="4" y="795" width="227" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_18" data-editability="editable" x="248" y="795" width="227" height="25" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_19" data-editability="editable" x="516" y="728" width="216" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<rect id="g_20" data-editability="editable" x="755" y="728" width="216" height="22" rx="0" ry="0" fill="#E7E6E6"/>
+<line id="ar_left" data-editability="editable" x1="161.5" y1="116" x2="161.5" y2="178" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line id="ar_r1" data-editability="editable" x1="816" y1="102" x2="826" y2="102" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line id="ar_r2" data-editability="editable" x1="903" y1="114" x2="903" y2="124" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line id="ar_r3" data-editability="editable" x1="827" y1="148" x2="816" y2="148" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line id="ar_r4" data-editability="editable" x1="739.5" y1="170" x2="739.5" y2="179" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<text id="band1_t" font-family="微软雅黑, sans-serif" font-size="17.0" fill="#FFFFFF" data-editability="editable" x="492.0" y="27.0" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">概览：基于LLM的自主智能代理，朝AGI更进一步</tspan></text>
+<text id="band2_t" font-family="微软雅黑, sans-serif" font-size="17.0" fill="#FFFFFF" data-editability="editable" x="492.0" y="284.5" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">技术篇：以LLM为基座，拓展感知和行动等功能模块</tspan></text>
+<text id="band3_t" font-family="微软雅黑, sans-serif" font-size="17.0" fill="#FFFFFF" data-editability="editable" x="492.0" y="479.5" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">应用篇：单代理和多代理并举，任务解决和游戏场景落地较快</tspan></text>
+<text id="band4_t" font-family="微软雅黑, sans-serif" font-size="17.0" fill="#FFFFFF" data-editability="editable" x="492.0" y="669.5" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">前瞻探讨：软件架构或将重塑，Agent as a Service有望成为潜在商业模式</tspan></text>
+<text id="hdr1_t" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="162.0" y="69.0" text-anchor="middle" font-weight="700"><tspan x="162.0" dy="0">何为AI Agent？</tspan></text>
+<text id="hdr2_t" font-family="微软雅黑, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="491.5" y="69.5" text-anchor="middle" font-weight="700"><tspan x="491.5" dy="0">AI Agent较ChatGPT的进步之处</tspan></text>
+<text id="hdr3_t" font-family="微软雅黑, sans-serif" font-size="14.5" fill="#000000" data-editability="editable" x="820.5" y="69.75" text-anchor="middle" font-weight="700"><tspan x="820.5" dy="0">从符号逻辑到泛化学习，逐渐接近AGI</tspan></text>
+<text id="hdr4_t" font-family="微软雅黑, sans-serif" font-size="14.5" fill="#000000" data-editability="editable" x="240.0" y="324.25" text-anchor="middle" font-weight="700"><tspan x="240.0" dy="0">系统框架#1：来自复旦NLP团队</tspan></text>
+<text id="hdr5_t" font-family="微软雅黑, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="743.0" y="324.0" text-anchor="middle" font-weight="700"><tspan x="743.0" dy="0">系统框架#2：来自OpenAI安全团队负责人</tspan></text>
+<text id="hdr6_t" font-family="微软雅黑, sans-serif" font-size="14.5" fill="#000000" data-editability="editable" x="162.0" y="519.25" text-anchor="middle" font-weight="700"><tspan x="162.0" dy="0">单代理模式</tspan></text>
+<text id="hdr7_t" font-family="微软雅黑, sans-serif" font-size="14.5" fill="#000000" data-editability="editable" x="490.5" y="519.25" text-anchor="middle" font-weight="700"><tspan x="490.5" dy="0">多代理模式</tspan></text>
+<text id="hdr8_t" font-family="微软雅黑, sans-serif" font-size="15.0" fill="#000000" data-editability="editable" x="738.5" y="519.5" text-anchor="middle" font-weight="700"><tspan x="738.5" dy="0">人机交互模式</tspan></text>
+<text id="hdr9_t" font-family="微软雅黑, sans-serif" font-size="14.5" fill="#000000" data-editability="editable" x="902.0" y="519.25" text-anchor="middle" font-weight="700"><tspan x="902.0" dy="0">AI能力评判标准</tspan></text>
+<text id="hdr10_t" font-family="微软雅黑, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="239.5" y="709.5" text-anchor="middle" font-weight="700"><tspan x="239.5" dy="0">AI Agent长期展望</tspan></text>
+<text id="hdr11_t" font-family="微软雅黑, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="742.5" y="709.0" text-anchor="middle" font-weight="700"><tspan x="742.5" dy="0">AI Agent潜在风险和落地难点</tspan></text>
+<text id="s1_1_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="161.5" y="107.5" text-anchor="middle" font-weight="700"><tspan x="161.5" dy="0">运动于动态环境、具有较高自制能力的实体</tspan></text>
+<text id="s1_2_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="161.5" y="199.5" text-anchor="middle" font-weight="700"><tspan x="161.5" dy="0">能够感知环境、自主决策并执行动作的智能实体</tspan></text>
+<text id="s1_3_t" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="492.0" y="110.525" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">具备独立思考和自主决策能力，输出结果不依赖</tspan><tspan x="492.0" dy="14.95">prompt的清晰程度</tspan></text>
+<text id="s1_4_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="492.0" y="163.0" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">具备行动能力，能够帮助用户完成具体任务</tspan></text>
+<text id="s1_5_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="492.0" y="199.5" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">是大模型在工程学上的进一步迭代</tspan></text>
+<text id="s1_6_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="740.0" y="108.0" text-anchor="middle" font-weight="700"><tspan x="740.0" dy="0">符号型Agent</tspan></text>
+<text id="s1_7_t" font-family="微软雅黑, sans-serif" font-size="11.5" fill="#000000" data-editability="editable" x="902.0" y="108.25" text-anchor="middle" font-weight="700"><tspan x="902.0" dy="0">反应型Agent</tspan></text>
+<text id="s1_8_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="739.5" y="147.6" text-anchor="middle" font-weight="700"><tspan x="739.5" dy="0">基于迁移学习和元学习</tspan><tspan x="739.5" dy="13.799999999999999">的Agent</tspan></text>
+<text id="s1_9_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="902.0" y="153.5" text-anchor="middle" font-weight="700"><tspan x="902.0" dy="0">基于强化学习的Agent</tspan></text>
+<text id="s1_10_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="740.0" y="199.5" text-anchor="middle" font-weight="700"><tspan x="740.0" dy="0">基于LLM的Agent</tspan></text>
+<text id="s1d_1_t" font-family="微软雅黑, sans-serif" font-size="13.5" fill="#FFFFFF" data-editability="editable" x="162.0" y="239.75" text-anchor="middle" font-weight="700"><tspan x="162.0" dy="0">应具备环境感知性、决策自主性、动作自为性</tspan></text>
+<text id="s1d_2_t" font-family="微软雅黑, sans-serif" font-size="13.5" fill="#FFFFFF" data-editability="editable" x="492.0" y="240.25" text-anchor="middle" font-weight="700"><tspan x="492.0" dy="0">技术框架更复杂、功能更完善、用户体验更好</tspan></text>
+<text id="s1d_3_t" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#FFFFFF" data-editability="editable" x="820.5" y="240.0" text-anchor="middle" font-weight="700"><tspan x="820.5" dy="0">补齐大模型短板的AI Agent有望接近AGI的奇点</tspan></text>
+<text id="g_1_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="86.5" y="358.0" text-anchor="middle" font-weight="700"><tspan x="86.5" dy="0">Brain控制端</tspan></text>
+<text id="g_2_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="241.0" y="358.0" text-anchor="middle" font-weight="700"><tspan x="241.0" dy="0">Perception感知端</tspan></text>
+<text id="g_3_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="395.0" y="358.0" text-anchor="middle" font-weight="700"><tspan x="395.0" dy="0">Action行动端</tspan></text>
+<text id="g_4_t" font-family="微软雅黑, sans-serif" font-size="11.0" fill="#000000" data-editability="editable" x="589.0" y="357.5" text-anchor="middle" font-weight="700"><tspan x="589.0" dy="0">LLM</tspan></text>
+<text id="g_5_t" font-family="微软雅黑, sans-serif" font-size="11.0" fill="#000000" data-editability="editable" x="743.5" y="357.5" text-anchor="middle" font-weight="700"><tspan x="743.5" dy="0">Memory记忆</tspan></text>
+<text id="g_6_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="897.5" y="358.0" text-anchor="middle" font-weight="700"><tspan x="897.5" dy="0">Tool Use工具使用</tspan></text>
+<text id="g_7_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="589.0" y="385.0" text-anchor="middle" font-weight="700"><tspan x="589.0" dy="0">Planning规划</tspan></text>
+<text id="g_8_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="85.0" y="551.5" text-anchor="middle" font-weight="700"><tspan x="85.0" dy="0">层次划分</tspan></text>
+<text id="g_9_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="240.0" y="551.5" text-anchor="middle" font-weight="700"><tspan x="240.0" dy="0">应用实例</tspan></text>
+<text id="g_10_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="414.5" y="551.5" text-anchor="middle" font-weight="700"><tspan x="414.5" dy="0">类型划分</tspan></text>
+<text id="g_11_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="569.0" y="551.5" text-anchor="middle" font-weight="700"><tspan x="569.0" dy="0">应用实例</tspan></text>
+<text id="g_12_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="903.0" y="551.5" text-anchor="middle" font-weight="700"><tspan x="903.0" dy="0">单代理模式评判标准</tspan></text>
+<text id="g_13_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="903.0" y="605.0" text-anchor="middle" font-weight="700"><tspan x="903.0" dy="0">多代理模式评判标准</tspan></text>
+<text id="g_14_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="117.5" y="746.0" text-anchor="middle" font-weight="700"><tspan x="117.5" dy="0">有望兼具工具属性和人格属性</tspan></text>
+<text id="g_15_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="360.5" y="744.5" text-anchor="middle" font-weight="700"><tspan x="360.5" dy="0">有望带来人机交互方式的变革</tspan></text>
+<text id="g_16_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="239.5" y="780.0" text-anchor="middle" font-weight="700"><tspan x="239.5" dy="0">软件架构有望从过程导向迁移到目标导向，推动AI基础设施化</tspan></text>
+<text id="g_17_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="117.5" y="813.5" text-anchor="middle" font-weight="700"><tspan x="117.5" dy="0">Agent as a Service或是潜在商业模式</tspan></text>
+<text id="g_18_t" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="361.5" y="814.0" text-anchor="middle" font-weight="700"><tspan x="361.5" dy="0">有望多方向、多维度同时迭代发展</tspan></text>
+<text id="g_19_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="624.0" y="745.0" text-anchor="middle" font-weight="700"><tspan x="624.0" dy="0">落地难点</tspan></text>
+<text id="g_20_t" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="863.0" y="745.0" text-anchor="middle" font-weight="700"><tspan x="863.0" dy="0">潜在风险及应对方式</tspan></text>
+<text id="b_01" font-family="微软雅黑, sans-serif" font-size="12.5" fill="#000000" data-editability="editable" x="21.0" y="381.3" text-anchor="start" font-weight="700"><tspan x="21.0" dy="0">自然语言交互　知识</tspan></text>
+<text id="b_02" font-family="微软雅黑, sans-serif" font-size="12.5" fill="#000000" data-editability="editable" x="44.0" y="404.3" text-anchor="start" font-weight="700"><tspan x="44.0" dy="0">记忆　推理与规划</tspan></text>
+<text id="b_03" font-family="微软雅黑, sans-serif" font-size="12.5" fill="#000000" data-editability="editable" x="62.0" y="426.3" text-anchor="start" font-weight="700"><tspan x="62.0" dy="0">泛化能力</tspan></text>
+<text id="b_04" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="181.0" y="389.7" text-anchor="start" font-weight="700"><tspan x="181.0" dy="0">文本输入　视觉输入</tspan></text>
+<text id="b_05" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="182.0" y="418.7" text-anchor="start" font-weight="700"><tspan x="182.0" dy="0">听觉输入　其他输入</tspan></text>
+<text id="b_06" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="370.0" y="380.9" text-anchor="start" font-weight="700"><tspan x="370.0" dy="0">文本输出</tspan></text>
+<text id="b_07" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="370.0" y="403.9" text-anchor="start" font-weight="700"><tspan x="370.0" dy="0">工具调用</tspan></text>
+<text id="b_08" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="370.0" y="425.9" text-anchor="start" font-weight="700"><tspan x="370.0" dy="0">具身行为</tspan></text>
+<text id="b_09" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="564.0" y="403.9" text-anchor="start" font-weight="700"><tspan x="564.0" dy="0">拆解任务</tspan></text>
+<text id="b_10" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="546.0" y="425.9" text-anchor="start" font-weight="700"><tspan x="546.0" dy="0">试错和自我反思</tspan></text>
+<text id="b_11" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="706.0" y="380.9" text-anchor="start" font-weight="700"><tspan x="706.0" dy="0">信息原始输入</tspan></text>
+<text id="b_12" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="712.0" y="403.9" text-anchor="start" font-weight="700"><tspan x="712.0" dy="0">上下文学习</tspan></text>
+<text id="b_13" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="706.0" y="425.9" text-anchor="start" font-weight="700"><tspan x="706.0" dy="0">外部矢量存储</tspan></text>
+<text id="b_14" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="862.0" y="388.9" text-anchor="start" font-weight="700"><tspan x="862.0" dy="0">外部API调用</tspan></text>
+<text id="b_15" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="855.0" y="417.9" text-anchor="start" font-weight="700"><tspan x="855.0" dy="0">专有数据库访问</tspan></text>
+<text id="b_16" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="51.0" y="574.9" text-anchor="start" font-weight="700"><tspan x="51.0" dy="0">任务导向层次</tspan></text>
+<text id="b_17" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="51.0" y="596.9" text-anchor="start" font-weight="700"><tspan x="51.0" dy="0">创新导向层次</tspan></text>
+<text id="b_18" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="36.0" y="619.9" text-anchor="start" font-weight="700"><tspan x="36.0" dy="0">生命周期导向层次</tspan></text>
+<text id="b_19" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="170.0" y="576.9" text-anchor="start" font-weight="400"><tspan x="170.0" dy="0">OpenAI GPTs　AutoGPT</tspan></text>
+<text id="b_20" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="172.0" y="597.9" text-anchor="start" font-weight="400"><tspan x="172.0" dy="0">GPT-Engineer　Adept.AI</tspan></text>
+<text id="b_21" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="185.0" y="618.9" text-anchor="start" font-weight="700"><tspan x="185.0" dy="0">Voyager　澜码科技</tspan></text>
+<text id="b_22" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="387.0" y="584.9" text-anchor="start" font-weight="700"><tspan x="387.0" dy="0">合作型交互</tspan></text>
+<text id="b_23" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="387.0" y="609.9" text-anchor="start" font-weight="700"><tspan x="387.0" dy="0">对抗型交互</tspan></text>
+<text id="b_24" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="520.0" y="574.9" text-anchor="start" font-weight="700"><tspan x="520.0" dy="0">斯坦福虚拟AI小镇</tspan></text>
+<text id="b_25" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="507.0" y="598.9" text-anchor="start" font-weight="400"><tspan x="507.0" dy="0">MetaGPT　BabyAGI</tspan></text>
+<text id="b_26" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="518.0" y="620.9" text-anchor="start" font-weight="700"><tspan x="518.0" dy="0">面壁智能ChatDev</tspan></text>
+<text id="b_27" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="708.0" y="567.9" text-anchor="start" font-weight="700"><tspan x="708.0" dy="0">不平等交互</tspan></text>
+<text id="b_28" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="715.0" y="604.9" text-anchor="start" font-weight="700"><tspan x="715.0" dy="0">平等交互</tspan></text>
+<text id="b_29" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="867.0" y="570.9" text-anchor="start" font-weight="400"><tspan x="867.0" dy="0">AgentBench</tspan></text>
+<text id="b_30" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="870.0" y="623.9" text-anchor="start" font-weight="400"><tspan x="870.0" dy="0">AgentVerse</tspan></text>
+<text id="b_31" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="535.0" y="771.9" text-anchor="start" font-weight="700"><tspan x="535.0" dy="0">大模型基础能力、多模态、多代理</tspan></text>
+<text id="b_32" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="554.0" y="785.9" text-anchor="start" font-weight="700"><tspan x="554.0" dy="0">交互、人机交互等技术挑战</tspan></text>
+<text id="b_33" font-family="微软雅黑, sans-serif" font-size="12.0" fill="#000000" data-editability="editable" x="575.0" y="804.9" text-anchor="start" font-weight="700"><tspan x="575.0" dy="0">推理算力成本高昂</tspan></text>
+<text id="b_34" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="784.0" y="771.7" text-anchor="start" font-weight="700"><tspan x="784.0" dy="0">安全问题</tspan></text>
+<text id="b_35" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="889.0" y="771.7" text-anchor="start" font-weight="700"><tspan x="889.0" dy="0">社会问题</tspan></text>
+<text id="b_36" font-family="微软雅黑, sans-serif" font-size="13.0" fill="#000000" data-editability="editable" x="784.0" y="799.7" text-anchor="start" font-weight="700"><tspan x="784.0" dy="0">法律问题</tspan></text>
+</svg>

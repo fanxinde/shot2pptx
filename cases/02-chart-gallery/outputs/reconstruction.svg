@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1450" height="284" viewBox="0 0 1450 284">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrow_rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="context-stroke"/></marker></defs>
+<rect id="_background" x="0" y="0" width="1450" height="284" fill="#FFFFFF"/>
+<rect id="bg" data-editability="editable" x="0" y="0" width="1450" height="284" rx="0" ry="0" fill="#FFFFFF"/>
+<rect id="frame1" data-editability="editable" x="11" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="frame2" data-editability="editable" x="491" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="frame3" data-editability="editable" x="971" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<g id="chart1" data-editability="editable" font-family="Arial, Microsoft YaHei, sans-serif">
+<rect x="94.93" y="177.95" width="4.84" height="61.05" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="145.48" y="75.65" width="4.84" height="163.35" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="196.03" y="83.35" width="4.84" height="155.65" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="246.58" y="214.80" width="4.84" height="24.20" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="297.13" y="204.35" width="4.84" height="34.65" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="347.68" y="167.50" width="4.84" height="71.50" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="398.24" y="213.15" width="4.84" height="25.85" fill="#1B2F40" stroke="none" stroke-width="0.0"/>
+<rect x="420.00" y="83.00" width="10.00" height="8.00" fill="#345B7D" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="103.00" width="10.00" height="8.00" fill="#00BB8F" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="123.00" width="10.00" height="8.00" fill="#259AD7" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="143.00" width="10.00" height="8.00" fill="#F69A2F" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="163.00" width="10.00" height="8.00" fill="#EA4B3F" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="183.00" width="10.00" height="8.00" fill="#8F64AF" stroke="none" stroke-width="0"/>
+<rect x="420.00" y="203.00" width="10.00" height="8.00" fill="#1B2F40" stroke="none" stroke-width="0"/>
+<line x1="89.00" y1="239.00" x2="409.00" y2="239.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="134.71" y1="239.00" x2="134.71" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="180.43" y1="239.00" x2="180.43" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="226.14" y1="239.00" x2="226.14" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="271.86" y1="239.00" x2="271.86" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="317.57" y1="239.00" x2="317.57" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="363.29" y1="239.00" x2="363.29" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="409.00" y1="239.00" x2="409.00" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<text x="247.50" y="24.50" text-anchor="middle" dominant-baseline="central" font-size="25.0" fill="#000000" font-weight="bold">柱状图</text>
+<text x="84.00" y="239.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0</text>
+<text x="84.00" y="184.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">50000</text>
+<text x="84.00" y="129.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">100000</text>
+<text x="84.00" y="74.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">150000</text>
+<text x="111.86" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华北</text>
+<text x="157.57" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西北</text>
+<text x="203.29" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华东</text>
+<text x="249.00" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">东北</text>
+<text x="294.71" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华中</text>
+<text x="340.43" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华南</text>
+<text x="386.14" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西南</text>
+<text x="439.00" y="87.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">华北</text>
+<text x="439.00" y="107.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">西北</text>
+<text x="439.00" y="127.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">华东</text>
+<text x="439.00" y="147.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">东北</text>
+<text x="439.00" y="167.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">华中</text>
+<text x="439.00" y="187.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">华南</text>
+<text x="439.00" y="207.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">西南</text>
+</g>
+<g id="chart2" data-editability="editable" font-family="Arial, Microsoft YaHei, sans-serif">
+<rect x="577.11" y="226.35" width="29.49" height="12.65" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="215.35" width="29.49" height="23.65" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="204.35" width="29.49" height="34.65" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="232.40" width="29.49" height="6.60" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="231.30" width="29.49" height="7.70" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="229.65" width="29.49" height="9.35" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="233.50" width="29.49" height="5.50" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="577.11" y="215.35" width="29.49" height="11.00" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="189.50" width="29.49" height="25.85" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="181.25" width="29.49" height="23.10" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="227.45" width="29.49" height="4.95" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="227.45" width="29.49" height="3.85" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="219.75" width="29.49" height="9.90" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="231.30" width="29.49" height="2.20" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="577.11" y="202.15" width="29.49" height="13.20" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="157.60" width="29.49" height="31.90" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="160.35" width="29.49" height="20.90" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="226.35" width="29.49" height="1.10" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="220.30" width="29.49" height="7.15" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="208.75" width="29.49" height="11.00" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="229.10" width="29.49" height="2.20" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="577.11" y="191.15" width="29.49" height="11.00" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="123.50" width="29.49" height="34.10" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="131.20" width="29.49" height="29.15" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="220.30" width="29.49" height="6.05" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="217.55" width="29.49" height="2.75" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="195.55" width="29.49" height="13.20" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="223.05" width="29.49" height="6.05" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="577.11" y="185.10" width="29.49" height="6.05" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="100.40" width="29.49" height="23.10" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="114.15" width="29.49" height="17.05" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="217.55" width="29.49" height="2.75" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="210.40" width="29.49" height="7.15" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="187.30" width="29.49" height="8.25" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="218.10" width="29.49" height="4.95" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="577.11" y="177.95" width="29.49" height="7.15" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="622.82" y="75.65" width="29.49" height="24.75" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="668.54" y="83.35" width="29.49" height="30.80" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="714.25" y="214.80" width="29.49" height="2.75" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="759.97" y="204.35" width="29.49" height="6.05" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="805.68" y="167.50" width="29.49" height="19.80" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="851.40" y="213.15" width="29.49" height="4.95" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="872.00" y="83.00" width="10.00" height="8.00" fill="#345B7D" stroke="none" stroke-width="0"/>
+<rect x="872.00" y="103.00" width="10.00" height="8.00" fill="#00BB8F" stroke="none" stroke-width="0"/>
+<rect x="872.00" y="123.00" width="10.00" height="8.00" fill="#259AD7" stroke="none" stroke-width="0"/>
+<rect x="872.00" y="143.00" width="10.00" height="8.00" fill="#F69A2F" stroke="none" stroke-width="0"/>
+<rect x="872.00" y="163.00" width="10.00" height="8.00" fill="#EA4B3F" stroke="none" stroke-width="0"/>
+<rect x="872.00" y="183.00" width="10.00" height="8.00" fill="#8F64AF" stroke="none" stroke-width="0"/>
+<line x1="569.00" y1="239.00" x2="889.00" y2="239.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="614.71" y1="239.00" x2="614.71" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="660.43" y1="239.00" x2="660.43" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="706.14" y1="239.00" x2="706.14" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="751.86" y1="239.00" x2="751.86" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="797.57" y1="239.00" x2="797.57" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="843.29" y1="239.00" x2="843.29" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="889.00" y1="239.00" x2="889.00" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<text x="727.50" y="24.50" text-anchor="middle" dominant-baseline="central" font-size="25.0" fill="#000000" font-weight="bold">堆叠柱状图</text>
+<text x="564.00" y="239.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0</text>
+<text x="564.00" y="184.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">50000</text>
+<text x="564.00" y="129.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">100000</text>
+<text x="564.00" y="74.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">150000</text>
+<text x="591.86" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华北</text>
+<text x="637.57" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西北</text>
+<text x="683.29" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华东</text>
+<text x="729.00" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">东北</text>
+<text x="774.71" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华中</text>
+<text x="820.43" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华南</text>
+<text x="866.14" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西南</text>
+<text x="891.00" y="87.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">生鲜蔬果</text>
+<text x="891.00" y="107.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">综合商品</text>
+<text x="891.00" y="127.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">饮料烟酒</text>
+<text x="891.00" y="147.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">食品副食</text>
+<text x="891.00" y="167.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">日用百货</text>
+<text x="891.00" y="187.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">文体办公</text>
+</g>
+<g id="chart3" data-editability="editable" font-family="Arial, Microsoft YaHei, sans-serif">
+<rect x="1019.47" y="204.81" width="30.78" height="34.19" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="215.11" width="30.78" height="23.89" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="202.27" width="30.78" height="36.73" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="194.00" width="30.78" height="45.00" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="202.34" width="30.78" height="36.66" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="217.42" width="30.78" height="21.58" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="203.89" width="30.78" height="35.11" fill="#345B7D" stroke="none" stroke-width="0.0"/>
+<rect x="1019.47" y="175.08" width="30.78" height="29.73" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="189.00" width="30.78" height="26.10" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="177.78" width="30.78" height="24.49" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="160.26" width="30.78" height="33.74" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="184.01" width="30.78" height="18.33" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="194.57" width="30.78" height="22.85" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="189.85" width="30.78" height="14.04" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
+<rect x="1019.47" y="139.41" width="30.78" height="35.67" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="156.78" width="30.78" height="32.22" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="155.63" width="30.78" height="22.16" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="152.75" width="30.78" height="7.51" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="149.97" width="30.78" height="34.04" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="169.19" width="30.78" height="25.38" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="175.81" width="30.78" height="14.04" fill="#259AD7" stroke="none" stroke-width="0.0"/>
+<rect x="1019.47" y="109.67" width="30.78" height="29.73" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="122.33" width="30.78" height="34.45" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="124.72" width="30.78" height="30.90" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="111.50" width="30.78" height="41.25" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="136.86" width="30.78" height="13.10" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="138.73" width="30.78" height="30.46" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="137.19" width="30.78" height="38.61" fill="#F69A2F" stroke="none" stroke-width="0.0"/>
+<rect x="1019.47" y="93.32" width="30.78" height="16.35" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="99.00" width="30.78" height="23.33" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="106.65" width="30.78" height="18.07" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="92.76" width="30.78" height="18.74" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="102.83" width="30.78" height="34.04" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="119.69" width="30.78" height="19.04" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="105.60" width="30.78" height="31.60" fill="#EA4B3F" stroke="none" stroke-width="0.0"/>
+<rect x="1019.47" y="74.00" width="30.78" height="19.32" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1067.18" y="74.00" width="30.78" height="25.00" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1114.89" y="74.00" width="30.78" height="32.65" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1162.61" y="74.02" width="30.78" height="18.74" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1210.32" y="74.02" width="30.78" height="28.81" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1258.04" y="74.00" width="30.78" height="45.69" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1305.75" y="74.00" width="30.78" height="31.60" fill="#8F64AF" stroke="none" stroke-width="0.0"/>
+<rect x="1352.00" y="83.00" width="10.00" height="8.00" fill="#345B7D" stroke="none" stroke-width="0"/>
+<rect x="1352.00" y="103.00" width="10.00" height="8.00" fill="#00BB8F" stroke="none" stroke-width="0"/>
+<rect x="1352.00" y="123.00" width="10.00" height="8.00" fill="#259AD7" stroke="none" stroke-width="0"/>
+<rect x="1352.00" y="143.00" width="10.00" height="8.00" fill="#F69A2F" stroke="none" stroke-width="0"/>
+<rect x="1352.00" y="163.00" width="10.00" height="8.00" fill="#EA4B3F" stroke="none" stroke-width="0"/>
+<rect x="1352.00" y="183.00" width="10.00" height="8.00" fill="#8F64AF" stroke="none" stroke-width="0"/>
+<line x1="1011.00" y1="239.00" x2="1345.00" y2="239.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1058.71" y1="239.00" x2="1058.71" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1106.43" y1="239.00" x2="1106.43" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1154.14" y1="239.00" x2="1154.14" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1201.86" y1="239.00" x2="1201.86" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1249.57" y1="239.00" x2="1249.57" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1297.29" y1="239.00" x2="1297.29" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<line x1="1345.00" y1="239.00" x2="1345.00" y2="242.00" stroke="#8A90A5" stroke-width="1.0"/>
+<text x="1207.50" y="24.50" text-anchor="middle" dominant-baseline="central" font-size="25.0" fill="#000000" font-weight="bold">百分比堆叠柱状图</text>
+<text x="1006.00" y="239.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0</text>
+<text x="1006.00" y="206.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0.2</text>
+<text x="1006.00" y="173.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0.4</text>
+<text x="1006.00" y="140.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0.6</text>
+<text x="1006.00" y="107.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">0.8</text>
+<text x="1006.00" y="74.00" text-anchor="end" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">1</text>
+<text x="1034.86" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华北</text>
+<text x="1082.57" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西北</text>
+<text x="1130.29" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华东</text>
+<text x="1178.00" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">东北</text>
+<text x="1225.71" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华中</text>
+<text x="1273.43" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">华南</text>
+<text x="1321.14" y="243.00" text-anchor="middle" dominant-baseline="text-before-edge" font-size="14.0" fill="#1A1A1A">西南</text>
+<text x="1371.00" y="87.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">生鲜蔬果</text>
+<text x="1371.00" y="107.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">综合商品</text>
+<text x="1371.00" y="127.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">饮料烟酒</text>
+<text x="1371.00" y="147.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">食品副食</text>
+<text x="1371.00" y="167.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">日用百货</text>
+<text x="1371.00" y="187.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">文体办公</text>
+</g>
+</svg>

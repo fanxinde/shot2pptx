@@ -1,0 +1,442 @@
+{
+  "version": "1.0",
+  "canvas": {
+    "width": 1450,
+    "height": 284,
+    "aspect": "5.1056",
+    "background": "#FFFFFF"
+  },
+  "quality_mode": "balanced",
+  "assets": [],
+  "elements": [
+    {
+      "id": "bg",
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1450,
+      "h": 284,
+      "fill": "#FFFFFF",
+      "z": 0,
+      "editability": "editable"
+    },
+    {
+      "id": "frame1",
+      "type": "rect",
+      "x": 11,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "fill": "#FFFFFF",
+      "stroke": "#5D5D5D",
+      "stroke_width": 1.0,
+      "z": 1,
+      "editability": "editable"
+    },
+    {
+      "id": "frame2",
+      "type": "rect",
+      "x": 491,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "fill": "#FFFFFF",
+      "stroke": "#5D5D5D",
+      "stroke_width": 1.0,
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "frame3",
+      "type": "rect",
+      "x": 971,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "fill": "#FFFFFF",
+      "stroke": "#5D5D5D",
+      "stroke_width": 1.0,
+      "z": 3,
+      "editability": "editable"
+    },
+    {
+      "id": "chart1",
+      "type": "chart",
+      "chart": "column",
+      "x": 11,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "title": "柱状图",
+      "title_size": 25,
+      "title_color": "#000000",
+      "categories": [
+        "华北",
+        "西北",
+        "华东",
+        "东北",
+        "华中",
+        "华南",
+        "西南"
+      ],
+      "series": [
+        {
+          "name": "华北",
+          "color": "#345B7D",
+          "values": [
+            55500,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "西北",
+          "color": "#00BB8F",
+          "values": [
+            null,
+            148500,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "华东",
+          "color": "#259AD7",
+          "values": [
+            null,
+            null,
+            141500,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "东北",
+          "color": "#F69A2F",
+          "values": [
+            null,
+            null,
+            null,
+            22000,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "华中",
+          "color": "#EA4B3F",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            31500,
+            null,
+            null
+          ]
+        },
+        {
+          "name": "华南",
+          "color": "#8F64AF",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            65000,
+            null
+          ]
+        },
+        {
+          "name": "西南",
+          "color": "#1B2F40",
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            23500
+          ]
+        }
+      ],
+      "value_axis": {
+        "min": 0,
+        "max": 150000,
+        "unit": 50000,
+        "format": "￥#,##0"
+      },
+      "gridlines": false,
+      "legend": "right",
+      "font_size": 14,
+      "estimated": true,
+      "legend_size": 14,
+      "gap_width": 35,
+      "overlap": 100,
+      "plot_inner": [
+        78,
+        67,
+        320,
+        165
+      ],
+      "z": 8,
+      "editability": "editable"
+    },
+    {
+      "id": "chart2",
+      "type": "chart",
+      "chart": "column",
+      "x": 491,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "title": "堆叠柱状图",
+      "title_size": 25,
+      "title_color": "#000000",
+      "categories": [
+        "华北",
+        "西北",
+        "华东",
+        "东北",
+        "华中",
+        "华南",
+        "西南"
+      ],
+      "series": [
+        {
+          "name": "生鲜蔬果",
+          "color": "#345B7D",
+          "values": [
+            11500,
+            21500,
+            31500,
+            6000,
+            7000,
+            8500,
+            5000
+          ]
+        },
+        {
+          "name": "综合商品",
+          "color": "#00BB8F",
+          "values": [
+            10000,
+            23500,
+            21000,
+            4500,
+            3500,
+            9000,
+            2000
+          ]
+        },
+        {
+          "name": "饮料烟酒",
+          "color": "#259AD7",
+          "values": [
+            12000,
+            29000,
+            19000,
+            1000,
+            6500,
+            10000,
+            2000
+          ]
+        },
+        {
+          "name": "食品副食",
+          "color": "#F69A2F",
+          "values": [
+            10000,
+            31000,
+            26500,
+            5500,
+            2500,
+            12000,
+            5500
+          ]
+        },
+        {
+          "name": "日用百货",
+          "color": "#EA4B3F",
+          "values": [
+            5500,
+            21000,
+            15500,
+            2500,
+            6500,
+            7500,
+            4500
+          ]
+        },
+        {
+          "name": "文体办公",
+          "color": "#8F64AF",
+          "values": [
+            6500,
+            22500,
+            28000,
+            2500,
+            5500,
+            18000,
+            4500
+          ]
+        }
+      ],
+      "value_axis": {
+        "min": 0,
+        "max": 150000,
+        "unit": 50000,
+        "format": "￥#,##0"
+      },
+      "gridlines": false,
+      "legend": "right",
+      "font_size": 14,
+      "estimated": true,
+      "legend_size": 14,
+      "stacked": true,
+      "gap_width": 55,
+      "plot_inner": [
+        78,
+        67,
+        320,
+        165
+      ],
+      "z": 10,
+      "editability": "editable"
+    },
+    {
+      "id": "chart3",
+      "type": "chart",
+      "chart": "column",
+      "x": 971,
+      "y": 7,
+      "w": 473,
+      "h": 273,
+      "title": "百分比堆叠柱状图",
+      "title_size": 25,
+      "title_color": "#000000",
+      "categories": [
+        "华北",
+        "西北",
+        "华东",
+        "东北",
+        "华中",
+        "华南",
+        "西南"
+      ],
+      "series": [
+        {
+          "name": "生鲜蔬果",
+          "color": "#345B7D",
+          "values": [
+            0.2072,
+            0.1448,
+            0.2226,
+            0.2727,
+            0.2222,
+            0.1308,
+            0.2128
+          ]
+        },
+        {
+          "name": "综合商品",
+          "color": "#00BB8F",
+          "values": [
+            0.1802,
+            0.1582,
+            0.1484,
+            0.2045,
+            0.1111,
+            0.1385,
+            0.0851
+          ]
+        },
+        {
+          "name": "饮料烟酒",
+          "color": "#259AD7",
+          "values": [
+            0.2162,
+            0.1953,
+            0.1343,
+            0.0455,
+            0.2063,
+            0.1538,
+            0.0851
+          ]
+        },
+        {
+          "name": "食品副食",
+          "color": "#F69A2F",
+          "values": [
+            0.1802,
+            0.2088,
+            0.1873,
+            0.25,
+            0.0794,
+            0.1846,
+            0.234
+          ]
+        },
+        {
+          "name": "日用百货",
+          "color": "#EA4B3F",
+          "values": [
+            0.0991,
+            0.1414,
+            0.1095,
+            0.1136,
+            0.2063,
+            0.1154,
+            0.1915
+          ]
+        },
+        {
+          "name": "文体办公",
+          "color": "#8F64AF",
+          "values": [
+            0.1171,
+            0.1515,
+            0.1979,
+            0.1136,
+            0.1746,
+            0.2769,
+            0.1915
+          ]
+        }
+      ],
+      "value_axis": {
+        "min": 0,
+        "max": 1,
+        "unit": 0.2,
+        "format": "0.###"
+      },
+      "gridlines": false,
+      "legend": "right",
+      "font_size": 14,
+      "estimated": true,
+      "legend_size": 14,
+      "stacked": true,
+      "gap_width": 55,
+      "plot_inner": [
+        40,
+        67,
+        334,
+        165
+      ],
+      "z": 12,
+      "editability": "editable"
+    }
+  ]
+}

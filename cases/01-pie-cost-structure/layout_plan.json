@@ -1,0 +1,169 @@
+{
+  "version": "1.0",
+  "canvas": {
+    "width": 929,
+    "height": 318,
+    "aspect": "2.92:1",
+    "background": "#FFFFFF"
+  },
+  "quality_mode": "high",
+  "assets": [
+    {
+      "id": "asset_valve",
+      "type": "crop",
+      "source": "source.png",
+      "crop": {"x": 83, "y": 63, "w": 95, "h": 222},
+      "file": "asset_valve.png",
+      "reason": "product photo (cryogenic valve) — photographic, not rebuildable as shapes"
+    },
+    {
+      "id": "asset_pump",
+      "type": "crop",
+      "source": "source.png",
+      "crop": {"x": 701, "y": 110, "w": 205, "h": 155},
+      "file": "asset_pump.png",
+      "reason": "product photo (hydrogen vacuum pump) — photographic, not rebuildable as shapes"
+    }
+  ],
+  "elements": [
+    {
+      "id": "bar_1",
+      "type": "rect",
+      "x": 12, "y": 14, "w": 236, "h": 39,
+      "fill": "#9B3519",
+      "stroke": "#730000",
+      "stroke_width": 1,
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_2",
+      "type": "rect",
+      "x": 345, "y": 14, "w": 235, "h": 39,
+      "fill": "#9B3519",
+      "stroke": "#730000",
+      "stroke_width": 1,
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "bar_3",
+      "type": "rect",
+      "x": 687, "y": 14, "w": 236, "h": 39,
+      "fill": "#9B3519",
+      "stroke": "#730000",
+      "stroke_width": 1,
+      "z": 2,
+      "editability": "editable"
+    },
+    {
+      "id": "title_1",
+      "type": "text",
+      "text": "液氢低温阀门",
+      "x": 12, "y": 14, "w": 236, "h": 39,
+      "font_family": "SimHei",
+      "font_size": 14,
+      "font_weight": 700,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "z": 6,
+      "editability": "editable"
+    },
+    {
+      "id": "title_2",
+      "type": "text",
+      "text": "液氢储罐成本结构",
+      "x": 345, "y": 14, "w": 235, "h": 39,
+      "font_family": "SimHei",
+      "font_size": 14,
+      "font_weight": 700,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "z": 6,
+      "editability": "editable"
+    },
+    {
+      "id": "title_3",
+      "type": "text",
+      "text": "氢气真空泵",
+      "x": 687, "y": 14, "w": 236, "h": 39,
+      "font_family": "SimHei",
+      "font_size": 14,
+      "font_weight": 700,
+      "color": "#FFFFFF",
+      "align": "center",
+      "valign": "middle",
+      "z": 6,
+      "editability": "editable"
+    },
+    {
+      "id": "img_valve",
+      "type": "image",
+      "asset_id": "asset_valve",
+      "x": 83, "y": 63, "w": 95, "h": 222,
+      "z": 3,
+      "editability": "asset"
+    },
+    {
+      "id": "img_pump",
+      "type": "image",
+      "asset_id": "asset_pump",
+      "x": 701, "y": 110, "w": 205, "h": 155,
+      "z": 3,
+      "editability": "asset"
+    },
+    {
+      "id": "chart_cost",
+      "type": "chart",
+      "chart": "pie",
+      "x": 255.28, "y": 55.28, "w": 409.44, "h": 277.44,
+      "plot_inner": [47.72, 41.72, 194, 194],
+      "categories": [
+        "系统组装和检测",
+        "多层绝缘系统",
+        "系统外壳",
+        "系统内衬",
+        "系统框架",
+        "泵系统",
+        "传感器和指示器",
+        "阀门、配件及管道",
+        "BOP应急措施系统",
+        "汽化设备",
+        "加氢及控制系统"
+      ],
+      "series": [
+        {
+          "name": "成本占比",
+          "values": [4, 10, 14, 3, 8, 17, 3, 22, 10, 5, 4],
+          "color": "#640000",
+          "stroke": "#FFFFFF",
+          "stroke_width": 1.2
+        }
+      ],
+      "colors": [
+        "#640000",
+        "#B9B8A6",
+        "#3D889A",
+        "#BE9F5D",
+        "#DD965D",
+        "#9B8369",
+        "#7E659A",
+        "#BE8D4B",
+        "#45ACC9",
+        "#A27B55",
+        "#539378"
+      ],
+      "data_labels": "percent",
+      "data_label_format": "0%",
+      "data_label_size": 10,
+      "label_color": "#000000",
+      "font_size": 11,
+      "legend": "right",
+      "estimated": false,
+      "z": 4,
+      "editability": "editable"
+    }
+  ]
+}

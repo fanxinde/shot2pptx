@@ -1,0 +1,38 @@
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package the skill folder
+        run: |
+          cd skill
+          zip -r ../shot2pptx-skill.zip . -x '__pycache__/*' '*.pyc' '.DS_Store'
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: shot2pptx-skill.zip
+          generate_release_notes: true
+          body: |
+            Unzip `shot2pptx-skill.zip` so that `SKILL.md` sits at the root of your skills directory:
+
+            ```
+            ~/.trae-cn/skills/shot2pptx/SKILL.md
+            ~/.trae/skills/shot2pptx/SKILL.md
+            ~/.claude/skills/shot2pptx/SKILL.md
+            ```
+
+            Then install the Python dependencies once:
+
+            ```
+            pip install -r ~/.trae-cn/skills/shot2pptx/requirements.txt
+            ```

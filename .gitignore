@@ -1,10 +1,20 @@
 __pycache__/
 *.py[cod]
-work/
-output/
 *.log
 .venv/
-.DS_Store
-Thumbs.db
+
+# working directories (measurement tiles, drafts, debug renders)
+work/
+output/
+tiles/
+w2/
+w3/
+w4/
+work_valve/
+.screenshots/
+
 tests/_out/
 tests/_measure_out/
+
+.DS_Store
+Thumbs.db
