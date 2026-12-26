@@ -1954,48 +1954,6 @@
       "font_weight": 700
     },
     {
-      "id": "note1",
-      "type": "text",
-      "text": "注：主要统计海外供应商",
-      "x": 18,
-      "y": 650,
-      "w": 260,
-      "h": 20,
-      "font_family": "黑体",
-      "font_size": 16.0,
-      "color": "#0020A7",
-      "align": "left",
-      "valign": "middle",
-      "line_spacing": 1.0,
-      "z": 20,
-      "editability": "editable",
-      "font_weight": 700
-    },
-    {
-      "id": "ul1",
-      "type": "line",
-      "stroke": "#0020A7",
-      "stroke_width": 1.2,
-      "z": 20,
-      "editability": "editable",
-      "x1": 18,
-      "y1": 669,
-      "x2": 193,
-      "y2": 669
-    },
-    {
-      "id": "ul2",
-      "type": "line",
-      "stroke": "#0020A7",
-      "stroke_width": 1.2,
-      "z": 20,
-      "editability": "editable",
-      "x1": 18,
-      "y1": 690,
-      "x2": 352,
-      "y2": 690
-    },
-    {
       "id": "l_agc",
       "type": "image",
       "asset_id": "a_l_agc",

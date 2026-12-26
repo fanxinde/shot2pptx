@@ -61,7 +61,7 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 | **05 — 高密度概览页** | 157 个可编辑元素、虚线卡片、连接线、84 个中文文本框 | [说明](cases/05-agent-overview/notes.zh-CN.md) · [对比图](cases/05-agent-overview/compare.png) |
 | **06 — 两张双轴组合图** | 一个 `combo` 元素 = 一个图表部件，内含柱状区、折线区与右轴 | [说明](cases/06-combo-dual-axis/notes.zh-CN.md) · [对比图](cases/06-combo-dual-axis/compare.png) |
 | **07 — 竖版页上的三维饼图** | 真正的 `<c:pie3DChart>`（带 `view3D` 旋转、逐扇区填充），70 个元素 | [说明](cases/07-pie3d-dashboard/notes.zh-CN.md) · [对比图](cases/07-pie3d-dashboard/compare.png) |
-| **08 — 玻璃基板产业链** | 137 个元素：15 条环节色块、66 行供应商、14 条连接线全是形状与文字，只有 68 个 logo 是裁图 | [说明](cases/08-glass-substrate-chain/notes.zh-CN.md) · [对比图](cases/08-glass-substrate-chain/compare.png) |
+| **08 — 玻璃基板产业链** | 134 个元素：15 条环节色块、66 行供应商、12 条连接线全是形状与文字，只有 68 个 logo 是裁图 | [说明](cases/08-glass-substrate-chain/notes.zh-CN.md) · [对比图](cases/08-glass-substrate-chain/compare.png) |
 
 <table>
 <tr>
@@ -84,7 +84,7 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 </tr>
 <tr>
 <td colspan="2"><img src="cases/08-glass-substrate-chain/outputs/preview.png" width="100%"><br>
-<sub><b>08</b> —— 玻璃基板产业链：137 个元素、68 个 logo 裁图，其余全是原生形状</sub></td>
+<sub><b>08</b> —— 玻璃基板产业链：134 个元素、68 个 logo 裁图，其余全是原生形状</sub></td>
 </tr>
 </table>
 
