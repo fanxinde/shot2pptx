@@ -2,14 +2,15 @@
 
 A one-page industry map from a CICC research note (952 × 694 px): five process stages across the top, five
 material categories along the bottom, each column carrying its own supplier names with tickers, and the
-middle band showing how a hole becomes a plated, patterned, finished substrate. **134 elements, 68 of them
-logo crops — 68 shapes and text frames stay editable.**
+middle band showing how a hole becomes a plated, patterned, finished substrate. **133 elements, 68 of them
+logo crops — 65 shapes and text frames stay editable.** The page title (`图表 4：…`) and both footer notes are
+not part of the plan.
 
 | File | What it is |
 |---|---|
 | `source.png` | the input screenshot, 952 × 694 px (footer notes removed) |
-| `layout_plan.json` | the semantic plan: 134 elements (27 rects, 27 texts, 12 connectors, 68 logo crops) |
-| `outputs/reconstructed.pptx` | the deliverable — 59 native shapes/text frames plus 68 logo pictures |
+| `layout_plan.json` | the semantic plan: 133 elements (27 rects, 26 texts, 12 connectors, 68 logo crops) |
+| `outputs/reconstructed.pptx` | the deliverable — 58 native shapes/text frames plus 68 logo pictures |
 | `outputs/reconstruction.svg` | the vector twin, drawn from the same plan |
 | `outputs/preview.png` | the plan rendered through Pillow, no Office involved |
 | `compare.png` | source above, reconstruction below |
@@ -30,20 +31,20 @@ logo crops — 68 shapes and text frames stay editable.**
   keeps its own artwork. Redrawing AGC, CORNING, USHIO, Rogers or TECHNiC by hand would be slower and worse;
   a logo is the one thing in a deck that is *supposed* to be a picture.
 
-## Both footer lines are gone
+## No title, no footer
 
-The original page ends with two blue footer lines and the rules under them; none of it is in the plan any more:
+The page title (`图表 4： 玻璃基板产业链各环节公司拆解`) is not an element, and neither are the two footer
+notes with their underlines:
 
 ```
 注：主要统计海外供应商                     <- removed (text + its underline)
 资料来源：Yole，各公司官网，中金公司研究部   <- removed (text + its underline)
 ```
 
-Nothing was painted over in the deck — the footer was the last thing on the page, so the dropped lines
-simply are not elements. Rebuilding from the plan gives a deck whose only difference from the earlier build
-is that footer: 59 shapes instead of 61, 12 connectors instead of 14, 68 pictures unchanged,
-`qa_pptx_readback.py` reads back 134 elements with **0 findings**, and no `注：`, `资料来源`, `中金` or
-`Yole` text appears anywhere in the slide XML or the SVG.
+Nothing was painted over in the deck — title and footer are simply absent, so the shapes start where the
+content starts. Rebuilding from the plan gives 58 shapes, 12 connectors and 68 pictures,
+`qa_pptx_readback.py` reads back 133 elements with **0 findings**, and no `图表`, `注：`, `资料来源`, `中金`
+or `Yole` text appears anywhere in the slide XML or the SVG.
 
 `source.png` in this case is the same screenshot with both footer lines whited out, so `compare.png` does not
 carry them either.

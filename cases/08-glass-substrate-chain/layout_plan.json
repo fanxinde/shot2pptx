@@ -1936,24 +1936,6 @@
       "arrow_end": true
     },
     {
-      "id": "title",
-      "type": "text",
-      "text": "图表 4：玻璃基板产业链各环节公司拆解",
-      "x": 17.5,
-      "y": -6,
-      "w": 440,
-      "h": 28,
-      "font_family": "微软雅黑",
-      "font_size": 22.0,
-      "color": "#000000",
-      "align": "left",
-      "valign": "middle",
-      "line_spacing": 1.0,
-      "z": 20,
-      "editability": "editable",
-      "font_weight": 700
-    },
-    {
       "id": "l_agc",
       "type": "image",
       "asset_id": "a_l_agc",
