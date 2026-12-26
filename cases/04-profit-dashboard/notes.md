@@ -16,17 +16,19 @@ values, a right axis in percent, six dashed gridlines and a hand-built legend.
 
 ## How a two-axis figure becomes native
 
-The source is one combination chart: bars on the left axis, lines on a right axis. A single PowerPoint
-chart part cannot be built with two plot types by `python-pptx`, so the figure is **two native charts
-stacked on the same plot rect**:
+The source is one combination chart: bars on the left axis, lines on a right axis. `python-pptx` has no API
+for a mixed chart, so this case was built before the `combo` element existed and stacks **two native charts
+on the same plot rect** (the newer `combo` element, which keeps one part and one data sheet, is shown in
+[case 06](../06-combo-dual-axis/notes.md)):
 
 - `c_bars` — a `column` chart, 3 series, 12 categories, `value_axis` 0–100 step 20, data labels on,
   `gap_width` 35;
 - `c_lines` — a `line` chart, 2 series, every axis and gridline hidden, markers on, `0%` labels;
 - both share `plot_inner = [75, 8, 2032.32, 779]`, written as `<c:manualLayout>`, so the two plots line up
   to the pixel and the line points land in the middle of each bar group;
-- the right-hand percent scale (100 % … 0 %) is six `text` elements — a chart part in the plan schema
-  carries one value axis, so the second scale travels as text and stays editable;
+- the right-hand percent scale (100 % … 0 %) is six `text` elements — this case models two plain charts, so
+  the second scale travels as text and stays editable (the `combo` element carries its own `secondary_axis`,
+  see case 06);
 - the six dashed gridlines, the three colour swatches, the two line samples and the legend text are
   separate `line` / `rect` / `text` elements, because the source legend is a custom row rather than a
   chart legend.

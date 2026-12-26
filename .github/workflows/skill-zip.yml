@@ -1,0 +1,37 @@
+name: skill zip
+
+# shot2pptx-skill.zip is the one download users install: SKILL.md at the archive root, nothing else.
+# It has to follow skill/ on its own, so nobody has to remember `python tools/build_skill_zip.py`.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skill/**"
+      - "tools/build_skill_zip.py"
+      - ".github/workflows/skill-zip.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the archive
+        run: python tools/build_skill_zip.py
+      - name: Commit it when it changed
+        run: |
+          if git diff --quiet -- shot2pptx-skill.zip; then
+            echo "shot2pptx-skill.zip is already current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shot2pptx-skill.zip
+          git commit -m "chore: rebuild shot2pptx-skill.zip from skill/"
+          git push

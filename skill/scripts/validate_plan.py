@@ -40,8 +40,21 @@ def check_chart(el: dict, eid) -> None:
                 fail(f"chart {eid}: series {n} needs one value per category ({len(cats)})")
             elif not any(isinstance(v, (int, float)) and not isinstance(v, bool) for v in vals):
                 fail(f"chart {eid}: series {n} has no numeric value")
-    if kind in ("pie", "doughnut") and isinstance(ser, list) and len(ser) > 1:
-        fail(f"chart {eid}: a pie or doughnut has exactly one series")
+    if kind in ("pie", "doughnut", "pie3d") and isinstance(ser, list) and len(ser) > 1:
+        fail(f"chart {eid}: a {kind} has exactly one series")
+    if kind == "combo" and isinstance(ser, list):
+        # a combo is columns plus a line: every series says which plot it belongs to
+        kinds = [str(s.get("kind") or "").strip().lower() for s in ser]
+        for n, k in enumerate(kinds):
+            if k not in ("bar", "line"):
+                fail(f"chart {eid}: combo series {n} needs \"kind\": \"bar\" or \"line\"")
+        if "bar" not in kinds or "line" not in kinds:
+            fail(f"chart {eid}: a combo needs at least one bar series and one line series "
+                 f"(a single plot is a column or a line chart)")
+        for n, s in enumerate(ser):
+            ax = str(s.get("axis") or "").strip().lower()
+            if ax not in ("", "primary", "secondary"):
+                fail(f"chart {eid}: combo series {n} axis must be primary or secondary")
     for label, c in [("series color", s.get("color")) for s in ser or [] if isinstance(s, dict)] + \
                     [("label_color", el.get("label_color"))] + [("slice colour", c) for c in (el.get("colors") or [])]:
         if c is not None and not re.fullmatch(r"#?[0-9A-Fa-f]{6}", str(c)):
@@ -54,7 +67,7 @@ def check_chart(el: dict, eid) -> None:
     tl = el.get("trendline")
     if tl not in (None, True, False, "linear"):
         fail(f"chart {eid}: trendline must be true or 'linear'")
-    if tl and kind in ("pie", "doughnut", "radar"):
+    if tl and kind in ("pie", "doughnut", "pie3d", "radar"):
         fail(f"chart {eid}: trendline applies to column, bar and line charts only")
     va = el.get("value_axis") or {}
     for key in ("min", "max", "unit"):
@@ -64,6 +77,18 @@ def check_chart(el: dict, eid) -> None:
         fail(f"chart {eid}: value_axis.max must be greater than min")
     if va.get("unit") is not None and float(va["unit"]) <= 0:
         fail(f"chart {eid}: value_axis.unit must be positive")
+    sa = el.get("secondary_axis") or {}
+    for key in ("min", "max", "unit"):
+        if key in sa and (not isinstance(sa[key], (int, float)) or isinstance(sa[key], bool)):
+            fail(f"chart {eid}: secondary_axis.{key} must be a number")
+    if sa.get("min") is not None and sa.get("max") is not None and float(sa["max"]) <= float(sa["min"]):
+        fail(f"chart {eid}: secondary_axis.max must be greater than min")
+    if sa.get("unit") is not None and float(sa["unit"]) <= 0:
+        fail(f"chart {eid}: secondary_axis.unit must be positive")
+    if sa and kind != "combo":
+        fail(f"chart {eid}: secondary_axis applies to combo charts only")
+    if el.get("pie3d") is not None and kind != "pie3d":
+        fail(f"chart {eid}: pie3d projection hints apply to pie3d charts only")
 
 
 def main() -> None:

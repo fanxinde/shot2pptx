@@ -65,11 +65,16 @@ def effect_idx(sp) -> str | None:
     return ref.get("idx") if ref is not None else None
 
 
+def _frame_text(tf) -> str:
+    """A text frame's content with soft breaks (<a:br/>, '\\v') read as line breaks, like the plan's '\\n'."""
+    return "\n".join(p.text.replace("\v", "\n") for p in tf.paragraphs)
+
+
 C_NS = "http://schemas.openxmlformats.org/drawingml/2006/chart"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 CNS = dict(NS, c=C_NS, r=R_NS)
 CHART_TAGS = {"column": "barChart", "bar": "barChart", "line": "lineChart", "area": "areaChart", "pie": "pieChart",
-              "doughnut": "doughnutChart", "radar": "radarChart"}
+              "doughnut": "doughnutChart", "radar": "radarChart", "combo": "barChart", "pie3d": "pie3DChart"}
 
 
 def check_chart(el, sh, emu_per_px):
@@ -107,13 +112,17 @@ def check_chart(el, sh, emu_per_px):
     if plot is None:
         found = [etree.QName(c).localname for c in root.iter() if etree.QName(c).localname.endswith("Chart")]
         return out + [f"no <{tag}> in the chart part (found {found[:3]})"]
+    if kind == "combo" and root.find(".//c:lineChart", CNS) is None:
+        out.append("combo chart has no <c:lineChart> (the line series stayed columns)")
+    if kind == "pie3d" and root.find(".//c:view3D", CNS) is None:
+        out.append("pie3d chart has no <c:view3D> (drawn as a flat pie)")
     if tag == "barChart":
         want_dir = "bar" if kind == "bar" else "col"
         if plot.find("c:barDir", CNS).get("val") != want_dir:
             out.append(f"barDir {plot.find('c:barDir', CNS).get('val')} != {want_dir}")
     nser = len(el.get("series") or [])
-    want_leg = str(el.get("legend") or ("bottom" if kind in ("column", "bar", "line") and nser > 1 else
-                                         "right" if kind in ("pie", "doughnut") else "none"))
+    want_leg = str(el.get("legend") or ("bottom" if kind in ("column", "bar", "line", "combo") and nser > 1 else
+                                         "right" if kind in ("pie", "doughnut", "pie3d") else "none"))
     leg_pos = root.find(".//c:legend/c:legendPos", CNS)
     got_leg = (leg_pos.get("val") or "r") if leg_pos is not None else "none"   # missing val = OOXML default = right
     if {"bottom": "b", "right": "r", "left": "l", "top": "t", "top_right": "tr", "none": "none"}.get(want_leg) != got_leg:
@@ -131,6 +140,9 @@ def check_chart(el, sh, emu_per_px):
         if grouping.get("val") != want:
             out.append(f"grouping {grouping.get('val')} != {want}")
     ser_parts = plot.findall("c:ser", CNS)
+    if kind == "combo":                    # columns and the line live in two plots, order is c:order
+        ser_parts += root.findall(".//c:lineChart/c:ser", CNS)
+        ser_parts.sort(key=lambda s: int(s.find("c:order", CNS).get("val")))
     want_series = charts.series(el)
     if len(ser_parts) != len(want_series):
         out.append(f"{len(ser_parts)} series in the deck, {len(want_series)} in the plan")
@@ -149,7 +161,7 @@ def check_chart(el, sh, emu_per_px):
             col = srgb(sp.find("c:spPr", CNS))
             if col is not None and col != hex6(s["color"]):
                 out.append(f"series {s['name']!r}: colour #{col} != plan #{hex6(s['color'])}")
-    if kind in ("pie", "doughnut"):
+    if kind in ("pie", "doughnut", "pie3d"):
         cols = [srgb(dp.find("c:spPr", CNS)) for dp in ser_parts[0].findall("c:dPt", CNS)] if ser_parts else []
         want_cols = [hex6(c) for c in charts.slice_colours(el, len(charts.categories(el)))]
         if cols != want_cols:
@@ -159,20 +171,38 @@ def check_chart(el, sh, emu_per_px):
                         n.tag.split("}")[1] not in ("showLegendKey", "showSerName", "showBubbleSize") for n in label_nodes)
         if labels_on != bool(el.get("data_labels")):
             out.append(f"slice labels: deck {'on' if labels_on else 'off'}, plan {el.get('data_labels')!r}")
-    if kind not in ("pie", "doughnut"):
+    if kind not in ("pie", "doughnut", "pie3d"):
         vax = [ax for ax in root.findall(".//c:valAx", CNS)]
         vmin, vmax, unit = charts.value_range(el, kind)
         if vax:
-            sc = vax[0].find("c:scaling", CNS)
             sc = vax[0].find("c:scaling", CNS)
             nodes = {"min": sc.find("c:min", CNS), "max": sc.find("c:max", CNS), "majorUnit": vax[0].find("c:majorUnit", CNS)}
             for name, want in (("min", vmin), ("max", vmax), ("majorUnit", unit)):
                 node = nodes[name]
                 if node is None or abs(float(node.get("val")) - want) > 1e-6 * max(1.0, abs(want)):
                     out.append(f"value axis {name} {None if node is None else node.get('val')} != {want}")
+        if kind == "combo" and any(s["axis"] == "secondary" for s in want_series):
+            right = [ax for ax in vax if ax.find("c:axPos", CNS) is not None and ax.find("c:axPos", CNS).get("val") == "r"]
+            if not right:
+                out.append("combo has a secondary series but no right-hand value axis")
+            else:
+                smin, smax, sunit = charts.secondary_range(el)
+                sc = right[0].find("c:scaling", CNS)
+                nodes = {"min": sc.find("c:min", CNS), "max": sc.find("c:max", CNS),
+                         "majorUnit": right[0].find("c:majorUnit", CNS)}
+                for name, want in (("min", smin), ("max", smax), ("majorUnit", sunit)):
+                    node = nodes[name]
+                    if node is None or abs(float(node.get("val")) - want) > 1e-6 * max(1.0, abs(want)):
+                        out.append(f"secondary axis {name} {None if node is None else node.get('val')} != {want}")
+        if kind == "combo" and el.get("data_labels"):
+            labelled = [sp for sp in ser_parts
+                        if sp.find("c:dLbls/c:showVal", CNS) is not None
+                        and sp.find("c:dLbls/c:showVal", CNS).get("val") == "1"]
+            if len(labelled) != len(want_series):
+                out.append(f"combo data labels on {len(labelled)} of {len(want_series)} series")
     has_legend = root.find(".//c:legend", CNS) is not None
-    legend = el.get("legend") or ("bottom" if kind in ("column", "bar", "line") and len(want_series) > 1 else
-                                  "right" if kind in ("pie", "doughnut") else "none")
+    legend = el.get("legend") or ("bottom" if kind in ("column", "bar", "line", "combo") and len(want_series) > 1 else
+                                  "right" if kind in ("pie", "doughnut", "pie3d") else "none")
     pos = root.find(".//c:legend/c:legendPos", CNS)
     out_tag = "none" if not has_legend else ("bottom" if pos is not None and pos.get("val") == "b" else "right")
     if (legend == "none") != (not has_legend):
@@ -281,7 +311,7 @@ def main() -> int:
                     find.append(f"{eid}: part {nm} missing from the deck")
             for nm, txt in texts.items():
                 sh2 = by_name.get(nm)
-                if sh2 is not None and sh2.text_frame.text != txt:
+                if sh2 is not None and _frame_text(sh2.text_frame) != txt:
                     find.append(f"{eid}: {nm} text {sh2.text_frame.text!r} != plan {txt!r}")
             continue
         if el.get("type") in ("funnel", "pyramid"):
@@ -335,10 +365,15 @@ def main() -> int:
 
         if el.get("type") == "text":
             paras = sh.text_frame.paragraphs
-            text = "\n".join(p.text for p in paras)
+            text = _frame_text(sh.text_frame)
             if text != str(el.get("text", "")):
                 find.append(f"{eid}: text {text!r} != plan")
             want_pt = max(1.0, float(el.get("font_size", 24)) * emu_per_px / 12700.0)
+            allowed = {hex6(el.get("color"))}      # a rich (paras) box may colour single runs
+            for para in el.get("paras") or []:
+                for line in para.get("lines", []):
+                    for rd in line:
+                        allowed.add(hex6(rd.get("color")) if rd.get("color") else hex6(el.get("color")))
             for p in paras:
                 for r in p.runs:
                     rPr = r._r.find(qn("a:rPr"))
@@ -346,8 +381,8 @@ def main() -> int:
                     if sz is None or abs(sz - want_pt) > 0.02:
                         find.append(f"{eid}: run size {sz}pt != plan {want_pt:.2f}pt")
                     col = srgb(rPr)
-                    if col != hex6(el.get("color")):
-                        find.append(f"{eid}: run colour #{col} != plan #{hex6(el.get('color'))}")
+                    if col is not None and col not in allowed:
+                        find.append(f"{eid}: run colour #{col} != plan {sorted(c for c in allowed if c)}")
             continue
 
         want_fill = hex6(el.get("fill"))

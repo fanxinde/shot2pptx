@@ -1,6 +1,6 @@
 ---
 name: shot2pptx
-version: 3.1.0
+version: 3.2.0
 description: Convert PPT screenshots, academic images, UI mockups, and report pages into a high-fidelity SVG intermediate, then reconstruct a mixed editable PowerPoint file with SVG/PNG fallbacks, theme style injection, and programmatic analysis/QA helpers.
 ---
 
@@ -151,7 +151,7 @@ Run them after any change to `preset_shapes.py`, `fit_shape.py`, `charts.py`, `m
 
 ## Native charts
 
-A column, bar, line, area, pie, doughnut or radar chart in the picture is **one `"type": "chart"` element**. PowerPoint draws it as a real chart part: an editable data sheet, native axes, gridlines, legend and labels. Never crop a chart into an asset and never trace its bars — a chart as a picture cannot have its data changed, which is the one thing a chart in an editable deck is for.
+A column, bar, line, area, pie, doughnut, radar, combo or 3-D pie chart in the picture is **one `"type": "chart"` element**. PowerPoint draws it as a real chart part: an editable data sheet, native axes, gridlines, legend and labels. Never crop a chart into an asset and never trace its bars — a chart as a picture cannot have its data changed, which is the one thing a chart in an editable deck is for.
 
 ```json
 {"id": "c1", "type": "chart", "chart": "column", "x": 120, "y": 260, "w": 520, "h": 300, "z": 2,
@@ -161,10 +161,23 @@ A column, bar, line, area, pie, doughnut or radar chart in the picture is **one 
  "estimated": false}
 ```
 
-- `chart`: `column` (vertical bars), `bar` (horizontal bars), `line`, `pie`, `doughnut`, `radar`. `"stacked": true` stacks columns, bars or lines; `"area": true` fills a line chart or a radar; `"smooth": true` bends a line through its points (omit for straight segments); `"markers": false` drops the dots; `"line_width"` in px.
+- `chart`: `column` (vertical bars), `bar` (horizontal bars), `line`, `pie`, `doughnut`, `radar`, `combo`, `pie3d`. `"stacked": true` stacks columns, bars or lines; `"area": true` fills a line chart or a radar; `"smooth": true` bends a line through its points (omit for straight segments); `"markers": false` drops the dots; `"line_width"` in px.
 - The box `x, y, w, h` is the whole chart including its axes and legend, because PowerPoint lays those out itself. A heading that belongs to the chart goes into `"title"` (optional `title_size`, `title_color`) and is drawn by the chart itself — **never duplicate a chart's title, legend, data labels or axis ticks as separate text elements** (the validator rejects a text element that repeats a chart title). Only units/footnotes that sit clearly outside the chart box become `text` elements; category names and values go into the element.
 - `data_labels`: `true` (the value), `"percent"`, `"category"`, `"category_percent"`. `"trendline": true` draws the chart's own linear regression line across the plot (`trendline_color` / `trendline_width` / `trendline_dash` to style it) — never trace a trendline with shapes; `data_label_format` / `value_axis.format` are number formats (`0%`, `#,##0`, `0.0`). `legend`: `bottom`, `right`, `left`, `top`, `top_right` or `none` (default: bottom with two or more column / bar / line series, right for pie and doughnut, otherwise none) — **the position follows the picture**: a pie whose legend sits under the slices gets `bottom`, not the default. `gap_width` (default 150) and `overlap` (default 0) control the bar spacing; `font_size` (px) the labels.
 - Pie and doughnut take one series and `"colors": ["#…", …]` for the slices; `"hole"` (fraction) sets a doughnut's ring.
+- **A line over columns is `"chart": "combo"`, one element** — every series carries `"kind": "bar"` or `"kind": "line"`, and the line that reads the right-hand axis also carries `"axis": "secondary"`:
+
+  ```json
+  {"chart": "combo", "categories": ["2016", "…", "2022"],
+   "series": [{"name": "床位", "kind": "bar", "values": [29.5, 30.9, 29.1, 30.5, 33.0, 30.4, 37.7], "color": "#1C9FD3"},
+              {"name": "增速", "kind": "line", "axis": "secondary", "values": [-0.084, 0.047, -0.058, 0.048, 0.082, -0.078, 0.2401],
+               "color": "#EB8A21", "line_width": 3.5, "label_format": "0.00%"}],
+   "value_axis": {"min": 0, "max": 40, "unit": 5},
+   "secondary_axis": {"min": -0.15, "max": 0.3, "unit": 0.05, "format": "0%;-0%"}, "data_labels": true}
+  ```
+
+  `value_axis` is the left axis, `secondary_axis` the right one (both accept `min` / `max` / `unit` / `format` / `label_color`). A series may override the chart's label style — `label_format`, `label_color`, `label_size`, `label_pos` (`above` / `right` / `below` / `left` / `center`) — which is how one figure prints `29.50` on its bars and `-8.40%` on its line. In the deck the element becomes one chart part with a `<c:barChart>` and a `<c:lineChart>` sharing the category axis. **Never model this as two chart elements stacked on one box**: two parts would mean two data sheets and a legend that cannot be edited as one chart.
+- **A 3-D pie is `"chart": "pie3d"`** (one series, `colors` for the slices) plus `"view3d": {"rotX": 30, "perspective": 30}`; the deck gets a real `<c:pie3DChart>` with that rotation, so the 3-D rotate controls and the per-slice fills work. The SVG and Pillow previews have no chart engine and extrude an approximation — `"pie3d": {"ry_ratio": 0.46, "depth_ratio": 0.24}` shapes it (top-ellipse squash, wall depth as a fraction of the radius); both hints affect the preview only, PowerPoint recomputes the projection from `view3d`.
 - **Colours are source colours in the plan.** Give each series its measured `color` (slices: `colors`); `apply_theme_injection.py` ranks them like the fills of boxes, by the area the series paints, and maps them onto the dark ladder. Leave a colour out only when the picture gives none that can be sampled.
 - `value_axis` `min` / `max` / `unit` are the picture's axis (so the draw matches what the picture shows); without them a zero-based range with a tidy unit is computed. **`unit` must reproduce the source's tick density** (a line chart whose source shows 6 ticks does not get 15), and `gridlines` follows the picture — **a source without gridlines gets `"gridlines": false` explicitly** (small-multiple panels almost never have them).
 - **Font sizes are measured, not eyeballed** — read the pixel height of the source glyphs (cap height × ~1.35) and put that number in `font_size` / `data_label_size` / `axis` label sizes; when in doubt choose the LARGER value. A chart whose labels are visibly smaller than the source is a fidelity miss.
@@ -188,7 +201,7 @@ It prints JSON lines: the gridlines it found, then per colour `bars` (position, 
 
 Values that are read off a picture and not printed in it are an estimate: set `"estimated": true`, state it in `qa_report.md`, and round to what the picture can support (a bar reading 48.7 on a 0 / 20 / 40 / 60 axis is 50, not 48.7; a line that visibly tops out at the second gridline is that value). Reading the data from the picture yourself and making a sensible choice is right here; leaving a chart as an image is not.
 
-What is not supported (model the closest type and write it in `qa_report.md`): scatter and bubble charts, stock and candlestick charts, two axes in one plot, error bars, a line drawn over columns (two elements side by side), 3-D charts (drawn flat). A picture with tiny "sparkline" bars that are decoration rather than a chart (a five-bar icon in a label) may stay an asset.
+What is not supported (model the closest type and write it in `qa_report.md`): scatter and bubble charts, stock and candlestick charts, error bars, a 3-D column/bar chart (drawn flat), a 3-D pie beyond `pie3d`'s single view. A picture with tiny "sparkline" bars that are decoration rather than a chart (a five-bar icon in a label) may stay an asset.
 
 **What is verified, honestly:** `qa_pptx_readback.py` reads the chart part back and checks type, categories, values, series and slice colours, axis minimum / maximum / unit, label switches and legend against the plan (exit code 1 otherwise), and the SVG and the Pillow preview draw the same data from `scripts/charts.py`. PowerPoint places tick labels, legend text and bars itself, so the three outputs agree on the data, not on the pixel of a label; no chart was compared with a real Office render (none is available), so label collisions PowerPoint might make inside a small chart box are not seen by the pipeline — give the chart box the room the picture gives it and look at the preview.
 
@@ -198,7 +211,7 @@ A funnel, pyramid, timeline, flywheel or org/architecture diagram is NOT a Power
 
 ## Supported chart and diagram types (summary)
 
-- Native chart parts (`type: "chart"`, editable data sheet): `column`, `bar`, `line` (+`area`/`stacked`/`smooth`), `pie`, `doughnut`, `radar`. A line-over-columns combo is modelled as two overlapping chart elements; a dual-axis panel as two transparent charts pinned to one plot.
+- Native chart parts (`type: "chart"`, editable data sheet): `column`, `bar`, `line` (+`area`/`stacked`/`smooth`), `pie`, `doughnut`, `radar`, `combo` (columns + line, second axis included, one part), `pie3d` (a real 3-D pie part).
 - Composite diagrams (`diagrams.py`, real editable shapes, no data sheet): `funnel`, `pyramid`, `timeline`, `flywheel`, `org`.
 - Everything else (scatter, bubble, stock, heatmap, waterfall, map, table): model with the closest supported type or plain shapes and say so in `qa_report.md`.
 

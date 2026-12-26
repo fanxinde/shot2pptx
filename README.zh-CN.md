@@ -50,7 +50,7 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 
 ## 案例
 
-五份 deck，每份都包含：原图、plan、`.pptx`、`.svg`、预览图，以及记录每一步取舍的中英文说明。
+七份 deck，每份都包含：原图、plan、`.pptx`、`.svg`、预览图，以及记录每一步取舍的中英文说明。
 
 | 案例 | 证明了什么 | 文件 |
 |---|---|---|
@@ -59,6 +59,8 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 | **03 — 放射状产品矩阵** | 61 个元素零描边：椭圆、圆角矩形、独立文本框 | [说明](cases/03-radial-matrix/notes.zh-CN.md) · [对比图](cases/03-radial-matrix/compare.png) |
 | **04 — 双纵轴看板** | 柱+线组合图用两个原生图表叠加实现，12 个月 | [说明](cases/04-profit-dashboard/notes.zh-CN.md) · [对比图](cases/04-profit-dashboard/compare.png) |
 | **05 — 高密度概览页** | 157 个可编辑元素、虚线卡片、连接线、84 个中文文本框 | [说明](cases/05-agent-overview/notes.zh-CN.md) · [对比图](cases/05-agent-overview/compare.png) |
+| **06 — 两张双轴组合图** | 一个 `combo` 元素 = 一个图表部件，内含柱状区、折线区与右轴 | [说明](cases/06-combo-dual-axis/notes.zh-CN.md) · [对比图](cases/06-combo-dual-axis/compare.png) |
+| **07 — 竖版页上的三维饼图** | 真正的 `<c:pie3DChart>`（带 `view3D` 旋转、逐扇区填充），70 个元素 | [说明](cases/07-pie3d-dashboard/notes.zh-CN.md) · [对比图](cases/07-pie3d-dashboard/compare.png) |
 
 <table>
 <tr>
@@ -72,6 +74,12 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 <sub><b>05</b> —— 157 个元素，每个盒子每根线都可编辑</sub></td>
 <td><img src="cases/02-chart-gallery/outputs/preview.png" width="100%"><br>
 <sub><b>02</b> —— 六面板：3 个图表部件、84 段弧形、零位图</sub></td>
+</tr>
+<tr>
+<td><img src="cases/06-combo-dual-axis/outputs/preview.png" width="100%"><br>
+<sub><b>06</b> —— 组合图：柱 + 增速折线（次轴），各一个图表部件</sub></td>
+<td><img src="cases/07-pie3d-dashboard/outputs/preview.png" width="100%"><br>
+<sub><b>07</b> —— 竖版报告页，含原生三维饼图</sub></td>
 </tr>
 </table>
 
@@ -137,7 +145,10 @@ cases/                               每个案例的输入 + plan + 产物 + 中
 - 预设几何在三个渲染器（Pillow、SVG、XML 回读）之间是一致的，但只有 `block_arc` 和 `left_right_arrow` 与真实 Office 渲染做过比对。高危交付前，其他形状值得在 PowerPoint 里看一眼。
 - 图中未标注的图表数据是测量或估算的，这类图表会标记 `"estimated": true` 并写进 `qa_report.md`。
 - 极坐标、放射状、旭日图在 PowerPoint 中没有原生图表类型，只能用原生弧形形状重建：可编辑，但没有数据表（见 [案例 02](cases/02-chart-gallery/notes.zh-CN.md)）。
-- 双纵轴组合图必须拆成两个叠加的图表，因为本 schema 中一个图表只承载一条数值轴（见 [案例 04](cases/04-profit-dashboard/notes.zh-CN.md)）。
+- 双纵轴组合图现在是**一个 `combo` 元素**（案例 06）：一个图表部件、一份数据表、两个绘图区。案例 04
+  早于该元素，仍是旧的两图叠加实现。
+- 三维饼图是真正的 `pie3DChart`；SVG 与预览只近似挤出同一个立体，两者一致在"图形"，不追求逐像素
+  （见 [案例 07](cases/07-pie3d-dashboard/notes.zh-CN.md)）。
 - `python-pptx` 无法写入 SmartArt：组合图示会重建成可编辑形状组。
 - 流程里没有 Office，所以不做 PPTX 栅格化，改用 Pillow 预览 + 包结构回读。
 

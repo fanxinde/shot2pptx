@@ -1,0 +1,368 @@
+{
+  "version": "1.0",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "background": "#FFFFFF"
+  },
+  "quality_mode": "balanced",
+  "assets": [
+    {
+      "id": "a_logo",
+      "type": "crop",
+      "source": "normalized.png",
+      "crop": {
+        "x": 1614,
+        "y": 26,
+        "w": 268,
+        "h": 58
+      },
+      "file": "a_logo.png",
+      "reason": "logo fidelity"
+    }
+  ],
+  "elements": [
+    {
+      "type": "text",
+      "text": "我国养老服务业缺口较大，智慧康养行业发展空间广阔",
+      "x": 44,
+      "y": 18,
+      "w": 1040,
+      "h": 60,
+      "font_size": 41,
+      "color": "#0B6E90",
+      "align": "left",
+      "valign": "middle",
+      "font_weight": 400,
+      "z": 0,
+      "id": "e000",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "image",
+      "asset_id": "a_logo",
+      "x": 1614,
+      "y": 26,
+      "w": 268,
+      "h": 58,
+      "editability": "asset",
+      "z": 1,
+      "id": "e001",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "rect",
+      "shape": "diamond",
+      "x": 47,
+      "y": 121,
+      "w": 21,
+      "h": 19,
+      "fill": "#1C9FD3",
+      "stroke": "none",
+      "z": 2,
+      "id": "e002",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "text",
+      "id": "e003",
+      "text": "据民政部数据显示，2022年我国每千名老人仅有37.7张床位供应；虽然相比此前已有明显增长，但仍面临社会养老服务缺口较大的困境。在此环境\n下，利用有限资源创造更多服务价值，成为养老服务产业发展的重中之重，能够降本增效、创造新价值的智慧康养将迎来明显发展。据数据显\n示，2022年我国智慧养老行业市场规模高达8.2万亿元，同比增长34.43%。由此可见，随着我国人口老龄化进程不断加剧以及民众对更好生活的持\n续追求，智慧康养将迎来快速发展。",
+      "paras": [
+        {
+          "lines": [
+            [
+              {
+                "t": "据民政部数据显示，2022年我国每千名老人仅有37.7张床位供应；虽然相比此前已有明显增长，但仍面临社会养老服务缺口较大的困境。在此环境"
+              }
+            ],
+            [
+              {
+                "t": "下，"
+              },
+              {
+                "t": "利用有限资源创造更多服务价值，成为养老服务产业发展的重中之重，能够降本增效、创造新价值的智慧康养将迎来明显发展。",
+                "bold": true,
+                "color": "#0F6C8A"
+              },
+              {
+                "t": "据数据显"
+              }
+            ],
+            [
+              {
+                "t": "示，2022年我国智慧养老行业市场规模高达8.2万亿元，同比增长34.43%。由此可见，随着我国人口老龄化进程不断加剧以及民众对更好生活的持"
+              }
+            ],
+            [
+              {
+                "t": "续追求，智慧康养将迎来快速发展。"
+              }
+            ]
+          ]
+        }
+      ],
+      "x": 80,
+      "y": 110.5,
+      "w": 1792,
+      "h": 172,
+      "font_size": 27.8,
+      "color": "#262626",
+      "align": "justify",
+      "valign": "top",
+      "line_spacing": 1.234,
+      "font_weight": 400,
+      "z": 3,
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "text",
+      "text": "亿欧大健康&昂东数智：2016-2022年中国每千名60岁及以上老人养老床位情况",
+      "x": 81,
+      "y": 304,
+      "w": 880,
+      "h": 42,
+      "font_size": 24.2,
+      "color": "#1B1B1B",
+      "align": "left",
+      "valign": "middle",
+      "font_weight": 400,
+      "z": 4,
+      "id": "e004",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "text",
+      "text": "亿欧大健康&昂东数智：2014-2021年中国智慧康养行业市场规模变化情况",
+      "x": 998,
+      "y": 304,
+      "w": 880,
+      "h": 42,
+      "font_size": 24.2,
+      "color": "#1B1B1B",
+      "align": "left",
+      "valign": "middle",
+      "font_weight": 400,
+      "z": 5,
+      "id": "e005",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "chart",
+      "id": "c_beds",
+      "chart": "combo",
+      "x": 60,
+      "y": 378,
+      "w": 900,
+      "h": 612,
+      "plot_inner": [
+        53.9,
+        18,
+        743.4,
+        500
+      ],
+      "categories": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "series": [
+        {
+          "name": "床位",
+          "kind": "bar",
+          "values": [
+            29.5,
+            30.9,
+            29.1,
+            30.5,
+            33.0,
+            30.4,
+            37.7
+          ],
+          "color": "#1C9FD3",
+          "label_format": "0.00",
+          "label_color": "#21718B",
+          "label_size": 18
+        },
+        {
+          "name": "增速",
+          "kind": "line",
+          "values": [
+            -0.084,
+            0.047,
+            -0.058,
+            0.048,
+            0.082,
+            -0.078,
+            0.2401
+          ],
+          "color": "#EB8A21",
+          "axis": "secondary",
+          "line_width": 3.5,
+          "label_format": "0.00%",
+          "label_color": "#8A5A1E",
+          "label_size": 19,
+          "label_pos": "right"
+        }
+      ],
+      "value_axis": {
+        "min": 0,
+        "max": 40,
+        "unit": 5,
+        "format": "General",
+        "label_color": "#4A4A4A"
+      },
+      "secondary_axis": {
+        "min": -0.15,
+        "max": 0.3,
+        "unit": 0.05,
+        "format": "0%;-0%",
+        "label_color": "#4A4A4A"
+      },
+      "data_labels": true,
+      "gap_width": 232,
+      "font_size": 18,
+      "axis_color": "#C4C4C4",
+      "legend": "bottom",
+      "legend_color": "#3F3F3F",
+      "markers": false,
+      "estimated": false,
+      "z": 6
+    },
+    {
+      "type": "chart",
+      "id": "c_market",
+      "chart": "combo",
+      "x": 962,
+      "y": 378,
+      "w": 883,
+      "h": 612,
+      "plot_inner": [
+        39.8,
+        18,
+        768.6,
+        492
+      ],
+      "categories": [
+        "2014年",
+        "2015年",
+        "2016年",
+        "2017年",
+        "2018年",
+        "2019年",
+        "2020年",
+        "2021年",
+        "2022年"
+      ],
+      "series": [
+        {
+          "name": "市场规模（万亿元）",
+          "kind": "bar",
+          "values": [
+            1.41,
+            1.64,
+            1.85,
+            2.19,
+            2.74,
+            3.22,
+            3.76,
+            6.1,
+            8.2
+          ],
+          "color": "#1C9FD3",
+          "label_format": "0.00",
+          "label_color": "#21718B",
+          "label_size": 17
+        },
+        {
+          "name": "增速",
+          "kind": "line",
+          "values": [
+            null,
+            0.1631,
+            0.128,
+            0.1838,
+            0.2511,
+            0.1752,
+            0.1677,
+            0.6223,
+            0.3443
+          ],
+          "color": "#EB8A21",
+          "axis": "secondary",
+          "line_width": 3.5,
+          "label_format": "0.00%",
+          "label_color": "#8A5A1E",
+          "label_size": 19,
+          "label_pos": "right"
+        }
+      ],
+      "value_axis": {
+        "min": 0,
+        "max": 9,
+        "unit": 1,
+        "format": "General",
+        "label_color": "#4A4A4A"
+      },
+      "secondary_axis": {
+        "min": 0,
+        "max": 0.7,
+        "unit": 0.1,
+        "format": "0%",
+        "label_color": "#4A4A4A"
+      },
+      "data_labels": true,
+      "gap_width": 232,
+      "font_size": 17.5,
+      "axis_color": "#C4C4C4",
+      "legend": "bottom",
+      "legend_color": "#3F3F3F",
+      "markers": false,
+      "estimated": false,
+      "z": 7
+    },
+    {
+      "type": "text",
+      "text": "数据来源：民政部，公开数据",
+      "x": 44,
+      "y": 1023,
+      "w": 260,
+      "h": 32,
+      "font_size": 18,
+      "color": "#686868",
+      "align": "left",
+      "valign": "middle",
+      "font_weight": 400,
+      "z": 8,
+      "id": "e008",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    },
+    {
+      "type": "text",
+      "text": "4",
+      "x": 1856,
+      "y": 1029,
+      "w": 34,
+      "h": 32,
+      "font_size": 18,
+      "color": "#686868",
+      "align": "center",
+      "valign": "middle",
+      "font_weight": 400,
+      "z": 9,
+      "id": "e009",
+      "editability": "editable",
+      "font_family": "Microsoft YaHei"
+    }
+  ]
+}

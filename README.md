@@ -61,7 +61,7 @@ shapes. Tracing is the last resort, kept for free curves and merged artwork.
 
 ## Cases
 
-Five decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview and notes on every decision.
+Seven decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview and notes on every decision.
 
 | Case | What it proves | Files |
 |---|---|---|
@@ -70,6 +70,8 @@ Five decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview an
 | **03 — Radial matrix** | 61 elements, zero traces: ellipses, rounded rectangles, separate text frames | [notes](cases/03-radial-matrix/notes.md) · [compare](cases/03-radial-matrix/compare.png) |
 | **04 — Dashboard with two value axes** | a bar+line figure rebuilt as two overlaid native charts, 12 months | [notes](cases/04-profit-dashboard/notes.md) · [compare](cases/04-profit-dashboard/compare.png) |
 | **05 — Dense overview page** | 157 editable elements, dashed cards, connectors, 84 Chinese text frames | [notes](cases/05-agent-overview/notes.md) · [compare](cases/05-agent-overview/compare.png) |
+| **06 — Two dual-axis combo charts** | one `combo` element = one chart part with a bar plot, a line plot and a right-hand axis | [notes](cases/06-combo-dual-axis/notes.md) · [compare](cases/06-combo-dual-axis/compare.png) |
+| **07 — 3-D pie on a portrait page** | a real `<c:pie3DChart>` with `view3D` rotation, per-slice fills, 70 elements | [notes](cases/07-pie3d-dashboard/notes.md) · [compare](cases/07-pie3d-dashboard/compare.png) |
 
 <table>
 <tr>
@@ -83,6 +85,12 @@ Five decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview an
 <sub><b>05</b> — 157 elements, every box and line editable</sub></td>
 <td><img src="cases/02-chart-gallery/outputs/preview.png" width="100%"><br>
 <sub><b>02</b> — six panels: three chart parts, 84 arc shapes, no raster</sub></td>
+</tr>
+<tr>
+<td><img src="cases/06-combo-dual-axis/outputs/preview.png" width="100%"><br>
+<sub><b>06</b> — combo charts: bars + growth line on a second axis, one part each</sub></td>
+<td><img src="cases/07-pie3d-dashboard/outputs/preview.png" width="100%"><br>
+<sub><b>07</b> — portrait report page with a native 3-D pie chart</sub></td>
 </tr>
 </table>
 
@@ -162,8 +170,10 @@ cases/                               input + plan + outputs + notes (EN / 中文
   and listed in `qa_report.md`.
 - Polar, radial and sunburst charts have no native PowerPoint equivalent. They are rebuilt from native arc
   shapes — editable, but without a data sheet (see [case 02](cases/02-chart-gallery/notes.md)).
-- A two-axis combination figure has to be two overlaid charts, because a chart part in this schema carries
-  one value axis (see [case 04](cases/04-profit-dashboard/notes.md)).
+- A two-axis combination figure is one `combo` element (case 06): one chart part, one data sheet, two plots.
+  Case 04 predates that element and still ships the older two-overlaid-charts build.
+- A 3-D pie is a real `pie3DChart`; the SVG and preview extrude an approximation of the same solid, so they
+  agree on the figure, not on the pixel (see [case 07](cases/07-pie3d-dashboard/notes.md)).
 - SmartArt cannot be written by `python-pptx`; composite diagrams are rebuilt as editable shape groups.
 - No office suite is part of the workflow, so there is no PPTX rasterisation: the Pillow preview and the
   package read-back take its place.

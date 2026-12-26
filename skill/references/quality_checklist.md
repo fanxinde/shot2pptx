@@ -72,12 +72,12 @@ Before final delivery, check the following.
 
 ## Native charts
 
-- [ ] Every column, bar, line, area, pie, doughnut or radar chart in the picture is a `chart` element with its data — none is an asset crop, a traced polygon or a leftover in a fallback image.
+- [ ] Every column, bar, line, area, pie, doughnut, radar, combo or 3-D pie chart in the picture is a `chart` element with its data — none is an asset crop, a traced polygon or a leftover in a fallback image. A line over columns is one `combo` element (never two stacked charts); a 3-D pie is `pie3d`.
 - [ ] Values come from printed data labels, otherwise from `measure_chart.py` (gridlines matched to the axis ticks, or `--map`), otherwise from a stated estimate; `"estimated": true` is set and `qa_report.md` says which chart's data was estimated.
 - [ ] `value_axis` equals the picture's axis; categories and series names are the picture's text.
 - [ ] Series and slice colours in the plan are the sampled source colours; after injection they are on the dark ladder in the order of the area they paint.
 - [ ] `qa_pptx_readback.py` reports the chart with no finding (type, categories, values, colours, axis, labels, legend).
-- [ ] An unsupported chart (scatter, two axes, line over columns, 3-D) is modelled with the closest type and the report says so.
+- [ ] An unsupported chart (scatter, bubble, stock, 3-D columns, error bars) is modelled with the closest type and the report says so.
 
 ## Native preset shapes
 

@@ -455,10 +455,12 @@ def _font_px(el: Dict[str, Any], key: str, default: float) -> float:
     return float(el.get(key) or default)
 
 
-def _style_chart_font(font, m: Mapper, px: float, color: str, th: ThemeAdapter, bold: bool = False) -> None:
+def _style_chart_font(font, m: Mapper, px: float, color: str, th: ThemeAdapter, bold: bool = False,
+                      family: str = "") -> None:
     """Full text properties on a chart font object (size, colour, latin + CJK typeface):
-    a chart font that leaves the typeface out falls back to the deck theme, not to the chart."""
-    latin, ea = th.fonts()
+    a chart font that leaves the typeface out falls back to the deck theme, not to the chart.
+    An explicit plan ``font_family`` wins over the theme, exactly as for a text run."""
+    latin, ea = (family, family) if family else th.fonts()
     font.size = m.pt(px)
     font.bold = bold
     font.color.rgb = hex_to_rgb(color, (0x1A, 0x1A, 0x1A))
@@ -509,6 +511,9 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
         ("line", True): XL_CHART_TYPE.LINE_STACKED,          # markers come from the series
         ("pie", False): XL_CHART_TYPE.PIE, ("doughnut", False): XL_CHART_TYPE.DOUGHNUT,
         ("radar", False): XL_CHART_TYPE.RADAR_FILLED if el.get("area") else XL_CHART_TYPE.RADAR_MARKERS,
+        # combo starts as a column chart holding every series (so the workbook has all the data) and
+        # is split into <c:barChart> + <c:lineChart> in _combo_split; pie3d is a pie renamed to pie3DChart
+        ("combo", False): XL_CHART_TYPE.COLUMN_CLUSTERED, ("pie3d", False): XL_CHART_TYPE.PIE,
     }
     if kind == "line" and el.get("area"):
         table[("line", stacked)] = XL_CHART_TYPE.AREA_STACKED if stacked else XL_CHART_TYPE.AREA
@@ -532,24 +537,25 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
     ink = el.get("label_color") or charts.LABEL_INK
     fs = _font_px(el, "font_size", 12.0)
     ds = _font_px(el, "data_label_size", fs)
-    _style_chart_font(chart.font, m, fs, ink, th)
+    family = str(el.get("font_family") or "")
+    _style_chart_font(chart.font, m, fs, ink, th, family=family)
     title_text = str(el.get("title") or "").strip()
     if title_text:                                     # the title lives INSIDE the chart, never outside it
         chart.has_title = True
         tf = chart.chart_title.text_frame
         tf.text = title_text
         _style_chart_font(tf.paragraphs[0].font, m, _font_px(el, "title_size", fs + 2.0),
-                          str(el.get("title_color") or ink), th, bold=True)
+                          str(el.get("title_color") or ink), th, bold=True, family=family)
     else:
         chart.has_title = False
 
     inner = el.get("plot_inner")                       # pin the inner plot area (px inside the frame)
     if inner:
-        ch_el = cs.find(qn("c:chart"))
-        layout = ch_el.find(qn("c:layout"))
+        plot_area = cs.find(qn("c:chart")).find(qn("c:plotArea"))
+        layout = plot_area.find(qn("c:layout"))
         if layout is None:
             layout = parse_xml('<c:layout %s/>' % nsdecls("c"))
-            ch_el.insert(0, layout)
+            plot_area.insert(0, layout)                # CT_PlotArea: layout is its first child, never the chart's
         for child in list(layout):
             layout.remove(child)                       # an existing empty/other layout is replaced
         man = parse_xml('<c:manualLayout %s/>' % nsdecls("c"))
@@ -567,7 +573,7 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
     labels = el.get("data_labels", False)
     label_text = {"value": (True, False, False), "percent": (False, True, False), "category": (False, False, True),
                   "category_percent": (False, True, True), "": (True, False, False)}
-    if kind not in ("pie", "doughnut"):
+    if kind not in ("pie", "doughnut", "pie3d"):
         vmin, vmax, unit = charts.value_range(el, kind)
         va, ca = chart.value_axis, chart.category_axis
         va_hidden = bool(el.get("value_axis_hidden"))
@@ -588,7 +594,7 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
         else:
             va.tick_labels.number_format = charts.axis_format(el)
             va.tick_labels.number_format_is_linked = False
-            _style_chart_font(va.tick_labels.font, m, fs, ax_ink, th)
+            _style_chart_font(va.tick_labels.font, m, fs, ax_ink, th, family=family)
         ca.format.line.color.rgb = axis_col
         ca.format.line.width = m.pt(0.75)
         ca.has_major_gridlines = False
@@ -597,10 +603,10 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
             ca.major_tick_mark = XL_TICK_MARK.NONE
         elif el.get("category_ticks") is False:
             ca.major_tick_mark = XL_TICK_MARK.NONE
-            _style_chart_font(ca.tick_labels.font, m, fs, ax_ink, th)
+            _style_chart_font(ca.tick_labels.font, m, fs, ax_ink, th, family=family)
         else:
-            _style_chart_font(ca.tick_labels.font, m, fs, ax_ink, th)
-    if el.get("cat_labels_at_zero") and kind not in ("pie", "doughnut", "radar"):
+            _style_chart_font(ca.tick_labels.font, m, fs, ax_ink, th, family=family)
+    if el.get("cat_labels_at_zero") and kind not in ("pie", "doughnut", "pie3d", "radar"):
         ca.tick_label_position = XL_TICK_LABEL_POSITION.NEXT_TO_AXIS   # labels at the 0 crossing, like the picture
     cat_ax = el.get("category_axis") or {}
     if isinstance(cat_ax, dict) and cat_ax.get("unit"):   # the picture's tick density, e.g. every 6th year
@@ -614,11 +620,11 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
             else:
                 ca._element.append(skip)
 
-    if kind in ("column", "bar"):
+    if kind in ("column", "bar", "combo"):
         plot.gap_width = int(el.get("gap_width", 150))
         plot.overlap = 100 if stacked else int(el.get("overlap", 0))
         plot.vary_by_categories = False
-    if kind in ("pie", "doughnut"):
+    if kind in ("pie", "doughnut", "pie3d"):
         plot.vary_by_categories = True
         points = plot.series[0].points if len(plot.series) else []
         for i, pt in enumerate(points):
@@ -626,7 +632,11 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
             pt.format.fill.fore_color.rgb = rgb_of(charts.slice_colours(el, max(len(cats), len(ser[0]["values"]) if ser else 0))[i])
     for s, ps in zip(ser, plot.series):
         col = rgb_of(s["color"])
-        if kind == "line" and not el.get("area"):
+        if kind == "combo" and s["kind"] == "line":
+            # the line half of a combo: _combo_split moves this series into a <c:lineChart> and
+            # rewrites its spPr; nothing to fill as a bar here
+            ps.format.fill.background()
+        elif kind == "line" and not el.get("area"):
             if el.get("line_off"):                 # markers-only approximation of a scatter series
                 ps.format.line.fill.background()
             else:
@@ -679,15 +689,15 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
                 ps.format.line.width = m.pt(float(s.get("stroke_width") or 1.0))
             else:
                 ps.format.line.fill.background()
-    if labels:
+    if labels and kind != "combo":                     # a combo formats its labels per series, below
         plot.has_data_labels = True
         dl = plot.data_labels
         dl.number_format = lfmt
         dl.number_format_is_linked = False
-        _style_chart_font(dl.font, m, ds, ink, th)
+        _style_chart_font(dl.font, m, ds, ink, th, family=family)
         mode = "value" if labels is True else str(labels)
         parts = label_text.get(mode, (True, False, False))
-        if kind in ("pie", "doughnut"):
+        if kind in ("pie", "doughnut", "pie3d"):
             dl.show_category_name, dl.show_percentage, dl.show_value = parts[2], parts[1], parts[0]
             dl.show_leader_lines = True
             dl.position = XL_LABEL_POSITION.BEST_FIT
@@ -709,7 +719,7 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
                 cat.addprevious(node)                      # schema order: trendline sits before c:cat
     rot = el.get("label_rot")                          # axis tick label rotation, degrees (e.g. -90 = vertical)
     if rot:
-        for ax in (chart.category_axis if kind not in ("pie", "doughnut", "radar") else None, va):
+        for ax in (chart.category_axis if kind not in ("pie", "doughnut", "pie3d", "radar") else None, va):
             if ax is None:
                 continue
             txPr = ax._element.find(qn("c:txPr"))
@@ -717,8 +727,8 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
                 bodyPr = txPr.find(qn("a:bodyPr"))
                 if bodyPr is not None:
                     bodyPr.set("rot", str(int(round(float(rot) * 60000))))
-    legend = el.get("legend") or ("bottom" if kind in ("column", "bar", "line") and len(ser) > 1 else
-                                  "right" if kind in ("pie", "doughnut") else "none")
+    legend = el.get("legend") or ("bottom" if kind in ("column", "bar", "line", "combo") and len(ser) > 1 else
+                                  "right" if kind in ("pie", "doughnut", "pie3d") else "none")
     if legend != "none":
         chart.has_legend = True
         chart.legend.position = {"bottom": XL_LEGEND_POSITION.BOTTOM, "right": XL_LEGEND_POSITION.RIGHT,
@@ -730,7 +740,7 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
         chart.legend.include_in_layout = False
         # the legend sits on the slide background, not on a series fill: never inherit a
         # light label_color that would vanish on the white page
-        _style_chart_font(chart.legend.font, m, fs, str(el.get("legend_color") or charts.LABEL_INK), th)
+        _style_chart_font(chart.legend.font, m, fs, str(el.get("legend_color") or charts.LABEL_INK), th, family=family)
         if el.get("legend_frame"):                     # a thin border box around the legend, as in the picture
             leg = cs.find(qn("c:chart")).find(qn("c:legend"))   # c:legend lives under c:chart, not chartSpace
             if leg is not None:
@@ -753,8 +763,164 @@ def add_chart(slide, m: Mapper, el: Dict[str, Any], th: ThemeAdapter):
                 hs = hole_el.makeelement(qn("c:holeSize"), {})
                 hole_el.append(hs)
             hs.set("val", str(int(round(float(el["hole"]) * 100))))
+    if kind == "combo":
+        _combo_split(cs, el, m, ser, labels, lfmt, ink, ds, th)
+    elif kind == "pie3d":
+        _pie3d_part(cs, el)
     frame.name = str(el.get("id") or "chart")
     return frame
+
+
+def _label_colour(series_el: Dict[str, Any], fallback: str) -> str:
+    return str(series_el.get("label_color") or fallback)
+
+
+def _combo_split(cs, el: Dict[str, Any], m: Mapper, ser, labels, lfmt, ink, fs, th):
+    """Turn the column chart python-pptx built into a true combo: ``<c:barChart>`` + ``<c:lineChart>``.
+
+    Every series was created as a column so the embedded workbook holds the data of both plots
+    ("Edit Data" in PowerPoint shows the real numbers). The line series are then moved into a
+    lineChart of their own, a right-hand value axis is added when a series reads ``secondary``,
+    and each series carries its own number format / colour for its data labels.
+    """
+    chart_el = cs.find(qn("c:chart"))
+    plot_area = chart_el.find(qn("c:plotArea"))
+    bar = plot_area.find(qn("c:barChart"))
+    if bar is None:
+        return
+    bar_sers = bar.findall(qn("c:ser"))
+    line_idx = [i for i, s in enumerate(ser) if s["kind"] == "line"]
+    if not line_idx:
+        return
+    # per-series label formats rule here: a plot-level <c:dLbls> would override them
+    family = str(el.get("font_family") or "")
+    for old in bar.findall(qn("c:dLbls")):
+        bar.remove(old)
+    for i, sp in enumerate(bar_sers):
+        if labels and i not in line_idx:
+            sp.append(_dlabels_xml(ser[i], lfmt, ink, fs, th, m, "outEnd", family))
+    bar_ax = [a.get("val") for a in bar.findall(qn("c:axId"))]
+    sec_used = any(ser[i]["axis"] == "secondary" for i in line_idx)
+    sec_cat_id, sec_val_id = "900001", "900002"
+    groups: Dict[str, list] = {}
+    for i in line_idx:
+        groups.setdefault("secondary" if ser[i]["axis"] == "secondary" else "primary", []).append(i)
+    plots = []
+    for axis_group, idxs in groups.items():
+        lc = parse_xml('<c:lineChart %s><c:grouping val="standard"/><c:varyColors val="0"/></c:lineChart>'
+                       % nsdecls("c", "a"))
+        for i in idxs:
+            lc.append(_line_ser(bar_sers[i], i, ser[i], labels, lfmt, ink, fs, th, m, family))
+        lc.append(parse_xml('<c:marker %s val="1"/>' % nsdecls("c")))
+        lc.append(parse_xml('<c:smooth %s val="0"/>' % nsdecls("c")))
+        ax_ids = (sec_cat_id, sec_val_id) if axis_group == "secondary" else tuple(bar_ax)
+        for ax in ax_ids:
+            lc.append(parse_xml('<c:axId %s val="%s"/>' % (nsdecls("c"), ax)))
+        plots.append(lc)
+    anchor = bar
+    for lc in plots:                                   # plot order: the columns stay first
+        anchor.addnext(lc)
+        anchor = lc
+    for i in line_idx:                                 # the series live in the lineChart now
+        bar.remove(bar_sers[i])
+    if sec_used:
+        smin, smax, sunit = charts.secondary_range(el)
+        sax = el.get("secondary_axis") or {}
+        sfmt = str(sax.get("format") or "General")
+        scol = str(sax.get("label_color") or charts.LABEL_INK)
+        cat_ax = parse_xml(
+            '<c:catAx %s><c:axId val="%s"/><c:scaling><c:orientation val="minMax"/></c:scaling>'
+            '<c:delete val="1"/><c:axPos val="b"/><c:majorTickMark val="none"/><c:minorTickMark val="none"/>'
+            '<c:tickLblPos val="nextTo"/><c:spPr><a:ln><a:noFill/></a:ln></c:spPr>'
+            '<c:crossAx val="%s"/><c:crosses val="autoZero"/><c:auto val="1"/><c:lblAlgn val="ctr"/>'
+            '<c:lblOffset val="100"/><c:noMultiLvlLbl val="0"/></c:catAx>'
+            % (nsdecls("c", "a"), sec_cat_id, sec_val_id))
+        val_ax = parse_xml(
+            '<c:valAx %s><c:axId val="%s"/><c:scaling><c:orientation val="minMax"/>'
+            '<c:max val="%s"/><c:min val="%s"/></c:scaling><c:delete val="0"/><c:axPos val="r"/>'
+            '<c:numFmt formatCode="%s" sourceLinked="0"/><c:majorTickMark val="none"/>'
+            '<c:minorTickMark val="none"/><c:tickLblPos val="nextTo"/>'
+            '<c:spPr><a:ln><a:noFill/></a:ln></c:spPr>%s'
+            '<c:crossAx val="%s"/><c:crosses val="max"/><c:crossBetween val="between"/>'
+            '<c:majorUnit val="%s"/></c:valAx>'
+            % (nsdecls("c", "a"), sec_val_id, smax, smin, sfmt,
+               _txpr_xml(th, fs, scol, m, family), sec_cat_id, sunit))
+        tail = plot_area.find(qn("c:spPr"))
+        for ax in (cat_ax, val_ax):
+            if tail is not None:
+                tail.addprevious(ax)                   # schema order: axes come before the plot-area spPr
+            else:
+                plot_area.append(ax)
+
+
+def _txpr_xml(th: ThemeAdapter, size_px: float, colour: str, m: Mapper, family: str = "") -> str:
+    """A <c:txPr> naming the deck typeface (chart text must never fall back to the Office theme)."""
+    latin, ea = (family, family) if family else th.fonts()
+    faces = ('<a:latin typeface="%s"/><a:ea typeface="%s"/>' % (latin, ea or latin)) if latin else ""
+    return ('<c:txPr><a:bodyPr/><a:lstStyle/><a:p><a:pPr><a:defRPr sz="%d"><a:solidFill>'
+            '<a:srgbClr val="%s"/></a:solidFill>%s</a:defRPr>'
+            '</a:pPr><a:endParaRPr lang="zh-CN"/></a:p></c:txPr>'
+            % (max(100, int(round(float(size_px) * m.pt_per_px * 100))), str(colour).lstrip("#").upper(), faces))
+
+
+def _dlabels_xml(s, lfmt: str, ink: str, fs: float, th: ThemeAdapter, m: Mapper, pos: str, family: str = ""):
+    """A per-series <c:dLbls>: the series' own number format and colour, one switch per label mode."""
+    size_px = float(s.get("label_size") or fs)
+    fmt = str(s.get("label_format") or lfmt)
+    return parse_xml(
+        '<c:dLbls %s><c:numFmt formatCode="%s" sourceLinked="0"/>'
+        '<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>%s'
+        '<c:dLblPos val="%s"/><c:showLegendKey val="0"/><c:showVal val="1"/><c:showCatName val="0"/>'
+        '<c:showSerName val="0"/><c:showPercent val="0"/><c:showBubbleSize val="0"/></c:dLbls>'
+        % (nsdecls("c", "a"), fmt, _txpr_xml(th, size_px, _label_colour(s, ink), m, family), pos))
+
+
+def _line_ser(src, idx: int, s, labels, lfmt: str, ink: str, fs: float, th: ThemeAdapter, m: Mapper,
+              family: str = ""):
+    """A <c:lineChart> series built from the column series python-pptx created (keeps the data refs)."""
+    width = int(m.pt(float(s.get("line_width") or 2.0)))
+    ser_el = parse_xml('<c:ser %s><c:idx val="%d"/><c:order val="%d"/></c:ser>'
+                       % (nsdecls("c", "a"), idx, idx))
+    node = src.find(qn("c:tx"))                      # the series name
+    if node is not None:
+        ser_el.append(node)
+    ser_el.append(parse_xml(
+        '<c:spPr %s><a:ln w="%d" cap="rnd"><a:solidFill><a:srgbClr val="%s"/></a:solidFill><a:round/></a:ln></c:spPr>'
+        % (nsdecls("c", "a"), width, str(s["color"]).lstrip("#").upper())))
+    ser_el.append(parse_xml('<c:marker %s><c:symbol val="none"/></c:marker>' % nsdecls("c")))
+    if labels:
+        pos = {"r": "r", "right": "r", "b": "b", "below": "b", "l": "l", "left": "l", "ctr": "ctr", "center": "ctr"}.get(
+            str(s.get("label_pos") or "").lower(), "t")
+        ser_el.append(_dlabels_xml(s, lfmt, ink, fs, th, m, pos, family))
+    for tag in ("c:cat", "c:val"):                   # categories and values (cached, as planned)
+        node = src.find(qn(tag))
+        if node is not None:
+            ser_el.append(node)
+    ser_el.append(parse_xml('<c:smooth %s val="0"/>' % nsdecls("c")))
+    return ser_el
+
+
+def _pie3d_part(cs, el: Dict[str, Any]):
+    """Rename the pie part into a real 3-D pie: <c:pie3DChart> plus the plan's <c:view3D>."""
+    chart_el = cs.find(qn("c:chart"))
+    plot_area = chart_el.find(qn("c:plotArea"))
+    pie = plot_area.find(qn("c:pieChart"))
+    if pie is None:
+        return
+    pie.tag = qn("c:pie3DChart")
+    for tag in ("c:firstSliceAng", "c:holeSize"):     # pie3DChart has neither
+        for old in pie.findall(qn(tag)):
+            pie.remove(old)
+    view = el.get("view3d") if isinstance(el.get("view3d"), dict) else {}
+    rot_x = float(view.get("rotX", 30))
+    rot_y = float(view.get("rotY", 0))
+    persp = float(view.get("perspective", 30))
+    node = parse_xml('<c:view3D %s><c:rotX val="%d"/><c:rotY val="%d"/><c:rAngAx val="%d"/>'
+                     '<c:perspective val="%d"/></c:view3D>'
+                     % (nsdecls("c"), int(round(rot_x)), int(round(rot_y)),
+                        0 if view.get("rAngAx") in (None, 0, False) else 1, int(round(persp))))
+    plot_area.addprevious(node)                        # schema order: view3D precedes the plotArea
+
 
 
 def main() -> None:
