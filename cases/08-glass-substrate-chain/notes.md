@@ -39,10 +39,13 @@ The original page ends with two footer lines. The plan keeps the first and drops
 资料来源：Yole，各公司官网，中金公司研究部   <- removed: not in the plan, so not in the SVG or the deck
 ```
 
-Nothing was painted over — the footer was the last thing on the page, so the dropped line simply is not an
-element. Rebuilding from the plan gives a deck whose only difference from the earlier build is that single
-text run: 60 shapes instead of 61, 68 pictures unchanged, `qa_pptx_readback.py` reads back 137 elements with
-**0 findings**, and neither `资料来源` nor `Yole` appears anywhere in the slide XML or the SVG.
+Nothing was painted over in the deck — the footer was the last thing on the page, so the dropped line simply
+is not an element. Rebuilding from the plan gives a deck whose only difference from the earlier build is that
+single text run: 60 shapes instead of 61, 68 pictures unchanged, `qa_pptx_readback.py` reads back 137 elements
+with **0 findings**, and neither `资料来源` nor `Yole` appears anywhere in the slide XML or the SVG.
+
+`source.png` in this case is the same screenshot with that one line whited out, so `compare.png` carries no
+CICC / Yole reference either; the `注：` line stays.
 
 ## How the plan was measured
 
