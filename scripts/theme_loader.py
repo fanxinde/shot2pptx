@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Theme loader for the shot2pptx generators.
 
-Resolves a theme from either a built-in name (e.g. ``default``) or a JSON
+Resolves a theme from either a built-in name (e.g. ``report``) or a JSON
 override file. Built-in themes live in ``<skill>/themes/*.py`` and must
 expose a ``Theme`` dataclass with a ``DEFAULT`` instance and a
 ``load(json_path)`` classmethod.
+
+No theme is used unless one is asked for: without ``--theme`` / ``--theme-file``
+the generators reproduce the plan's colours exactly (faithful 1:1 output).
 
 The theme is applied ONLY to elements that lack explicit style attributes
 (new/placeholder/supplementary elements). Elements with explicit colours
@@ -35,14 +38,14 @@ def _import_theme_module(name: str) -> ModuleType:
 def load_theme(name: str | None = None, json_path: str | Path | None = None):
     """Return a Theme instance.
 
-    - ``--theme default``                   -> built-in ``themes/default_theme.py`` DEFAULT
-    - ``--theme-file overrides.json``       -> built-in default dataclass + JSON overrides
-    - ``--theme default --theme-file o.json`` -> named module + JSON overrides
-    - neither                               -> None (caller keeps legacy defaults)
+    - ``--theme report``                    -> built-in ``themes/report_theme.py`` DEFAULT
+    - ``--theme-file overrides.json``       -> built-in report dataclass + JSON overrides
+    - ``--theme report --theme-file o.json`` -> named module + JSON overrides
+    - neither                               -> None (faithful: plan colours kept as-is)
     """
     if not name and not json_path:
         return None
-    module = _import_theme_module(name) if name else _import_theme_module("default")
+    module = _import_theme_module(name) if name else _import_theme_module("report")
     theme = module.Theme.load(json_path) if json_path else module.DEFAULT
     return theme
 
@@ -65,7 +68,7 @@ class ThemeAdapter:
     """Resolves per-element styling: explicit plan values win, theme fills gaps.
 
     Single source of truth shared by plan_to_pptx.py, plan_to_svg.py and
-    render_preview.py, so QA previews match the themed PPTX exactly.
+    render_preview.py, so QA previews match the generated PPTX exactly.
 
     Role contract (applied only when the attribute is absent):
         text  role=title   -> color=primary, bold

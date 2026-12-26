@@ -4,10 +4,11 @@
 This does not create layout_plan.json automatically; the agent must generate or
 edit the plan after visual analysis.
 
-Theme: pass ``--theme default`` (or ``--theme-file X.json``) to inject the theme
-style into new/placeholder plan elements; explicit plan colours are untouched.
-Run ``apply_theme_injection.py`` on the plan first when the palette mapping is
-wanted across every source colour.
+Theme: nothing is applied by default — the plan's colours are reproduced 1:1.
+Pass ``--theme report`` (or ``--theme-file X.json``) only when a themed deck was
+asked for; the theme then fills the style gaps of new/placeholder elements while
+explicit plan colours stay untouched. Run ``apply_theme_injection.py`` on the
+plan first when the whole palette should be mapped.
 """
 from __future__ import annotations
 
@@ -30,8 +31,8 @@ def main() -> None:
     parser.add_argument("input", type=Path)
     parser.add_argument("--work", type=Path, default=Path("work"))
     parser.add_argument("--plan", type=Path, default=None)
-    parser.add_argument("--theme", type=str, default="default",
-                        help="built-in theme name (default: default; pass 'none' to disable)")
+    parser.add_argument("--theme", type=str, default=None,
+                        help="optional built-in theme name (e.g. report); omitted = faithful source colours")
     parser.add_argument("--theme-file", type=Path, default=None, help="JSON overrides for the theme")
     parser.add_argument("--skip-preprocess", action="store_true", help="reuse existing work/normalized.png")
     args = parser.parse_args()

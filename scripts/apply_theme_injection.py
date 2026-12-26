@@ -2,11 +2,15 @@
 # -*- coding: utf-8 -*-
 """Theme colour injection — map every source colour onto the theme palette.
 
+Optional by design: the deliverable reproduces the source colours 1:1 and this
+script is NOT run unless the user asked for a themed/restyled deck. When it is
+run, the four rules below guarantee that every output lands in the palette.
+
 Four rules (kept in one place so all outputs agree):
 
 1. **Pictures keep their colours.** Cropped icons and logos are untouched;
    only fills, strokes and text colours written in the plan are mapped.
-2. **Every colour ends up inside the palette** (``themes/default_theme.py``).
+2. **Every colour ends up inside the palette** (``themes/report_theme.py``).
 3. **A box takes the dark or the light ladder depending on its content.**
    Colour identities are ranked by the filled area they cover. A box holding
    a picture or an icon takes ``LIGHT_PRIORITY`` (palest first), so the icon
@@ -36,7 +40,7 @@ from pathlib import Path
 _HERE = str(Path(__file__).resolve().parent)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "themes"))
 sys.path.insert(0, _HERE)
-from default_theme import PALETTE, Theme  # noqa: E402
+from report_theme import PALETTE, Theme  # noqa: E402
 
 PALETTE_ORDER = sorted(PALETTE)
 try:

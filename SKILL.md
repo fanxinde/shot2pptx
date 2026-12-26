@@ -16,17 +16,17 @@ This skill is intentionally **not** a naive OCR-to-PPT workflow. It uses SVG as 
 
 ## Output targets
 
-Always produce, when possible (single themed deliverable — see Theme default below):
+Always produce, when possible (single deliverable — see Colour policy below):
 
-1. `reconstructed.pptx` — main deliverable; editable PowerPoint, themed with the built-in `default` theme.
-2. `reconstruction.svg` — **standard deliverable, not just an intermediate**: vector, text-searchable, embedded assets; deliver it alongside the PPTX in every task (copy both to the delivery/output folder). The SVG must reproduce the themed PPTX result — both render from the same plan with the same theme, and `plan_to_svg.py` self-checks font-chain/fill parity on every run.
+1. `reconstructed.pptx` — main deliverable; editable PowerPoint, source colours reproduced 1:1 (a theme is applied only when the user asks for one).
+2. `reconstruction.svg` — **standard deliverable, not just an intermediate**: vector, text-searchable, embedded assets; deliver it alongside the PPTX in every task (copy both to the delivery/output folder). The SVG must reproduce the PPTX result — both render from the same plan (and the same theme, when one is applied), and `plan_to_svg.py` self-checks font-chain/fill parity on every run.
 3. `layout_plan.json` — editable semantic layout plan.
 4. `assets/` — cropped image/logo/icon/screenshot regions.
 5. `preview.png` + `qa_compare.png` — raster preview and side-by-side comparison (no Office needed).
 6. `qa_report.md` — visual and editability assessment.
 7. Optional `macros/insert_svg_fallback.bas` — VBA helper for inserting SVG or fallback objects.
 
-Do **not** produce a second "faithful/unthemed" copy of the deck: one themed PPTX + one SVG, no variants. Intermediate artifacts stay in the work directory; only the themed pair goes to the delivery location.
+Do **not** produce a second variant of the deck (themed next to faithful): one PPTX + one SVG, no variants. Intermediate artifacts stay in the work directory; only the final pair goes to the delivery location.
 
 ## Operating principle
 
@@ -41,36 +41,36 @@ Prioritize final usefulness, not theoretical editability.
 - For Chinese slides, prefer legibility and correct text over forced font matching.
 - **Decoration filtering**: source-image page furniture (and any clutter that is not content — stray doodles, print artefacts, pasted-in screenshot edges) — bookmark ribbons and their folded corners, page curls, background textures, watermarks, scroll/UI chrome — is NOT content. Never carry it into the plan/deliverable, even though it appears in the source. When in doubt, leave it out and note the exclusion in `qa_report.md`.
 - **No superscript glyph characters** (¹²³ U+00B9/U+00B2/U+00B3 etc.) in plan text: SimHei (黑体) lacks these glyphs and PowerPoint renders tofu boxes. Rewrite as "服务1" style or plain text.
-- **Theme default — the built-in theme is applied to every deliverable**: every task ends in the `default` theme unless the user asks for something else. Do NOT rely on memory or ask. Two parts, both required:
+- **Colour policy — faithful 1:1 by default, theme only on request.** The deliverable reproduces the source colours exactly: keep the sampled colours in the plan, do NOT run `apply_theme_injection.py`, and do NOT pass `--theme`. Map colours onto a theme palette **only** when the user explicitly asks for a themed / restyled deck (套用主题 / 统一配色 / 用某套主题风格) or names a theme. Never theme a deck on your own initiative. When a theme is requested:
   1. After building `layout_plan.json` (and after any re-crop), run the injection script. It is a **full colour replacement onto the theme palette, ranked by area share**, governed by four rules:
      - **Rule 1 — icons and logos keep their colours.** Everything in `assets/` is left untouched (the script prints `assets kept in source colours`); only shapes and text you drew get the theme palette. Logos (`a_logo_*`, reason `logo fidelity`, or `"keep_source_color": true`) are never recoloured.
-     - **Rule 2 — every colour must be a palette colour**, from `PALETTE` in `themes/default_theme.py` (39 values; rendered table in `references/palette.md`). The script verifies: `non-palette colours left in plan: none`.
+     - **Rule 2 — every colour must be a palette colour**, from `PALETTE` in `themes/report_theme.py` (39 values; rendered table in `references/palette.md`). The script verifies: `non-palette colours left in plan: none`.
      - **Rule 3 — a box takes the dark or the light ladder depending on what is inside it.** Every non-white, non-near-black colour is an identity; identities are ranked by their share of filled area in the source, largest first. Then:
        - a box that contains a picture / icon → the **light ladder** `LIGHT_PRIORITY` (lightest first: `EEF3F8 → F5F5F5 → F1F5F9 → E7ECF2 → D9E2F0 → …`), plus a `BEC0C2` stroke, so the icon art keeps its own colours on a pale surface;
        - a box with text only, and accent elements (block arrows, bullets, coloured labels that are not a box; connector lines follow Rule 4) → the **dark ladder** `KEY_PRIORITY` (`1F3864 → C9A227 → D97706 → 1F4E79 → 8A90A5 → 3B3B3B → …`);
        - an empty box → light ladder if the source tone was light, otherwise dark.
-       Each ladder is consumed in rank order: the largest text-only box is `1F3864`, the largest image box is the palest light, and so on. Ladders wrap when exhausted. All four order tables live in `themes/default_theme.py` (`KEY_PRIORITY`, `LIGHT_PRIORITY`, `LINE_IMPORTANT`, `LINE_SECONDARY`); override the dark one per run with `--priority`, or any of them with a theme JSON (`priority`, `light_priority`, `line_important`, `line_secondary`).
+       Each ladder is consumed in rank order: the largest text-only box is `1F3864`, the largest image box is the palest light, and so on. Ladders wrap when exhausted. All four order tables live in `themes/report_theme.py` (`KEY_PRIORITY`, `LIGHT_PRIORITY`, `LINE_IMPORTANT`, `LINE_SECONDARY`); override the dark one per run with `--priority`, or any of them with a theme JSON (`priority`, `light_priority`, `line_important`, `line_secondary`).
        - Fixed roles: white → `FFFFFF`, near-black text → `1A1A1A`, near-black shapes → `3B3B3B`, gray text → `3B3B3B` / `8A90A5`.
        - Contrast guard: text, icons and small shapes that end up on a dark panel of a near-identical tone turn the theme's white; the script lists them.
        - Area is the filled area, measured for presets (`block_arc` boxes are the whole ellipse, up to 4x the sector). In a symmetric figure the two halves tie on area; put `"important": true` on the box that carries the source's emphasis so it leads the dark ladder (the ranking then says `plan hint: important`).
        - Example (three-tier flow figure, all three big boxes contain icons): main panel + flow band (53%) → `EEF3F8`, gray cards → `F5F5F5`, side panels → `F1F5F9`; accents: fee labels / block arrows / bullets (largest dark identity) → `1F3864`; logo and pictograms unchanged.
-     - **Rule 4 — lines: important ones in the primary colour, secondary ones gray.** An identity made of connector lines only (bullet dots of the same colour count as part of the line) skips the dark/light ladders. Importance comes from the same size ranking as everything else — the line identity with the greatest total length is the important one and takes `1F3864`; every other line identity is secondary and takes the gray ladder `LINE_SECONDARY` (`3B3B3B → 8A90A5 → BEC0C2`, also in `themes/default_theme.py`) in order of total length. Solid vs dashed plays no part. When the diagram's meaning differs from size, mark it in the plan: `"important": true` on a line forces the primary colour, `"secondary": true` forces gray. Block arrows (filled polygon / chevron shapes) are shapes, not lines, and follow Rule 3.
+     - **Rule 4 — lines: important ones in the primary colour, secondary ones gray.** An identity made of connector lines only (bullet dots of the same colour count as part of the line) skips the dark/light ladders. Importance comes from the same size ranking as everything else — the line identity with the greatest total length is the important one and takes `1F3864`; every other line identity is secondary and takes the gray ladder `LINE_SECONDARY` (`3B3B3B → 8A90A5 → BEC0C2`, also in `themes/report_theme.py`) in order of total length. Solid vs dashed plays no part. When the diagram's meaning differs from size, mark it in the plan: `"important": true` on a line forces the primary colour, `"secondary": true` forces gray. Block arrows (filled polygon / chevron shapes) are shapes, not lines, and follow Rule 3.
        - Example: the money-flow connectors are the only line identity → important → `1F3864`; their bullet dots share the colour.
      `python scripts/apply_theme_injection.py work/layout_plan.json --assets work/assets`
      Copy the printed ranking into `qa_report.md`.
-  2. Generate all outputs with `--theme default` (fonts + gap-fill).
-  An unstyled/faithful-palette version is never produced unless the user explicitly asks for it (a query that says 还原本色 / 去掉主题配色 is such a request: skip the injection step, keep the sampled source colours in the plan, generate with `--theme default` for the fonts, and note it in `qa_report.md`).
+  2. Generate all outputs with `--theme report` (fonts + gap-fill).
+  Note the theming decision in `qa_report.md`. A faithful deliverable needs neither step: the plan's colours are drawn as planned.
 
-## Theme style injection
+## Theme colour injection (optional)
 
-Built-in themes live in `themes/` (currently `default` — a neutral professional report style). The palette and the four colour-order ladders are in `themes/default_theme.py` (rendered table: `references/palette.md`), and `scripts/apply_theme_injection.py` maps plan colours onto them. A theme is a dataclass: add `themes/<name>_theme.py` and pass `--theme <name>`. Apply with:
+Nothing is applied by default: without `--theme` the plan's colours are reproduced 1:1. Built-in themes live in `themes/` (`report` — a neutral professional report style). The palette and the four colour-order ladders are in `themes/report_theme.py` (rendered table: `references/palette.md`), and `scripts/apply_theme_injection.py` maps plan colours onto them. A theme is a dataclass: add `themes/<name>_theme.py` and pass `--theme <name>`. When a theme is requested, apply it with:
 
 ```bash
-python scripts/plan_to_pptx.py plan.json --theme default --out out.pptx
-python scripts/plan_to_svg.py plan.json --theme default --out out.svg
-python scripts/render_preview.py plan.json --theme default --out preview.png
+python scripts/plan_to_pptx.py plan.json --theme report --out out.pptx
+python scripts/plan_to_svg.py plan.json --theme report --out out.svg
+python scripts/render_preview.py plan.json --theme report --out preview.png
 # JSON overrides (per-project palette tweaks):
-python scripts/plan_to_pptx.py plan.json --theme default --theme-file overrides.json --out out.pptx
+python scripts/plan_to_pptx.py plan.json --theme report --theme-file overrides.json --out out.pptx
 ```
 
 Contract — **gap-fill only, never override**:
@@ -300,14 +300,16 @@ EOF
 
 Rule of thumb: box-internal icon crops start ≥2 px below the label text bottom; vehicle/connector crops must not touch arrow lines; if a crop shows letter descenders or a stray colored line, shrink the box and re-crop.
 
-### 5. Theme colour injection (MANDATORY — never skip)
+### 5. Colour handling (faithful by default; inject only when a theme was requested)
 
 ```bash
+# faithful deliverable — nothing to run, the plan's colours are drawn as planned
+# themed deliverable (user asked for it) — map every colour, then pin chart plots:
 python scripts/apply_theme_injection.py work/layout_plan.json --assets work/assets
 python scripts/align_plots.py work/layout_plan.json               # pin plot_inner: same-row charts share plot size; PPT layout matches SVG
 ```
 
-Runs before every generation and again after any plan/crop rebuild (both are idempotent). Read what it prints and check it against the four rules:
+`align_plots.py` runs on every job. Run the injection only for a themed deck, before every generation and again after any plan/crop rebuild (both are idempotent). Read what it prints and check it against the four rules:
 
 - `N assets kept in source colours` (Rule 1).
 - ranking lines: identities that paint a chart say `dark ladder …` and take the dark ladder in the order of the area they paint.
@@ -319,20 +321,22 @@ Copy these lines into `qa_report.md`. Then in the preview confirm: no source col
 ### 6. Generate SVG + PPTX (or run everything at once)
 
 ```bash
-python scripts/plan_to_svg.py work/layout_plan.json --assets work/assets --out work/reconstruction.svg --theme default
-python scripts/plan_to_pptx.py work/layout_plan.json --assets work/assets --out work/reconstructed.pptx --theme default
+python scripts/plan_to_svg.py work/layout_plan.json --assets work/assets --out work/reconstruction.svg
+python scripts/plan_to_pptx.py work/layout_plan.json --assets work/assets --out work/reconstructed.pptx
 ```
+
+Add `--theme report` to both only when the user asked for a themed deck.
 
 Or the one-shot wrapper (it also runs the QA steps below):
 
 ```bash
-python scripts/run_pipeline.py input.png --work work --plan work/layout_plan.json --theme default
+python scripts/run_pipeline.py input.png --work work --plan work/layout_plan.json
 ```
 
 ### 7. Raster QA loop (no PowerPoint/LibreOffice required)
 
 ```bash
-python scripts/render_preview.py work/layout_plan.json --assets work/assets --out work/preview.png --scale 2 --theme default --compare work/normalized.png --compare-out work/qa_compare.png
+python scripts/render_preview.py work/layout_plan.json --assets work/assets --out work/preview.png --scale 2 --compare work/normalized.png --compare-out work/qa_compare.png
 python scripts/visual_qa.py --plan work/layout_plan.json --svg work/reconstruction.svg --pptx work/reconstructed.pptx --source-preview work/normalized.png --generated-preview work/preview.png --out work/qa_report.md
 python scripts/check_text_fit.py work/layout_plan.json        # text overflow / off-centre / box collisions — must be clean
 python scripts/qa_pptx_readback.py work/layout_plan.json work/reconstructed.pptx
@@ -340,13 +344,13 @@ python scripts/qa_pptx_readback.py work/layout_plan.json work/reconstructed.pptx
 
 `qa_pptx_readback.py` is the PPTX-side check (exit code 1 on any finding): it reads the package without an office suite and confirms one shape per plan element, text / font size / colours, fills and strokes, preset guides and boxes, every freeform vertex, line boxes and arrowheads, image and table boxes, no theme shadow, no empty fill element, and every chart part. Run it after the last write to the PPTX, whichever script made that write.
 
-`render_preview.py` renders the same plan vocabulary (chevron/pentagon, `block_arc` and arrow presets, dashes, arrowheads, theme roles) through Pillow, so the preview matches the themed PPTX. Check title hierarchy, Chinese text correctness, margins/alignment, colors, line thickness, rounded corners, logo fidelity, and editability. If the visual mismatch is obvious, update the plan and regenerate. Do not present the first broken result as final.
+`render_preview.py` renders the same plan vocabulary (chevron/pentagon, `block_arc` and arrow presets, dashes, arrowheads, theme roles) through Pillow, so the preview matches the generated PPTX. Check title hierarchy, Chinese text correctness, margins/alignment, colors, line thickness, rounded corners, logo fidelity, and editability. If the visual mismatch is obvious, update the plan and regenerate. Do not present the first broken result as final.
 
 Compare two rasterised views when available: the Pillow preview (PPT semantics) and the SVG opened in a browser or any renderer that is on the machine. Do not build the workflow on an office suite: the online environment has neither PowerPoint nor WPS, so anything that needs them cannot be reproduced there.
 
 ## Recommended user-facing command
 
-When the user gives an image and asks for conversion, proceed without asking follow-up unless required files are missing. **Standard delivery is always the themed pair: PPTX + SVG, with the built-in `default` theme applied** (copy both from the work dir to the delivery location with matching names) — do this by default, no need to ask, and do not produce an unthemed variant. Say briefly what files were produced and link them.
+When the user gives an image and asks for conversion, proceed without asking follow-up unless required files are missing. **Standard delivery is always the pair: PPTX + SVG with the source colours reproduced 1:1** (copy both from the work dir to the delivery location with matching names) — do this by default, no need to ask. Apply a theme only when the user asked for one; do not produce a themed and a faithful copy side by side unless asked. Say briefly what files were produced and link them.
 
 ## Known pitfalls (do not relearn these)
 

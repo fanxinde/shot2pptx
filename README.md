@@ -34,7 +34,7 @@ A direct image → PPT step forces visual reconstruction and Office implementati
 
 - **Measured analysis** — solid-colour region detection, preset-shape fitting (38 presets incl. arrows, rings, stars), arc-ring fitting with true flat cuts, chart value measurement off gridlines.
 - **Native, not traced** — a regular shape is a real preset with its yellow handles; a chart is a real chart part with an editable data sheet; a funnel / pyramid / timeline / flywheel / org chart is one composite element that expands into individual editable shapes.
-- **Theme colour injection** — every source colour is ranked by the area it covers and mapped onto a theme palette by four explicit rules (icons and logos keep their colours; boxes with pictures take the pale ladder, text boxes and accents the dark ladder; important connector lines take the primary colour, the rest gray).
+- **Theme colour injection (opt-in)** — when a themed deck is requested, every source colour is ranked by the area it covers and mapped onto a theme palette by four explicit rules (icons and logos keep their colours; boxes with pictures take the pale ladder, text boxes and accents the dark ladder; important connector lines take the primary colour, the rest gray). Without a theme the source colours are reproduced 1:1.
 - **Text fitting check** — real font metrics before generation, so overflowing or off-centre labels are caught in the plan, not in PowerPoint.
 - **QA without Office** — `qa_pptx_readback.py` opens the generated package and verifies every shape, box, guide value, chart part and label; `render_preview.py` renders the plan through Pillow with PPT semantics.
 
@@ -57,7 +57,7 @@ references/
   technical_route_optimized.md  architecture notes
   vba_rules.md               VBA notes
 scripts/                     analysis, generation and QA tools
-themes/default_theme.py      the built-in theme (palette, fonts, sizes, ladders)
+themes/report_theme.py       the opt-in `report` theme (palette, fonts, sizes, ladders)
 ```
 
 ## Requirements
@@ -83,17 +83,16 @@ python scripts/fit_shape.py work/normalized.png --color E2E3E5 --from 412,194
 
 # 3. write work/layout_plan.json (see references/layout_plan_schema.md)
 
-# 4. crop assets, then inject the theme palette
+# 4. crop assets, pin chart plots
 python scripts/crop_assets.py work/normalized.png work/layout_plan.json --out work/assets
-python scripts/apply_theme_injection.py work/layout_plan.json --assets work/assets
 python scripts/align_plots.py work/layout_plan.json
 
-# 5. generate
-python scripts/plan_to_svg.py work/layout_plan.json --assets work/assets --out work/reconstruction.svg --theme default
-python scripts/plan_to_pptx.py work/layout_plan.json --assets work/assets --out work/reconstructed.pptx --theme default
+# 5. generate (source colours reproduced 1:1 — add --theme report for a themed deck)
+python scripts/plan_to_svg.py work/layout_plan.json --assets work/assets --out work/reconstruction.svg
+python scripts/plan_to_pptx.py work/layout_plan.json --assets work/assets --out work/reconstructed.pptx
 
 # 6. QA
-python scripts/render_preview.py work/layout_plan.json --assets work/assets --out work/preview.png --scale 2 --theme default --compare work/normalized.png --compare-out work/qa_compare.png
+python scripts/render_preview.py work/layout_plan.json --assets work/assets --out work/preview.png --scale 2 --compare work/normalized.png --compare-out work/qa_compare.png
 python scripts/check_text_fit.py work/layout_plan.json
 python scripts/qa_pptx_readback.py work/layout_plan.json work/reconstructed.pptx
 python scripts/visual_qa.py --plan work/layout_plan.json --svg work/reconstruction.svg --pptx work/reconstructed.pptx --source-preview work/normalized.png --generated-preview work/preview.png --out work/qa_report.md
@@ -102,23 +101,31 @@ python scripts/visual_qa.py --plan work/layout_plan.json --svg work/reconstructi
 Try the generators with the bundled example plan (no source image needed):
 
 ```bash
-python scripts/plan_to_svg.py examples/layout_plan.example.json --assets work/assets --out work/reconstruction.svg --theme default
-python scripts/plan_to_pptx.py examples/layout_plan.example.json --assets work/assets --out work/reconstructed.pptx --theme default
-python scripts/render_preview.py examples/layout_plan.example.json --assets work/assets --out work/preview.png --theme default
+python scripts/plan_to_svg.py examples/layout_plan.example.json --assets work/assets --out work/reconstruction.svg
+python scripts/plan_to_pptx.py examples/layout_plan.example.json --assets work/assets --out work/reconstructed.pptx
+python scripts/render_preview.py examples/layout_plan.example.json --assets work/assets --out work/preview.png
 ```
 
 `scripts/run_pipeline.py` chains the deterministic steps once a plan exists.
 
-## Themes
+## Themes (opt-in)
 
-`themes/default_theme.py` is the single source of truth for colours, fonts, type sizes, spacing and the four colour ladders. Rendered tables: [`references/palette.md`](references/palette.md).
+**By default no theme is applied.** The deck reproduces the colours sampled from the source image; the plan's `fill` / `stroke` / `color` values are drawn exactly as written.
 
-- Generate with `--theme default` (fonts + gap-fill for elements that carry no explicit style).
-- Map source colours onto the palette with `scripts/apply_theme_injection.py`.
+Themes exist for the case where you *want* the deck restyled onto one palette:
+
+```bash
+python scripts/apply_theme_injection.py work/layout_plan.json --assets work/assets   # optional full colour mapping
+python scripts/plan_to_pptx.py work/layout_plan.json --assets work/assets --out out.pptx --theme report
+```
+
+`themes/report_theme.py` is a neutral professional report style and the single source of truth for a theme's colours, fonts, type sizes, spacing and the four colour ladders (rendered tables: [`references/palette.md`](references/palette.md)).
+
+- `--theme report` applies fonts and gap-fills elements that carry no explicit style; `apply_theme_injection.py` maps the whole palette onto it.
 - Override fields per project with a JSON file: `--theme-file overrides.json` (`primary`, `font_cn`, `priority`, `light_priority`, `line_important`, `line_secondary`, …).
 - Add a whole new look as `themes/<name>_theme.py` exposing a `Theme` dataclass with `DEFAULT` and `load(path)`.
 
-An element with an explicit `fill` / `stroke` / `color` is rendered exactly as planned: the theme only fills gaps, it never overrides a deliberate colour.
+A theme never overrides a deliberate colour: an element with an explicit `fill` / `stroke` / `color` is rendered exactly as planned.
 
 ## Honest limitations
 

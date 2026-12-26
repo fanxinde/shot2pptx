@@ -1,4 +1,9 @@
-"""Default slide theme — a neutral, professional report style.
+"""Report theme — a neutral, professional report style (opt-in).
+
+The skill reproduces source colours 1:1 by default and uses no theme at all.
+This theme is applied only when the user asks for a themed/restyled deck:
+pass ``--theme report`` to the generators, and optionally run
+``scripts/apply_theme_injection.py`` to map the plan's colours onto it.
 
 Single source of truth
 ----------------------
@@ -149,7 +154,7 @@ PALETTE = {
 class Theme:
     """One complete visual spec; field names are the theme-JSON keys."""
 
-    name: str = "default"
+    name: str = "report"
 
     # ---- colours -------------------------------------------------------
     primary: str = BLUE               # main colour (headings, primary series)

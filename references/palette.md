@@ -1,8 +1,11 @@
 # Theme palette reference
 
-Source of truth: `themes/default_theme.py`. `PALETTE` is the allow-list the
+Source of truth: `themes/report_theme.py`. `PALETTE` is the allow-list the
 colour injector maps every plan colour into; icons and logos are never
 recoloured.
+
+The injector is opt-in — it runs only when the user asked for a themed deck.
+A faithful deliverable keeps the sampled source colours and uses no theme.
 
 The injector (`scripts/apply_theme_injection.py`) applies four rules backed by
 four ordering tables in the theme module:

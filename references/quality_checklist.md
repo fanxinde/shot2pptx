@@ -4,9 +4,10 @@ Before final delivery, check the following.
 
 ## Theme & deliverable policy
 
-- [ ] Built-in theme applied (`--theme default`); no unthemed/faithful variant produced or kept.
-- [ ] Full palette replacement ranked by area share, by the four rules: (1) icons and logos keep their source colours, injector printed `assets kept in source colours`; (2) injector printed `non-palette colours left in plan: none`; (3) boxes with images sit on the light ladder `LIGHT_PRIORITY` (largest = palest), text-only boxes and accents on the dark ladder `KEY_PRIORITY` (largest dark identity = `1F3864`). (4) connector lines (line style irrelevant): the largest line identity takes `LINE_IMPORTANT`, the others gray (`LINE_SECONDARY`); plan `"important"` / `"secondary"` hints honoured; the ranking lines show `LINE important` / `LINE secondary`. Contrast-guard list copied into `qa_report.md` together with the ranking lines.
-- [ ] Only the themed PPTX + SVG pair is in the delivery location.
+- [ ] Default is a faithful deliverable: the plan's sampled source colours are drawn 1:1, no `apply_theme_injection.py` run, no `--theme` passed.
+- [ ] A theme is applied (`--theme report` + injection) only when the user asked for a themed/restyled deck; the choice is stated in `qa_report.md`.
+- [ ] When themed, the full palette replacement is ranked by area share, by the four rules: (1) icons and logos keep their source colours, injector printed `assets kept in source colours`; (2) injector printed `non-palette colours left in plan: none`; (3) boxes with images sit on the light ladder `LIGHT_PRIORITY` (largest = palest), text-only boxes and accents on the dark ladder `KEY_PRIORITY` (largest dark identity = `1F3864`). (4) connector lines (line style irrelevant): the largest line identity takes `LINE_IMPORTANT`, the others gray (`LINE_SECONDARY`); plan `"important"` / `"secondary"` hints honoured; the ranking lines show `LINE important` / `LINE secondary`. Contrast-guard list copied into `qa_report.md` together with the ranking lines.
+- [ ] Only the final PPTX + SVG pair is in the delivery location.
 - [ ] No source-decoration artifacts in the output: bookmark ribbons, folded corners, page curls, background textures, watermarks, UI chrome.
 - [ ] No superscript glyph characters (¹²³) in any text (SimHei renders tofu).
 
