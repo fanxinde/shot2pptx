@@ -90,10 +90,42 @@ ppt/media/image1.png, image2.png             两张产品照片 —— 全篇唯
 
 这些 `preview.png` 都由流水线自己渲染（Pillow，遵循 PPT 语义），因为整个流程不需要任何 Office 软件。
 
+## 模型、模态与 token 消耗
+
+**重建必须用具备视觉能力（多模态）的模型。** 第一步是"看图"——读环节名、读小到 6 px 的供应商名与代码、判断
+哪些区域是 logo、横线与箭头在哪；最后一步是"看" `preview.png` / `compare.png`，发现自己摆错的框。仓库里的
+案例都是在 Trae 里由视觉模型驱动的 agent 这样做出来的（当前环境为 DeepSeek-V4.1-Flash），skill 本身不绑定
+任何厂商。
+
+如果**方案已经存在**，纯文本模型也能用这个 skill 干活：`plan_to_pptx.py`、`plan_to_svg.py`、
+`render_preview.py`、`qa_pptx_readback.py` 都是纯 Python，不调用任何模型，可以从 `layout_plan.json`
+一字不差地重出交付件。
+
+消耗量按本仓库实测（方案字符数 ÷ 2.5 ≈ token，中英混排；图片 ≈ 宽 × 高 ÷ 750，测量时另有 3–12 张放大裁图）。
+"从截图重建"是估算区间，不是账单：
+
+| 案例 | 元素 | `layout_plan.json` | 方案 ≈ token | 从截图重建 ≈ | 复用方案重出 ≈ |
+|---|---|---|---|---|---|
+| 01 饼图 + 产品图 | 9 | 4 KB | 1.6 k | 5 k | 3 k |
+| 02 六面板图表 | 191 | 67 KB | 26 k | 55 k | 5 k |
+| 03 放射状矩阵 | 61 | 16 KB | 5.8 k | 14 k | 4 k |
+| 04 双纵轴看板 | 29 | 11 KB | 4.3 k | 15 k | 4 k |
+| 05 高密度概览 | 157 | 51 KB | 19 k | 42 k | 5 k |
+| 06 组合图 | 10 | 9 KB | 3.1 k | 12 k | 3 k |
+| 07 三维饼图页 | 70 | 28 KB | 11 k | 25 k | 4 k |
+| 08 产业链拆解 | 133 | 54 KB | 21 k | 50 k | 5 k |
+
+结论：**中等偏高，但随元素数量增长，而不随图片大小增长。** 八个页面从零重建约 22 万 token；贵的是模型必须
+写出来的方案 JSON，而不是它读的那张图（一张 200 万像素的截图才 ~3 k token）。复用已有方案重出只要 3–5 k
+token，而且完全不需要视觉——所以"已经有方案"的稿子换主题、改配色、导 SVG 几乎免费。
+
+省 token 的做法：改现有 `layout_plan.json` 而不是重新规划；logo 一律裁图而不用文字描述；几何交给脚本
+（`align_plots.py`、`fit_shape.py`、`snap_to_grid.py`），不要手打坐标。
+
 ## 安装 —— 下载一次，剩下交给 AI
 
 1. **下载** [`shot2pptx-skill.zip`](https://github.com/fanxinde/shot2pptx/raw/main/shot2pptx-skill.zip)
-   —— 里面只有 skill 本体（34 个文件、150 KB），不含本仓库的案例和图片。
+   —— 里面只有 skill 本体（34 个文件、157 KB），不含本仓库的案例和图片。
 2. **解压到你的 agent 技能目录**，让 `SKILL.md` 落在 `…/skills/shot2pptx/SKILL.md`：
 
    | Agent | 目录 |

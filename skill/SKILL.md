@@ -1,6 +1,6 @@
 ---
 name: shot2pptx
-version: 3.2.0
+version: 3.2.1
 description: Convert PPT screenshots, academic images, UI mockups, and report pages into a high-fidelity SVG intermediate, then reconstruct a mixed editable PowerPoint file with SVG/PNG fallbacks, theme style injection, and programmatic analysis/QA helpers.
 ---
 
@@ -13,6 +13,29 @@ The core route is:
 `source image → normalized image → measured analysis (detect + zoom) → semantic layout plan → high-fidelity SVG → editable PPTX reconstruction → raster preview QA → correction pass`
 
 This skill is intentionally **not** a naive OCR-to-PPT workflow. It uses SVG as the stable intermediate representation because SVG can encode precise geometry, typography, image crops, vector primitives, and fallbacks before converting to Office shapes.
+
+## Requirements & cost
+
+**A vision-capable (multimodal) model is required** for the rebuild. Step 2 is looking at the picture — reading
+stage labels and dense small text, deciding which regions are logos, measuring rules and arrows — and the QA
+step is looking at `preview.png` / `qa_compare.png` again to catch a box in the wrong place. A text-only model
+can still run the deliverables of an **existing** `layout_plan.json`: `plan_to_pptx.py`, `plan_to_svg.py`,
+`render_preview.py` and `qa_pptx_readback.py` are plain Python, make no model calls, and reproduce the deck
+from the plan.
+
+Rough budget (measured on the repo's cases; plan chars ÷ 2.5 ≈ tokens for mixed Chinese/JSON, an image ≈
+w × h ÷ 750, plus 3–12 zoom crops while measuring — estimates, not billing records):
+
+| Page | Elements | Plan | Build from a screenshot | Re-run an existing plan |
+|---|---|---|---|---|
+| simple | ≤ 30 | 1.5–4.5 k | 5–15 k | 3–4 k |
+| medium | 60–80 | 6–11 k | 12–25 k | 4 k |
+| dense | 130–190 | 19–26 k | 40–60 k | 5 k |
+
+Cost scales with element count, not with image size (a 2-megapixel screenshot is only ~3 k tokens), and most
+of it is the plan JSON the model writes. Keep it low: edit an existing plan instead of re-planning, crop logos
+as assets instead of describing them, and let `align_plots.py` / `fit_shape.py` / `snap_to_grid.py` do the
+geometry instead of hand-typing coordinates.
 
 ## Output targets
 

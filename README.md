@@ -102,10 +102,45 @@ Eight decks, each with its input, its plan, the `.pptx`, the `.svg`, a preview a
 The `preview.png` files are rendered by the pipeline itself (Pillow, PPT semantics), because no Office
 suite is needed anywhere in the workflow.
 
+## Model, modality and token cost
+
+**The rebuild needs a vision-capable (multimodal) model.** The first step is *looking* at the screenshot —
+reading stage labels and supplier names down to 6 px, deciding which regions are logos, where the rules and
+arrows are — and the last step is *looking* at `preview.png` / `compare.png` to catch a misplaced box. All the
+cases here were built that way in Trae by an agent on a vision model (DeepSeek-V4.1-Flash in this workspace);
+nothing in the skill is bound to a specific vendor.
+
+A text-only model can still use the skill *if a plan already exists*: `plan_to_pptx.py`, `plan_to_svg.py`,
+`render_preview.py` and `qa_pptx_readback.py` are plain Python, make no model calls, and reproduce the deck
+byte-for-byte from `layout_plan.json`.
+
+Cost, measured from this repository (plan size ÷ 2.5 ≈ tokens for mixed Chinese/JSON; an image ≈ w × h ÷ 750,
+plus 3–12 zoom crops while measuring). The build figures are estimates, not billing records:
+
+| Case | Elements | `layout_plan.json` | Plan ≈ tokens | Build from screenshot ≈ | Re-run an existing plan ≈ |
+|---|---|---|---|---|---|
+| 01 pie + photos | 9 | 4 KB | 1.6 k | 5 k | 3 k |
+| 02 six-panel charts | 191 | 67 KB | 26 k | 55 k | 5 k |
+| 03 radial matrix | 61 | 16 KB | 5.8 k | 14 k | 4 k |
+| 04 dual-axis dashboard | 29 | 11 KB | 4.3 k | 15 k | 4 k |
+| 05 dense overview | 157 | 51 KB | 19 k | 42 k | 5 k |
+| 06 combo charts | 10 | 9 KB | 3.1 k | 12 k | 3 k |
+| 07 3-D pie page | 70 | 28 KB | 11 k | 25 k | 4 k |
+| 08 value chain | 133 | 54 KB | 21 k | 50 k | 5 k |
+
+Short answer: **medium-to-high, and it scales with element count, not with image size.** Eight pages ≈ 220 k
+tokens to build from scratch; the expensive part is the plan JSON the model has to write, not the picture it
+reads (a 2-megapixel screenshot is only ~3 k tokens). Re-rendering a stored plan is 3–5 k tokens and needs no
+vision at all, so a deck that already has a plan is nearly free to restyle, re-theme or export to SVG.
+
+Keep the cost down by: editing an existing `layout_plan.json` instead of re-planning, cropping logos as assets
+instead of describing them, and letting the scripts do the geometry (`align_plots.py`, `fit_shape.py`,
+`snap_to_grid.py`) rather than hand-typing coordinates.
+
 ## Install — one download, then let your agent do it
 
 1. **Download** [`shot2pptx-skill.zip`](https://github.com/fanxinde/shot2pptx/raw/main/shot2pptx-skill.zip)
-   — it contains the skill only (34 files, 150 KB), not this repository, its cases or its images.
+   — it contains the skill only (34 files, 157 KB), not this repository, its cases or its images.
 2. **Unzip it into your agent's skills folder**, so that `SKILL.md` sits at
    `…/skills/shot2pptx/SKILL.md`:
 
