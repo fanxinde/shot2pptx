@@ -45,6 +45,18 @@ ppt/media/image2.png                      vacuum pump photo
 In PowerPoint the slice colours, the percentages and the legend are all editable, and changing a number
 in the data sheet re-draws the pie. Nothing in `ppt/media/` is a picture of the chart.
 
+## Opened in a real office suite
+
+The same `reconstructed.pptx`, opened in WPS Office — one click selects the whole slide, and the pie,
+the burgundy bars, the text and the two photos are separate objects:
+
+![the deck opened in WPS Office](proof-wps-office.png)
+
+Then the chart was re-styled from inside the application (chart style, not the picture). The slicer
+follows the new palette, the legend re-flows and the title appears — a bitmap could not do any of that:
+
+![the pie re-styled by the office suite](proof-chart-restyled.png)
+
 ## The rest of the decisions
 
 - The three burgundy bars are `rect` presets with the sampled `#9B3519` fill and `#730000` stroke — not traces.

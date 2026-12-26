@@ -13,26 +13,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Package the skill folder
-        run: |
-          cd skill
-          zip -r ../shot2pptx-skill.zip . -x '__pycache__/*' '*.pyc' '.DS_Store'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build shot2pptx-skill.zip
+        run: python tools/build_skill_zip.py
 
       - uses: softprops/action-gh-release@v2
         with:
           files: shot2pptx-skill.zip
           generate_release_notes: true
           body: |
-            Unzip `shot2pptx-skill.zip` so that `SKILL.md` sits at the root of your skills directory:
+            `shot2pptx-skill.zip` is the skill on its own — unzip it so that `SKILL.md` sits at the root of
+            your skills directory:
 
             ```
             ~/.trae-cn/skills/shot2pptx/SKILL.md
             ~/.trae/skills/shot2pptx/SKILL.md
             ~/.claude/skills/shot2pptx/SKILL.md
+            ~/.workbuddy/skills/shot2pptx/SKILL.md
             ```
 
             Then install the Python dependencies once:
-
-            ```
-            pip install -r ~/.trae-cn/skills/shot2pptx/requirements.txt
-            ```
+            `pip install -r requirements.txt`.

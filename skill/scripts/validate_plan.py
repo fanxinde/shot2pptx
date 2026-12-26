@@ -83,6 +83,7 @@ def main() -> None:
 
     ids = set()
     titles = {}
+    legends = {}
     warnings = []
     for i, el in enumerate(plan["elements"]):
         if "id" not in el:
@@ -104,19 +105,36 @@ def main() -> None:
             check_chart(el, el.get("id", i))
             t = str(el.get("title") or "").strip()
             if t:
-                titles[t] = el.get("id", i)
+                titles[t] = el
             if str(el.get("legend") or "none") != "none":
                 for s in el.get("series") or []:
                     sname = str(s.get("name") or "").strip()
                     if sname:
-                        titles.setdefault("__legend__" + sname, el.get("id", i))
+                        legends.setdefault("__legend__" + sname, el)
+
+    def _box(e):
+        try:
+            return (float(e.get("x", 0)), float(e.get("y", 0)),
+                    float(e.get("w", 0)), float(e.get("h", 0)))
+        except (TypeError, ValueError):
+            return None
+
+    def _overlaps(el, host) -> bool:
+        """True when ``el`` sits on the host's box — the only place a duplicate legend can show."""
+        a, b = _box(el), _box(host)
+        if not a or not b:
+            return True
+        ax, ay, aw, ah = a
+        bx, by, bw, bh = b
+        return ax < bx + bw and bx < ax + aw and ay < by + bh and by < ay + ah
 
     for el in plan["elements"]:                    # a chart's own title/legend is never rewritten as a text box
         txt = str(el.get("text") or "").strip()
         if el.get("type") == "text" and txt in titles:
-            fail(f"text {el.get('id', '?')}: duplicates chart {titles[txt]}'s title — set it on the chart, not outside")
-        if el.get("type") == "text" and ("__legend__" + txt) in titles:
-            fail(f"text {el.get('id', '?')}: duplicates chart {titles['__legend__' + txt]}'s legend entry — the chart draws its own legend")
+            fail(f"text {el.get('id', '?')}: duplicates chart {titles[txt].get('id', '?')}'s title — set it on the chart, not outside")
+        host = legends.get("__legend__" + txt)
+        if el.get("type") == "text" and host is not None and _overlaps(el, host):
+            fail(f"text {el.get('id', '?')}: duplicates chart {host.get('id', '?')}'s legend entry — the chart draws its own legend")
     result = {"ok": True, "warnings": warnings, "element_count": len(plan["elements"])}
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

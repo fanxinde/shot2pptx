@@ -1,6 +1,6 @@
 ---
 name: shot2pptx
-version: 3.0.0
+version: 3.1.0
 description: Convert PPT screenshots, academic images, UI mockups, and report pages into a high-fidelity SVG intermediate, then reconstruct a mixed editable PowerPoint file with SVG/PNG fallbacks, theme style injection, and programmatic analysis/QA helpers.
 ---
 
@@ -170,7 +170,7 @@ A column, bar, line, area, pie, doughnut or radar chart in the picture is **one 
 - **Font sizes are measured, not eyeballed** — read the pixel height of the source glyphs (cap height × ~1.35) and put that number in `font_size` / `data_label_size` / `axis` label sizes; when in doubt choose the LARGER value. A chart whose labels are visibly smaller than the source is a fidelity miss.
 - `label_rot` (degrees, e.g. `-90`) sets the axis tick-label rotation when the source shows vertical/slanted ticks.
 - **A scatter-looking figure is a line chart with markers only** (`"markers": true` + no area; connect only when the source connects) — true x/y scatter is not yet in the schema. A source chart that spans two panels with an empty middle is **ONE chart element** with the middle masked by a background rectangle, never two half charts.
-- **The legend lives inside the chart** (`"legend"` position) — never re-draw series names as separate text elements (the validator fails the plan).
+- **The legend lives inside the chart** (`"legend"` position) — never re-draw that chart's series names as separate text elements (the validator fails the plan when such a text box sits on the chart). A *different* panel may carry its own legend as shapes and text, even when it repeats names from another panel's chart.
 - `plot_inner` pins the inner plot rect (px inside the frame). `scripts/align_plots.py work/layout_plan.json` sets it for every chart right after the injection pass: charts sitting in one row of the page get the same plot width/height and a shared top edge (two stacked charts draw with equal bars — never let PowerPoint lay each plot out alone), and single charts get their natural rect pinned so the PPT layout matches the SVG exactly. An explicit `plot_inner` in the plan is never touched.
 
 **Reading the data off the picture.** Printed data labels are the data. When the picture prints no numbers, measure, do not eyeball:

@@ -1,10 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1450" height="284" viewBox="0 0 1450 284">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1450" height="644" viewBox="0 0 1450 644">
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrow_rev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="context-stroke"/></marker></defs>
-<rect id="_background" x="0" y="0" width="1450" height="284" fill="#FFFFFF"/>
-<rect id="bg" data-editability="editable" x="0" y="0" width="1450" height="284" rx="0" ry="0" fill="#FFFFFF"/>
+<rect id="_background" x="0" y="0" width="1450" height="644" fill="#FFFFFF"/>
+<rect id="bg" data-editability="editable" x="0" y="0" width="1450" height="644" rx="0" ry="0" fill="#FFFFFF"/>
 <rect id="frame1" data-editability="editable" x="11" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
 <rect id="frame2" data-editability="editable" x="491" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
 <rect id="frame3" data-editability="editable" x="971" y="7" width="473" height="273" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="frame4" data-editability="editable" x="11" y="287" width="473" height="353" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="frame5" data-editability="editable" x="491" y="287" width="473" height="353" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="frame6" data-editability="editable" x="971" y="287" width="473" height="353" rx="0" ry="0" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
 <g id="chart1" data-editability="editable" font-family="Arial, Microsoft YaHei, sans-serif">
 <rect x="94.93" y="177.95" width="4.84" height="61.05" fill="#345B7D" stroke="none" stroke-width="0.0"/>
 <rect x="145.48" y="75.65" width="4.84" height="163.35" fill="#00BB8F" stroke="none" stroke-width="0.0"/>
@@ -202,4 +205,185 @@
 <text x="1371.00" y="167.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">日用百货</text>
 <text x="1371.00" y="187.00" text-anchor="start" dominant-baseline="central" font-size="14.0" fill="#1A1A1A">文体办公</text>
 </g>
+<text id="title4" font-family="黑体, sans-serif" font-size="25.0" fill="#000000" data-editability="editable" x="246.5" y="327.0" text-anchor="middle" font-weight="400"><tspan x="246.5" dy="0">极坐标柱状图</tspan></text>
+<text id="title5" font-family="黑体, sans-serif" font-size="25.0" fill="#000000" data-editability="editable" x="729.5" y="327.0" text-anchor="middle" font-weight="400"><tspan x="729.5" dy="0">极坐标堆积柱状图</tspan></text>
+<text id="title6" font-family="黑体, sans-serif" font-size="25.0" fill="#000000" data-editability="editable" x="1211.0" y="327.0" text-anchor="middle" font-weight="400"><tspan x="1211.0" dy="0">极坐标放射堆积柱状图</tspan></text>
+<path id="p4_circle" data-editability="editable" d="M128.5,487A122,122 0 0 1 372.5,487A122,122 0 0 1 128.5,487Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk0" data-editability="editable" x1="250.5" y1="365.0" x2="250.5" y2="360.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk1" data-editability="editable" x1="336.77" y1="400.73" x2="340.3" y2="397.2" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk2" data-editability="editable" x1="372.5" y1="487.0" x2="377.5" y2="487.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk3" data-editability="editable" x1="336.77" y1="573.27" x2="340.3" y2="576.8" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk4" data-editability="editable" x1="250.5" y1="609.0" x2="250.5" y2="614.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk5" data-editability="editable" x1="164.23" y1="573.27" x2="160.7" y2="576.8" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk6" data-editability="editable" x1="128.5" y1="487.0" x2="123.5" y2="487.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p4_tk7" data-editability="editable" x1="164.23" y1="400.73" x2="160.7" y2="397.2" stroke="#5D5D5D" stroke-width="1.0"/>
+<path id="p4_ring_东北" data-editability="editable" d="M250.5,370.5A116.5,116.5 0 0 1 343.296,416.564L335.33,422.61A106.5,106.5 0 0 0 250.5,380.5Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_西南" data-editability="editable" d="M250.5,386A101,101 0 0 1 334.625,431.107L326.296,436.641A91,91 0 0 0 250.5,396Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_华中" data-editability="editable" d="M250.5,401.5A85.5,85.5 0 0 1 333.314,465.737L323.628,468.224A75.5,75.5 0 0 0 250.5,411.5Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_华北" data-editability="editable" d="M250.5,417A70,70 0 0 1 301.528,534.918L294.238,528.073A60,60 0 0 0 250.5,427Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_华南" data-editability="editable" d="M250.5,432.5A54.5,54.5 0 0 1 272.667,536.788L268.6,527.653A44.5,44.5 0 0 0 250.5,442.5Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_华东" data-editability="editable" d="M250.5,448A39,39 0 1 1 236.906,450.446L240.391,459.819A29,29 0 1 0 250.5,458Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p4_ring_西北" data-editability="editable" d="M250.5,463.5A23.5,23.5 0 1 1 249.024,463.546L249.652,473.527A13.5,13.5 0 1 0 250.5,473.5Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<text id="p4_cat7" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="381.57" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">西北</tspan></text>
+<text id="p4_cat6" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="397.4" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">华东</tspan></text>
+<text id="p4_cat5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="413.23" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">华南</tspan></text>
+<text id="p4_cat4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="429.06" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">华北</tspan></text>
+<text id="p4_cat3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="444.89" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">华中</tspan></text>
+<text id="p4_cat2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="460.72" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">西南</tspan></text>
+<text id="p4_cat1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="246.0" y="476.55" text-anchor="end" font-weight="400"><tspan x="246.0" dy="0">东北</tspan></text>
+<text id="p4_vl0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="250.5" y="356.0" text-anchor="middle" font-weight="400"><tspan x="250.5" dy="0">￥0</tspan></text>
+<text id="p4_vl1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="347.6" y="404.9" text-anchor="start" font-weight="400"><tspan x="347.6" dy="0">￥20,000</tspan></text>
+<text id="p4_vl2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="384.5" y="494.0" text-anchor="start" font-weight="400"><tspan x="384.5" dy="0">￥40,000</tspan></text>
+<text id="p4_vl3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="347.6" y="583.1" text-anchor="start" font-weight="400"><tspan x="347.6" dy="0">￥60,000</tspan></text>
+<text id="p4_vl4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="250.5" y="632.0" text-anchor="middle" font-weight="400"><tspan x="250.5" dy="0">￥80,000</tspan></text>
+<text id="p4_vl5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="153.4" y="583.1" text-anchor="end" font-weight="400"><tspan x="153.4" dy="0">￥100,000</tspan></text>
+<text id="p4_vl6" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="116.5" y="494.0" text-anchor="end" font-weight="400"><tspan x="116.5" dy="0">￥120,000</tspan></text>
+<text id="p4_vl7" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="153.4" y="404.9" text-anchor="end" font-weight="400"><tspan x="153.4" dy="0">￥140,000</tspan></text>
+<path id="p5_circle" data-editability="editable" d="M568.15,487A117.5,117.5 0 0 1 803.15,487A117.5,117.5 0 0 1 568.15,487Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk0" data-editability="editable" x1="685.65" y1="369.5" x2="685.65" y2="364.5" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk1" data-editability="editable" x1="768.74" y1="403.91" x2="772.27" y2="400.38" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk2" data-editability="editable" x1="803.15" y1="487.0" x2="808.15" y2="487.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk3" data-editability="editable" x1="768.74" y1="570.09" x2="772.27" y2="573.62" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk4" data-editability="editable" x1="685.65" y1="604.5" x2="685.65" y2="609.5" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk5" data-editability="editable" x1="602.56" y1="570.09" x2="599.03" y2="573.62" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk6" data-editability="editable" x1="568.15" y1="487.0" x2="563.15" y2="487.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p5_tk7" data-editability="editable" x1="602.56" y1="403.91" x2="599.03" y2="400.38" stroke="#5D5D5D" stroke-width="1.0"/>
+<path id="p5_西北_s0" data-editability="editable" d="M685.65,438.85A48.15,48.15 0 0 1 722.443,455.94L713.923,463.133A37,37 0 0 0 685.65,450Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_西北_s1" data-editability="editable" d="M685.655,426.67A60.335,60.335 0 0 1 731.759,448.085L722.444,455.949A48.145,48.145 0 0 0 685.655,438.86Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_西北_s2" data-editability="editable" d="M685.65,411.63A75.37,75.37 0 0 1 743.243,438.382L731.75,448.084A60.33,60.33 0 0 0 685.65,426.67Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_西北_s3" data-editability="editable" d="M685.655,395.56A91.445,91.445 0 0 1 755.531,428.018L743.252,438.384A75.375,75.375 0 0 0 685.655,411.63Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_西北_s4" data-editability="editable" d="M685.655,384.67A102.335,102.335 0 0 1 763.853,420.993L755.531,428.018A91.445,91.445 0 0 0 685.655,395.56Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_西北_s5" data-editability="editable" d="M685.65,373A114,114 0 0 1 772.761,413.463L763.844,420.991A102.33,102.33 0 0 0 685.65,384.67Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_华北_s0" data-editability="editable" d="M719.247,460.218A42.965,42.965 0 0 1 727.793,495.394L721.948,494.231A37.005,37.005 0 0 0 714.587,463.933Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_华北_s1" data-editability="editable" d="M723.296,456.98A48.15,48.15 0 0 1 732.873,496.402L727.783,495.388A42.96,42.96 0 0 0 719.238,460.216Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_华北_s2" data-editability="editable" d="M728.159,453.102A54.37,54.37 0 0 1 738.973,497.616L732.873,496.402A48.15,48.15 0 0 0 723.296,456.98Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_华北_s3" data-editability="editable" d="M732.208,449.864A59.555,59.555 0 0 1 744.054,498.624L738.964,497.61A54.365,54.365 0 0 0 728.15,453.1Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_华北_s4" data-editability="editable" d="M734.436,448.087A62.405,62.405 0 0 1 746.849,499.18L744.054,498.624A59.555,59.555 0 0 0 732.208,449.864Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_华北_s5" data-editability="editable" d="M737.08,445.988A65.78,65.78 0 0 1 750.164,499.844L746.859,499.186A62.41,62.41 0 0 0 734.445,448.089Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_东北_s0" data-editability="editable" d="M724.754,495.927A40.11,40.11 0 0 1 704.053,522.639L702.626,519.876A37,37 0 0 0 721.722,495.235Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_东北_s1" data-editability="editable" d="M727.035,496.452A42.445,42.445 0 0 1 705.129,524.719L704.06,522.649A40.115,40.115 0 0 0 724.764,495.933Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_东北_s2" data-editability="editable" d="M727.542,496.568A42.965,42.965 0 0 1 705.368,525.181L705.092,524.648A42.365,42.365 0 0 0 726.957,496.434Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_东北_s3" data-editability="editable" d="M730.321,497.202A45.815,45.815 0 0 1 706.675,527.713L705.368,525.181A42.965,42.965 0 0 0 727.542,496.568Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_东北_s4" data-editability="editable" d="M731.578,497.485A47.11,47.11 0 0 1 707.264,528.859L706.668,527.704A45.81,45.81 0 0 0 730.311,497.196Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_东北_s5" data-editability="editable" d="M732.836,497.768A48.405,48.405 0 0 1 707.853,530.005L707.257,528.85A47.105,47.105 0 0 0 731.568,497.479Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_华中_s0" data-editability="editable" d="M703.276,523.608A40.63,40.63 0 0 1 669.053,524.086L670.536,520.772A37,37 0 0 0 701.701,520.337Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_华中_s1" data-editability="editable" d="M704.068,525.248A42.445,42.445 0 0 1 668.317,525.747L669.056,524.095A40.635,40.635 0 0 0 703.283,523.617Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_华中_s2" data-editability="editable" d="M705.53,528.284A45.815,45.815 0 0 1 666.94,528.823L668.317,525.747A42.445,42.445 0 0 0 704.068,525.248Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_华中_s3" data-editability="editable" d="M706.087,529.446A47.11,47.11 0 0 1 666.406,530L666.937,528.814A45.81,45.81 0 0 0 705.523,528.275Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_华中_s4" data-editability="editable" d="M707.549,532.483A50.48,50.48 0 0 1 665.029,533.076L666.406,530A47.11,47.11 0 0 0 706.087,529.446Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_华中_s5" data-editability="editable" d="M708.793,535.06A53.335,53.335 0 0 1 663.868,535.687L665.032,533.086A50.485,50.485 0 0 0 707.556,532.492Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_华南_s0" data-editability="editable" d="M667.683,524.301A41.405,41.405 0 0 1 645.552,497.334L649.822,496.233A36.995,36.995 0 0 0 669.596,520.328Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_华南_s1" data-editability="editable" d="M665.667,528.519A46.075,46.075 0 0 1 641.04,498.51L645.562,497.344A41.405,41.405 0 0 0 667.693,524.311Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_华南_s2" data-editability="editable" d="M663.413,533.185A51.26,51.26 0 0 1 636.014,499.8L641.039,498.504A46.07,46.07 0 0 0 665.664,528.509Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_华南_s3" data-editability="editable" d="M660.714,538.79A57.48,57.48 0 0 1 629.991,501.353L636.014,499.8A51.26,51.26 0 0 0 663.413,533.185Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_华南_s4" data-editability="editable" d="M659.027,542.294A61.37,61.37 0 0 1 626.224,502.324L629.991,501.353A57.48,57.48 0 0 0 660.714,538.79Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_华南_s5" data-editability="editable" d="M654.982,550.71A70.705,70.705 0 0 1 617.19,504.66L626.224,502.331A61.375,61.375 0 0 0 659.03,542.304Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_华东_s0" data-editability="editable" d="M633.658,498.876A53.335,53.335 0 0 1 643.043,454.93L656.09,464.75A37.005,37.005 0 0 0 649.578,495.241Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_华东_s1" data-editability="editable" d="M623.041,501.293A64.22,64.22 0 0 1 634.341,448.378L643.042,454.928A53.33,53.33 0 0 0 633.658,498.87Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_华东_s2" data-editability="editable" d="M613.438,503.492A74.075,74.075 0 0 1 626.473,442.457L634.342,448.38A64.225,64.225 0 0 0 623.041,501.3Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_华东_s3" data-editability="editable" d="M600.043,506.55A87.815,87.815 0 0 1 615.495,434.193L626.473,442.457A74.075,74.075 0 0 0 613.438,503.492Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_华东_s4" data-editability="editable" d="M592.204,508.333A95.85,95.85 0 0 1 609.071,429.356L615.494,434.191A87.81,87.81 0 0 0 600.043,506.544Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_华东_s5" data-editability="editable" d="M578.048,511.565A110.37,110.37 0 0 1 597.47,420.624L609.071,429.356A95.85,95.85 0 0 0 592.204,508.333Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<path id="p5_西南_s0" data-editability="editable" d="M654.698,462.319A39.595,39.595 0 0 1 684.549,447.425L684.622,450.014A37.005,37.005 0 0 0 656.723,463.933Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p5_西南_s1" data-editability="editable" d="M653.884,461.668A40.63,40.63 0 0 1 684.516,446.386L684.545,447.425A39.59,39.59 0 0 0 654.697,462.317Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p5_西南_s2" data-editability="editable" d="M653.069,461.018A41.665,41.665 0 0 1 684.482,445.346L684.511,446.386A40.625,40.625 0 0 0 653.882,461.667Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p5_西南_s3" data-editability="editable" d="M650.842,459.243A44.52,44.52 0 0 1 684.407,442.497L684.487,445.346A41.67,41.67 0 0 0 653.07,461.02Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p5_西南_s4" data-editability="editable" d="M649.02,457.79A46.85,46.85 0 0 1 684.342,440.168L684.407,442.497A44.52,44.52 0 0 0 650.842,459.243Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p5_西南_s5" data-editability="editable" d="M647.19,456.33A49.185,49.185 0 0 1 684.272,437.829L684.337,440.158A46.855,46.855 0 0 0 649.012,457.782Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p5_cat1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="682.0" y="465.5" text-anchor="end" font-weight="400"><tspan x="682.0" dy="0">东北</tspan></text>
+<text id="p5_cat3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="682.0" y="438.5" text-anchor="end" font-weight="400"><tspan x="682.0" dy="0">华中</tspan></text>
+<text id="p5_cat5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="682.0" y="411.5" text-anchor="end" font-weight="400"><tspan x="682.0" dy="0">华南</tspan></text>
+<text id="p5_cat7" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="682.0" y="384.5" text-anchor="end" font-weight="400"><tspan x="682.0" dy="0">西北</tspan></text>
+<text id="p5_vl0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="685.65" y="360.5" text-anchor="middle" font-weight="400"><tspan x="685.65" dy="0">￥0</tspan></text>
+<text id="p5_vl1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="779.56" y="408.09" text-anchor="start" font-weight="400"><tspan x="779.56" dy="0">￥20,000</tspan></text>
+<text id="p5_vl2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="815.15" y="494.0" text-anchor="start" font-weight="400"><tspan x="815.15" dy="0">￥40,000</tspan></text>
+<text id="p5_vl3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="779.56" y="579.91" text-anchor="start" font-weight="400"><tspan x="779.56" dy="0">￥60,000</tspan></text>
+<text id="p5_vl4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="685.65" y="627.5" text-anchor="middle" font-weight="400"><tspan x="685.65" dy="0">￥80,000</tspan></text>
+<text id="p5_vl5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="591.74" y="579.91" text-anchor="end" font-weight="400"><tspan x="591.74" dy="0">￥100,000</tspan></text>
+<text id="p5_vl6" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="556.15" y="494.0" text-anchor="end" font-weight="400"><tspan x="556.15" dy="0">￥120,000</tspan></text>
+<text id="p5_vl7" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="591.74" y="408.09" text-anchor="end" font-weight="400"><tspan x="591.74" dy="0">￥140,000</tspan></text>
+<rect id="p5_lg0" data-editability="editable" x="881" y="408.0" width="12" height="12" rx="0" ry="0" fill="#345B7D"/>
+<rect id="p5_lg1" data-editability="editable" x="881" y="437.4" width="12" height="12" rx="0" ry="0" fill="#00BB8F"/>
+<rect id="p5_lg2" data-editability="editable" x="881" y="466.8" width="12" height="12" rx="0" ry="0" fill="#259AD7"/>
+<rect id="p5_lg3" data-editability="editable" x="881" y="496.2" width="12" height="12" rx="0" ry="0" fill="#F69A2F"/>
+<rect id="p5_lg4" data-editability="editable" x="881" y="525.6" width="12" height="12" rx="0" ry="0" fill="#EA4B3F"/>
+<rect id="p5_lg5" data-editability="editable" x="881" y="555.0" width="12" height="12" rx="0" ry="0" fill="#8F64AF"/>
+<text id="p5_lgt0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="421.0" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">生鲜蔬果</tspan></text>
+<text id="p5_lgt1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="450.4" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">综合商品</tspan></text>
+<text id="p5_lgt2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="479.8" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">饮料烟酒</tspan></text>
+<text id="p5_lgt3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="509.2" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">食品副食</tspan></text>
+<text id="p5_lgt4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="538.6" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">日用百货</tspan></text>
+<text id="p5_lgt5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="902.0" y="568.0" text-anchor="start" font-weight="400"><tspan x="902.0" dy="0">文体办公</tspan></text>
+<path id="p6_circle" data-editability="editable" d="M1038,481A124,124 0 0 1 1286,481A124,124 0 0 1 1038,481Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#FFFFFF" stroke="#5D5D5D" stroke-width="1.0"/>
+<line id="p6_axis" data-editability="editable" x1="1162.0" y1="481.0" x2="1162.0" y2="357.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<path id="p6_s0_navy" data-editability="editable" d="M1162,481L1161.961,472.09A8.91,8.91 0 0 1 1167.697,474.15Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s0_green" data-editability="editable" d="M1161.927,464.34A16.66,16.66 0 0 1 1172.653,468.191L1167.697,474.15A8.91,8.91 0 0 0 1161.961,472.09Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s0_blue" data-editability="editable" d="M1161.892,455.04A25.965,25.965 0 0 1 1178.608,461.042L1172.661,468.192A16.665,16.665 0 0 0 1161.932,464.34Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s0_orange" data-editability="editable" d="M1161.853,447.29A33.71,33.71 0 0 1 1183.555,455.082L1178.6,461.041A25.96,25.96 0 0 0 1161.887,455.04Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s0_red" data-editability="editable" d="M1161.839,443.02A37.975,37.975 0 0 1 1186.288,451.798L1183.564,455.073A33.715,33.715 0 0 0 1161.858,447.28Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s0_purple" data-editability="editable" d="M1161.812,437.99A43.01,43.01 0 0 1 1189.502,447.932L1186.279,451.807A37.97,37.97 0 0 0 1161.834,443.03Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1207.28" y="349.88" text-anchor="middle" font-weight="400"><tspan x="1207.28" dy="0">华北</tspan></text>
+<path id="p6_s1_navy" data-editability="editable" d="M1162,481L1174.98,470.556A16.66,16.66 0 0 1 1178.656,481.343Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s1_green" data-editability="editable" d="M1189.167,459.133A34.875,34.875 0 0 1 1196.863,481.713L1178.656,481.338A16.665,16.665 0 0 0 1174.979,470.548Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s1_blue" data-editability="editable" d="M1206.682,445.049A57.35,57.35 0 0 1 1219.338,482.181L1196.863,481.718A34.87,34.87 0 0 0 1189.168,459.141Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s1_orange" data-editability="editable" d="M1225.396,429.983A81.375,81.375 0 0 1 1243.353,482.671L1219.338,482.176A57.355,57.355 0 0 0 1206.681,445.041Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s1_red" data-editability="editable" d="M1238.081,419.786A97.65,97.65 0 0 1 1259.629,483.011L1243.363,482.676A81.38,81.38 0 0 0 1225.405,429.985Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s1_purple" data-editability="editable" d="M1251.66,408.851A115.085,115.085 0 0 1 1277.056,483.365L1259.619,483.006A97.645,97.645 0 0 0 1238.072,419.784Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1288.83" y="444.77" text-anchor="start" font-weight="400"><tspan x="1288.83" dy="0">西北</tspan></text>
+<path id="p6_s2_navy" data-editability="editable" d="M1162,481L1185.821,486.329A24.41,24.41 0 0 1 1176.823,500.394Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s2_green" data-editability="editable" d="M1201.709,489.883A40.69,40.69 0 0 1 1186.708,513.329L1176.823,500.394A24.41,24.41 0 0 0 1185.821,486.329Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s2_blue" data-editability="editable" d="M1216.083,493.103A55.415,55.415 0 0 1 1195.655,525.033L1186.71,513.33A40.685,40.685 0 0 0 1201.709,489.887Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s2_orange" data-editability="editable" d="M1236.118,497.581A75.95,75.95 0 0 1 1208.12,541.344L1195.647,525.024A55.41,55.41 0 0 0 1216.073,493.097Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s2_red" data-editability="editable" d="M1247.838,500.203A87.96,87.96 0 0 1 1215.413,550.886L1208.12,541.344A75.95,75.95 0 0 0 1236.118,497.581Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s2_purple" data-editability="editable" d="M1269.025,504.946A109.665,109.665 0 0 1 1228.598,568.136L1215.421,550.895A87.965,87.965 0 0 0 1247.848,500.209Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1274.88" y="560.21" text-anchor="start" font-weight="400"><tspan x="1274.88" dy="0">华东</tspan></text>
+<path id="p6_s3_navy" data-editability="editable" d="M1162,481L1164.036,485.181A4.65,4.65 0 0 1 1160.872,485.511Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s3_green" data-editability="editable" d="M1165.563,488.319A8.14,8.14 0 0 1 1160.025,488.897L1160.872,485.511A4.65,4.65 0 0 0 1164.036,485.181Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s3_blue" data-editability="editable" d="M1165.9,489.011A8.91,8.91 0 0 1 1159.838,489.644L1160.025,488.897A8.14,8.14 0 0 0 1165.563,488.319Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s3_orange" data-editability="editable" d="M1167.772,492.841A13.175,13.175 0 0 1 1158.809,493.776L1159.842,489.644A8.915,8.915 0 0 0 1165.907,489.01Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s3_red" data-editability="editable" d="M1168.614,494.585A15.11,15.11 0 0 1 1158.334,495.659L1158.805,493.777A13.17,13.17 0 0 0 1167.765,492.841Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s3_purple" data-editability="editable" d="M1169.464,496.33A17.05,17.05 0 0 1 1157.864,497.541L1158.334,495.659A15.11,15.11 0 0 0 1168.614,494.585Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1175.92" y="633.27" text-anchor="middle" font-weight="400"><tspan x="1175.92" dy="0">东北</tspan></text>
+<path id="p6_s4_navy" data-editability="editable" d="M1162.005,480.995L1159.673,485.893A5.425,5.425 0 0 1 1157.07,483.248Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s4_green" data-editability="editable" d="M1158.501,488.349A8.14,8.14 0 0 1 1154.595,484.381L1157.06,483.255A5.43,5.43 0 0 0 1159.666,485.903Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s4_blue" data-editability="editable" d="M1156.341,492.891A13.175,13.175 0 0 1 1150.02,486.467L1154.605,484.374A8.135,8.135 0 0 0 1158.508,488.34Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s4_orange" data-editability="editable" d="M1155.505,494.643A15.11,15.11 0 0 1 1148.255,487.276L1150.02,486.47A13.17,13.17 0 0 0 1156.338,492.891Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s4_red" data-editability="editable" d="M1153.338,499.193A20.15,20.15 0 0 1 1143.67,489.369L1148.255,487.276A15.11,15.11 0 0 0 1155.505,494.643Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s4_purple" data-editability="editable" d="M1151.507,503.039A24.41,24.41 0 0 1 1139.795,491.138L1143.67,489.369A20.15,20.15 0 0 0 1153.338,499.193Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1066.48" y="581.98" text-anchor="end" font-weight="400"><tspan x="1066.48" dy="0">华中</tspan></text>
+<path id="p6_s5_navy" data-editability="editable" d="M1161.995,480.995L1155.582,482.489A6.585,6.585 0 0 1 1156.122,478.017Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s5_green" data-editability="editable" d="M1148.793,484.076A13.56,13.56 0 0 1 1149.906,474.867L1156.131,478.024A6.58,6.58 0 0 0 1155.591,482.492Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s5_blue" data-editability="editable" d="M1141.245,485.834A21.31,21.31 0 0 1 1142.994,471.362L1149.906,474.867A13.56,13.56 0 0 0 1148.793,484.076Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s5_orange" data-editability="editable" d="M1132.188,487.949A30.615,30.615 0 0 1 1134.7,467.158L1142.995,471.365A21.315,21.315 0 0 0 1141.246,485.84Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s5_red" data-editability="editable" d="M1126.529,489.257A36.425,36.425 0 0 1 1129.518,464.521L1134.7,467.148A30.615,30.615 0 0 0 1132.188,487.939Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s5_purple" data-editability="editable" d="M1112.933,492.421A50.375,50.375 0 0 1 1117.067,458.211L1129.508,464.521A36.425,36.425 0 0 0 1126.519,489.257Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1028.97" y="471.92" text-anchor="end" font-weight="400"><tspan x="1028.97" dy="0">华南</tspan></text>
+<path id="p6_s6_navy" data-editability="editable" d="M1161.995,480.995L1158.955,478.592A3.875,3.875 0 0 1 1161.211,477.2Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#345B7D"/>
+<path id="p6_s6_green" data-editability="editable" d="M1157.749,477.631A5.425,5.425 0 0 1 1160.907,475.682L1161.221,477.2A3.875,3.875 0 0 0 1158.965,478.592Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#00BB8F"/>
+<path id="p6_s6_blue" data-editability="editable" d="M1156.533,476.67A6.975,6.975 0 0 1 1160.593,474.164L1160.907,475.682A5.425,5.425 0 0 0 1157.749,477.631Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#259AD7"/>
+<path id="p6_s6_orange" data-editability="editable" d="M1153.18,474.029A11.235,11.235 0 0 1 1159.721,469.993L1160.583,474.164A6.975,6.975 0 0 0 1156.523,476.67Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#F69A2F"/>
+<path id="p6_s6_red" data-editability="editable" d="M1150.452,471.865A14.725,14.725 0 0 1 1159.024,466.575L1159.731,469.993A11.235,11.235 0 0 0 1153.19,474.029Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#EA4B3F"/>
+<path id="p6_s6_purple" data-editability="editable" d="M1147.714,469.711A18.215,18.215 0 0 1 1158.317,463.167L1159.024,466.585A14.725,14.725 0 0 0 1150.452,471.875Z" fill-rule="evenodd" stroke-linejoin="miter" fill="#8F64AF"/>
+<text id="p6_cat6" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1091.63" y="373.96" text-anchor="end" font-weight="400"><tspan x="1091.63" dy="0">西南</tspan></text>
+<text id="p6_vl0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1158.0" y="488.0" text-anchor="end" font-weight="400"><tspan x="1158.0" dy="0">￥0</tspan></text>
+<text id="p6_vl40000" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1158.0" y="457.0" text-anchor="end" font-weight="400"><tspan x="1158.0" dy="0">￥40,000</tspan></text>
+<line id="p6_vt40000" data-editability="editable" x1="1158.5" y1="450.0" x2="1162.0" y2="450.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<text id="p6_vl80000" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1158.0" y="426.0" text-anchor="end" font-weight="400"><tspan x="1158.0" dy="0">￥80,000</tspan></text>
+<line id="p6_vt80000" data-editability="editable" x1="1158.5" y1="419.0" x2="1162.0" y2="419.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<text id="p6_vl120000" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1158.0" y="395.0" text-anchor="end" font-weight="400"><tspan x="1158.0" dy="0">￥120,000</tspan></text>
+<line id="p6_vt120000" data-editability="editable" x1="1158.5" y1="388.0" x2="1162.0" y2="388.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<text id="p6_vl160000" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1158.0" y="364.0" text-anchor="end" font-weight="400"><tspan x="1158.0" dy="0">￥160,000</tspan></text>
+<line id="p6_vt160000" data-editability="editable" x1="1158.5" y1="357.0" x2="1162.0" y2="357.0" stroke="#5D5D5D" stroke-width="1.0"/>
+<rect id="p6_lg0" data-editability="editable" x="1361" y="408.0" width="12" height="12" rx="0" ry="0" fill="#345B7D"/>
+<rect id="p6_lg1" data-editability="editable" x="1361" y="437.4" width="12" height="12" rx="0" ry="0" fill="#00BB8F"/>
+<rect id="p6_lg2" data-editability="editable" x="1361" y="466.8" width="12" height="12" rx="0" ry="0" fill="#259AD7"/>
+<rect id="p6_lg3" data-editability="editable" x="1361" y="496.2" width="12" height="12" rx="0" ry="0" fill="#F69A2F"/>
+<rect id="p6_lg4" data-editability="editable" x="1361" y="525.6" width="12" height="12" rx="0" ry="0" fill="#EA4B3F"/>
+<rect id="p6_lg5" data-editability="editable" x="1361" y="555.0" width="12" height="12" rx="0" ry="0" fill="#8F64AF"/>
+<text id="p6_lgt0" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="421.0" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">生鲜蔬果</tspan></text>
+<text id="p6_lgt1" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="450.4" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">综合商品</tspan></text>
+<text id="p6_lgt2" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="479.8" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">饮料烟酒</tspan></text>
+<text id="p6_lgt3" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="509.2" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">食品副食</tspan></text>
+<text id="p6_lgt4" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="538.6" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">日用百货</tspan></text>
+<text id="p6_lgt5" font-family="黑体, sans-serif" font-size="14.0" fill="#000000" data-editability="editable" x="1382.0" y="568.0" text-anchor="start" font-weight="400"><tspan x="1382.0" dy="0">文体办公</tspan></text>
 </svg>

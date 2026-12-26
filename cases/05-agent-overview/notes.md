@@ -1,4 +1,4 @@
-# Case 04 — A dense overview page, all editable
+# Case 05 — A dense overview page, all editable
 
 An agent-technology overview: a burgundy title bar, four section bands, and a grid of dashed and solid
 cards holding 84 separate lines of Chinese text.
